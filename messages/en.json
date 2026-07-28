@@ -1,0 +1,2122 @@
+{
+  "metadata": {
+    "defaultTitle": "Launchpad",
+    "titleTemplate": "%s | Launchpad",
+    "siteName": "Launchpad",
+    "description": "The production-ready SaaS foundation. Auth, workspaces, billing, and a polished design system — ship in days, not months.",
+    "pages": {
+      "home": {
+        "title": "Launchpad",
+        "description": "Production-ready SaaS foundation with auth, workspaces, billing, and a polished design system. Ship your product in days."
+      },
+      "login": {
+        "title": "Launchpad - Sign in",
+        "description": "Sign in to Launchpad to access your workspaces, billing, and team settings."
+      },
+      "forgotPassword": {
+        "title": "Launchpad - Forgot password",
+        "description": "Request a secure link to reset your Launchpad account password."
+      },
+      "resetPassword": {
+        "title": "Launchpad - Reset password",
+        "description": "Choose a new password and regain access to your Launchpad account."
+      },
+      "verify2fa": {
+        "title": "Launchpad - Two-factor verification",
+        "description": "Verify your second factor to finish signing in to Launchpad."
+      },
+      "onboarding": {
+        "title": "Launchpad - Onboarding",
+        "description": "Complete your profile and workspace setup to start using Launchpad."
+      },
+      "platformOnboarding": {
+        "title": "Launchpad - Platform admin setup",
+        "description": "Complete your platform admin profile to access the admin panel."
+      },
+      "banned": {
+        "title": "Launchpad - Account suspended",
+        "description": "This account has been suspended. Contact support if you believe this is an error."
+      },
+      "deleted": {
+        "title": "Launchpad - Account deleted",
+        "description": "This account has been deleted. You can create a new account or contact support."
+      },
+      "inviteAccept": {
+        "title": "Launchpad - Accept invitation",
+        "description": "Review and accept your workspace invitation on Launchpad."
+      },
+      "themeCheckPage": {
+        "title": "Launchpad - Theme check",
+        "description": "Internal theme and token preview for Launchpad."
+      },
+      "privacy": {
+        "title": "Launchpad - Privacy policy",
+        "description": "How Launchpad collects, uses, and protects your personal data."
+      },
+      "terms": {
+        "title": "Launchpad - Terms of use",
+        "description": "Terms and conditions for using the Launchpad platform and services."
+      },
+      "workspaces": {
+        "title": "Launchpad - Workspaces",
+        "description": "View and open your Launchpad workspaces, members, and activity."
+      },
+      "workspaceDashboard": {
+        "title": "Launchpad - Workspace",
+        "description": "Workspace overview, stats, and quick actions in Launchpad."
+      },
+      "workspaceProjects": {
+        "title": "Launchpad - Projects",
+        "description": "Manage projects and delivery inside this Launchpad workspace."
+      },
+      "workspaceSettings": {
+        "title": "Launchpad - Workspace settings",
+        "description": "Update workspace profile, members, security, and preferences."
+      },
+      "workspaceBilling": {
+        "title": "Launchpad - Subscriptions",
+        "description": "Manage plans, invoices, and subscription changes for this workspace."
+      },
+      "workspacePaymentMethods": {
+        "title": "Launchpad - Payment methods",
+        "description": "Manage saved cards and payment recovery for this workspace."
+      },
+      "workspaceInvoices": {
+        "title": "Launchpad - Invoices",
+        "description": "Review invoice history and download Stripe invoices for this workspace."
+      },
+      "admin": {
+        "title": "Launchpad - Admin",
+        "description": "Platform admin overview, metrics, and operational shortcuts."
+      },
+      "adminAuditLogs": {
+        "title": "Launchpad - Audit logs",
+        "description": "Search and review security-relevant events across the platform."
+      },
+      "adminBilling": {
+        "title": "Launchpad - Subscriptions",
+        "description": "Subscriptions, invoices, and Stripe billing operations for admins."
+      },
+      "adminPlans": {
+        "title": "Launchpad - Plans",
+        "description": "Configure catalog plans, pricing, and entitlements for customers."
+      },
+      "adminPromoCodes": {
+        "title": "Launchpad - Promo codes",
+        "description": "Create and manage promotional codes and discounts."
+      },
+      "adminReferrals": {
+        "title": "Launchpad - Referrals",
+        "description": "Track referral performance and rewards across the platform."
+      },
+      "adminUsage": {
+        "title": "Launchpad - Usage",
+        "description": "Monitor product usage, limits, and consumption signals."
+      },
+      "adminUsers": {
+        "title": "Launchpad - Users",
+        "description": "Search profiles, roles, and account states for platform users."
+      },
+      "adminWorkspaces": {
+        "title": "Launchpad - Workspaces",
+        "description": "Inspect workspaces, memberships, and billing linkage as an admin."
+      },
+      "adminEnterprise": {
+        "title": "Launchpad - Enterprise",
+        "description": "Enterprise contracts, features, and account management."
+      },
+      "adminLegal": {
+        "title": "Launchpad - Legal documents",
+        "description": "Edit localized legal documents shown to customers."
+      },
+      "adminPlatformAdmins": {
+        "title": "Launchpad - Platform admins",
+        "description": "Manage platform administrators, roles, and invitations."
+      },
+      "profile": {
+        "title": "Launchpad - Profile",
+        "description": "Manage your profile, password, and two-factor authentication settings."
+      }
+    }
+  },
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "testimonials": "Testimonials",
+    "signIn": "Sign in",
+    "getStarted": "Get started",
+    "goToWorkspaces": "Go to workspaces",
+    "goToAdminPanel": "Admin panel",
+    "brand": "Launchpad",
+    "profile": "Profile",
+    "menuNavigating": "Navigating…"
+  },
+  "hero": {
+    "badge": "Now in public beta",
+    "headline": "Ship your SaaS in <accent>days, not months</accent>",
+    "description": "A production-ready foundation with auth, workspaces, billing, and a polished design system. Stop rebuilding boilerplate. Start building your product.",
+    "cta": "Get started",
+    "github": "View on GitHub",
+    "stats": {
+      "teams": "Teams launched",
+      "uptime": "Uptime SLA",
+      "setup": "Setup time",
+      "compliant": "Compliant"
+    }
+  },
+  "features": {
+    "sectionTitle": "Everything you need to ship",
+    "auth": {
+      "title": "Auth out of the box",
+      "description": "OAuth with Google, magic links, session management, and onboarding flow — production-ready from day one."
+    },
+    "workspaces": {
+      "title": "Multi-workspace workspaces",
+      "description": "Every user gets their own workspace with slug-based routing, role-based access, and member management."
+    },
+    "billing": {
+      "title": "Billing & subscriptions",
+      "description": "Stripe integration with plans, usage metering, invoices, and customer portal pre-wired and ready."
+    },
+    "designSystem": {
+      "title": "Design system included",
+      "description": "A polished component library built on Tailwind v4 with dark mode, CSS tokens, and consistent spacing."
+    },
+    "database": {
+      "title": "Supabase database",
+      "description": "Row-level security, typed queries via generated types, real-time subscriptions, and S3-compatible storage."
+    },
+    "deploy": {
+      "title": "Deploy in minutes",
+      "description": "One-click Vercel deployment, environment variable templates, and a step-by-step setup guide included."
+    }
+  },
+  "socialProof": {
+    "builtOn": "Built on the stack you already trust",
+    "stackLogoAlts": {
+      "vercel": "Vercel",
+      "supabase": "Supabase",
+      "stripe": "Stripe",
+      "nextjs": "Next.js",
+      "tailwind": "Tailwind CSS"
+    },
+    "lovedBy": "Loved by builders",
+    "testimonials": {
+      "sarah": {
+        "quote": "We went from zero to a working multi-workspace SaaS in under a week. The auth and workspace setup alone saved us a month of work.",
+        "author": "Sarah Kim",
+        "role": "CTO, Formify"
+      },
+      "marcus": {
+        "quote": "The design system is genuinely good. It's not just a Shadcn clone — it has real thought behind the tokens and spacing.",
+        "author": "Marcus Webb",
+        "role": "Founder, Loopdesk"
+      },
+      "priya": {
+        "quote": "I've tried four boilerplates this year. This is the first one where I didn't spend the first two days fighting the folder structure.",
+        "author": "Priya Nair",
+        "role": "Indie hacker"
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Pricing",
+    "sectionTitle": "Simple, transparent pricing",
+    "sectionDescription": "Choose a plan that matches your team. Upgrade when you're ready. No hidden fees.",
+    "mostPopular": "Most Popular",
+    "currentPlan": "Current Plan",
+    "yourPlan": "Your plan",
+    "contactUs": "Contact Us",
+    "cta": {
+      "currentPlan": "Current plan",
+      "contactSales": "Contact sales",
+      "getStarted": "Get started",
+      "redirecting": "Redirecting...",
+      "upgrade": "Upgrade",
+      "downgrade": "Downgrade",
+      "downgradeScheduled": "Scheduled"
+    },
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "$0",
+        "description": "For solo builders and side projects.",
+        "cta": "Get started"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "$29",
+        "period": "/mo",
+        "description": "For growing teams shipping real products.",
+        "cta": "Get started"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "Custom",
+        "description": "For large teams with compliance needs.",
+        "cta": "Contact us"
+      }
+    },
+    "features": {
+      "oneWorkspace": "1 workspace",
+      "upTo3Members": "Up to 3 team members",
+      "coreAuth": "Core auth & onboarding",
+      "communitySupport": "Community support",
+      "5gbStorage": "5GB storage",
+      "unlimitedWorkspaces": "Unlimited workspaces",
+      "unlimitedMembers": "Unlimited team members",
+      "advancedRbac": "Advanced RBAC",
+      "prioritySupport": "Priority email support",
+      "50gbStorage": "50GB storage",
+      "customDomain": "Custom domain",
+      "auditLogs": "Audit logs",
+      "everythingInPro": "Everything in Pro",
+      "ssoSaml": "SSO / SAML",
+      "slaGuarantee": "SLA guarantee",
+      "dedicatedSupport": "Dedicated support",
+      "unlimitedStorage": "Unlimited storage",
+      "customIntegrations": "Custom integrations",
+      "soc2Report": "SOC 2 report"
+    },
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "toggleBilling": "Toggle billing frequency",
+    "savePercent": "Save {pct}%",
+    "yearlyNote": "Billed yearly at {total}/year ({discountPct}% off)"
+  },
+  "cta": {
+    "title": "Your next product starts here",
+    "description": "Stop piecing together auth, billing, and infrastructure. Get a complete foundation and ship on day one.",
+    "primaryAction": "Get started",
+    "secondaryAction": "View pricing"
+  },
+  "footer": {
+    "tagline": "The production-ready SaaS foundation for modern teams.",
+    "allRightsReserved": "All rights reserved.",
+    "groups": {
+      "Product": "Product",
+      "Developers": "Developers",
+      "Company": "Company",
+      "Legal": "Legal"
+    },
+    "links": {
+      "features": "Features",
+      "pricing": "Pricing",
+      "changelog": "Changelog",
+      "roadmap": "Roadmap",
+      "documentation": "Documentation",
+      "github": "GitHub",
+      "apiReference": "API Reference",
+      "status": "Status",
+      "about": "About",
+      "blog": "Blog",
+      "careers": "Careers",
+      "contact": "Contact",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service",
+      "cookiePolicy": "Cookie Policy"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to your account to continue",
+      "secureSignIn": "or sign in with email",
+      "agreeText": "By signing in, you agree to our",
+      "termsOfService": "Terms of Service",
+      "and": "and",
+      "privacyPolicy": "Privacy Policy",
+      "continueWithGoogle": "Continue with Google",
+      "signOut": "Sign out",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "password": "Password",
+      "passwordPlaceholder": "Your password",
+      "signIn": "Sign in",
+      "signingIn": "Signing in…",
+      "redirecting": "Redirecting you to your workspace…",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up",
+      "orContinueWith": "or continue with",
+      "emailConfirmed": "Your email has been confirmed. You can now sign in.",
+      "confirmationError": "Email confirmation failed. Please try again.",
+      "emailLinkInvalidOrExpired": "Email link is invalid or has expired",
+      "errors": {
+        "invalidCredentials": "Invalid email or password.",
+        "emailNotVerified": "Please verify your email before signing in.",
+        "accountNotFound": "No account found with this email.",
+        "tooManyRequests": "Too many attempts. Please try again later.",
+        "unexpected": "Something went wrong. Please try again."
+      },
+      "forgotPassword": "Forgot password?",
+      "validation": {
+        "emailRequired": "Email is required.",
+        "emailInvalid": "Please enter a valid email address.",
+        "passwordRequired": "Password is required."
+      }
+    },
+    "signup": {
+      "title": "Create an account",
+      "subtitle": "Sign up to get started",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "password": "Password",
+      "passwordPlaceholder": "Min. 8 characters",
+      "confirmPassword": "Confirm password",
+      "confirmPasswordPlaceholder": "Repeat your password",
+      "passwordMatch": "Passwords match",
+      "passwordMismatch": "Passwords do not match yet",
+      "createAccount": "Create account",
+      "creatingAccount": "Creating account…",
+      "continueWithGoogle": "Continue with Google",
+      "orContinueWith": "or continue with",
+      "alreadyHaveAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "agreeText": "By creating an account, you agree to our",
+      "termsOfService": "Terms of Service",
+      "and": "and",
+      "privacyPolicy": "Privacy Policy",
+      "checkEmail": "Check your email",
+      "checkEmailDescription": "We sent a verification link to {email}. Click the link to activate your account.",
+      "errors": {
+        "emailAlreadyExists": "An account with this email already exists.",
+        "weakPassword": "Password is too weak. Use at least 8 characters with uppercase and a number.",
+        "unexpected": "Something went wrong. Please try again."
+      },
+      "validation": {
+        "emailRequired": "Email is required.",
+        "emailInvalid": "Please enter a valid email address.",
+        "passwordRequired": "Password is required.",
+        "passwordMin": "Password must be at least 8 characters.",
+        "passwordUppercase": "Password must contain at least one uppercase letter.",
+        "passwordNumber": "Password must contain at least one number.",
+        "confirmPasswordRequired": "Please confirm your password.",
+        "confirmPasswordMatch": "Passwords do not match."
+      }
+    },
+    "mfa": {
+      "validation": {
+        "codeFormat": "Code must be 6 digits.",
+        "emailInvalid": "Please enter a valid email address."
+      },
+      "verifyTitle": "Two-factor authentication",
+      "verifySubtitle": "We sent a 6-digit code to your email address. Enter it below to continue.",
+      "code": "Verification code",
+      "codePlaceholder": "000000",
+      "verify": "Verify",
+      "verifying": "Verifying…",
+      "backToSignIn": "Back to sign in",
+      "sendingCode": "Sending code…",
+      "resendCode": "Resend code",
+      "resendIn": "Resend in {seconds}s",
+      "codeSent": "A new code has been sent to your email.",
+      "errors": {
+        "invalidCode": "Invalid code. Please try again.",
+        "expiredCode": "This code has expired. Please request a new one.",
+        "tooManyAttempts": "Too many failed attempts. Please sign in again.",
+        "rateLimited": "Too many requests. Please wait before requesting a new code.",
+        "sendFailed": "Failed to send verification code. Please try again.",
+        "unexpected": "Something went wrong. Please try again."
+      },
+      "enroll": {
+        "title": "Enable two-factor authentication",
+        "description": "We'll send a 6-digit code to your email address each time you sign in.",
+        "codeLabel": "Verification code",
+        "codePlaceholder": "000000",
+        "confirm": "Enable 2FA",
+        "confirming": "Confirming…",
+        "success": "Two-factor authentication enabled.",
+        "checkEmail": "Check your email",
+        "checkEmailDescription": "We sent a 6-digit code to your email. Enter it below to enable 2FA.",
+        "errors": {
+          "invalidCode": "Invalid code. Please try again.",
+          "expiredCode": "This code has expired. Please request a new one.",
+          "tooManyAttempts": "Too many failed attempts. Please try again.",
+          "sendFailed": "Failed to send verification code. Please try again.",
+          "unexpected": "Failed to enable 2FA. Please try again."
+        }
+      },
+      "disable": {
+        "title": "Disable two-factor authentication",
+        "description": "We'll send a 6-digit code to your email address to confirm.",
+        "codeLabel": "Verification code",
+        "codePlaceholder": "000000",
+        "confirm": "Disable 2FA",
+        "confirming": "Disabling…",
+        "success": "Two-factor authentication disabled.",
+        "checkEmail": "Check your email",
+        "checkEmailDescription": "We sent a 6-digit code to your email. Enter it below to disable 2FA.",
+        "errors": {
+          "invalidCode": "Invalid code. Please try again.",
+          "expiredCode": "This code has expired. Please request a new one.",
+          "tooManyAttempts": "Too many failed attempts. Please try again.",
+          "sendFailed": "Failed to send verification code. Please try again.",
+          "unexpected": "Failed to disable 2FA. Please try again."
+        }
+      },
+      "status": {
+        "enabled": "Enabled — you'll be asked for an email code each time you sign in.",
+        "disabled": "Not enabled",
+        "enableButton": "Enable 2FA",
+        "disableButton": "Disable 2FA"
+      }
+    },
+    "forgotPassword": {
+      "title": "Forgot your password?",
+      "subtitle": "Enter your email and we'll send you a reset link.",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "submit": "Send reset link",
+      "submitting": "Sending…",
+      "successTitle": "Check your email",
+      "successDescription": "If an account exists for {email}, you'll receive a password reset link shortly.",
+      "backToLogin": "Back to sign in",
+      "errors": {
+        "unexpected": "Something went wrong. Please try again."
+      }
+    },
+    "resetPassword": {
+      "title": "Set a new password",
+      "subtitle": "Enter a new password for your account.",
+      "verifying": "Verifying your link…",
+      "newPassword": "New password",
+      "newPasswordPlaceholder": "Min. 12 characters",
+      "confirmPassword": "Confirm new password",
+      "confirmPasswordPlaceholder": "Repeat your password",
+      "updatePassword": "Update password",
+      "updating": "Updating…",
+      "updateFailed": "Failed to update password. Please request a new link.",
+      "successTitle": "Password updated",
+      "successDescription": "Your password has been changed. Redirecting you to login…",
+      "passwordMatch": "Passwords match",
+      "passwordMismatch": "Passwords do not match yet",
+      "linkErrorTitle": "This reset link is invalid",
+      "linkErrorDescription": "The link may be expired or already used. Request a new one to continue.",
+      "linkExpiredDescription": "This reset link has expired. Request a new one to continue.",
+      "linkUsedDescription": "This reset link has already been used. Request a new one to continue.",
+      "requestNewLink": "Request new link",
+      "backToLogin": "Back to sign in",
+      "strength": {
+        "label": "Password strength",
+        "weak": "Weak",
+        "fair": "Fair",
+        "good": "Good",
+        "strong": "Strong"
+      },
+      "validation": {
+        "passwordRequired": "Password is required.",
+        "passwordMin": "Password must be at least 12 characters.",
+        "passwordUppercase": "Password must contain at least one uppercase letter.",
+        "passwordNumber": "Password must contain at least one number.",
+        "confirmPasswordRequired": "Please confirm your password.",
+        "confirmPasswordMatch": "Passwords do not match.",
+        "passwordReused": "Choose a password you haven't used recently."
+      }
+    },
+    "platformOnboarding": {
+      "title": "Set up your admin profile",
+      "subtitle": "Complete your profile to access the platform admin panel",
+      "subtitleVerified": "Your email is verified. Complete your profile to finish setup.",
+      "emailVerifiedTitle": "Email verified successfully",
+      "emailVerifiedDescription": "You're signed in. Complete the steps below to activate your platform admin access.",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Jane Smith",
+      "language": "Language",
+      "theme": "Theme",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeSystem": "System",
+      "continue": "Continue to admin",
+      "continuing": "Saving...",
+      "languages": {
+        "en": "English",
+        "tr": "Turkish",
+        "ru": "Russian",
+        "de": "German"
+      },
+      "validation": {
+        "fullNameMin": "Full name must be at least 2 characters.",
+        "fullNameMax": "Full name must be 100 characters or fewer."
+      }
+    },
+    "onboarding": {
+      "title": "Set up your workspace",
+      "subtitle": "Tell us about yourself to get started",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Jane Smith",
+      "fullNameDescription": "This is how you'll appear to your team members.",
+      "workspaceName": "Workspace Name",
+      "workspaceNamePlaceholder": "Acme Inc",
+      "workspaceNameDescription": "The name of your company or team.",
+      "createWorkspace": "Create workspace",
+      "creatingWorkspace": "Creating workspace...",
+      "footerNote": "You can change these settings later in your workspace settings.",
+      "validation": {
+        "fullNameMin": "Full name must be at least 2 characters.",
+        "fullNameMax": "Full name must be 100 characters or fewer.",
+        "workspaceNameMin": "Workspace name must be at least 2 characters.",
+        "workspaceNameMax": "Workspace name must be 100 characters or fewer."
+      }
+    },
+    "banned": {
+      "title": "Account suspended",
+      "description": "Your account has been suspended by an administrator. You cannot access any workspaces while your account is suspended.",
+      "contactSupport": "If you believe this is a mistake, please contact support.",
+      "backToSignIn": "Back to sign in",
+      "pageTitle": "Account Suspended"
+    },
+    "deleted": {
+      "title": "Account deleted",
+      "description": "Your account has been scheduled for deletion. You can no longer access your workspaces or data.",
+      "contactSupport": "If you believe this is a mistake, please contact support to restore your account.",
+      "backToSignIn": "Back to sign in",
+      "pageTitle": "Account Deleted"
+    }
+  },
+  "invite": {
+    "notFound": {
+      "title": "Invalid invitation",
+      "description": "This invitation link is invalid or does not exist. It may have been deleted."
+    },
+    "revoked": {
+      "title": "Invitation cancelled",
+      "description": "This invitation has been cancelled by a workspace admin. Ask them to send a new one."
+    },
+    "expired": {
+      "title": "Invitation expired",
+      "description": "This invitation link has expired. Ask the workspace admin to resend it."
+    },
+    "used": {
+      "title": "Already accepted",
+      "description": "This invitation has already been used.",
+      "goToWorkspaces": "Go to workspaces"
+    },
+    "wrongAccount": {
+      "title": "Wrong account",
+      "description": "This invitation was sent to a different email address. You're currently signed in as {userEmail}.",
+      "hint": "Sign in with the correct account and open the link again.",
+      "signInDifferent": "Sign in with a different account"
+    },
+    "joining": {
+      "title": "Joining workspace…",
+      "description": "Please wait while we set up your access."
+    },
+    "success": {
+      "title": "Welcome aboard!",
+      "description": "You've successfully joined the workspace.",
+      "redirecting": "Redirecting you to your workspace…",
+      "goToWorkspaces": "Go to workspaces"
+    },
+    "error": {
+      "title": "Could not accept invitation",
+      "fallback": "Something went wrong. Please try again.",
+      "goToWorkspaces": "Go to workspaces"
+    },
+    "platform": {
+      "goToSetup": "Continue setup",
+      "redirecting": "Redirecting to profile setup…",
+      "goToAdmin": "Go to admin panel"
+    },
+    "platformAuth": {
+      "title": "Set up your platform admin account",
+      "description": "You've been invited as a platform administrator for {email}. Create your account to continue.",
+      "orCreateWithPassword": "Or create account with password",
+      "verificationPending": {
+        "title": "Check your email",
+        "description": "We sent a verification link to {email}. Open it to continue setting up your platform admin account.",
+        "hint": "Did not receive the email?",
+        "resentHint": "A new verification link was sent.",
+        "resendVerification": "Resend verification email",
+        "resending": "Sending…",
+        "resent": "Verification email sent.",
+        "resendError": "Could not send verification email.",
+        "restartSignup": "Use a different password"
+      },
+      "errors": {
+        "emailMismatch": "You must use the invited email address.",
+        "inviteInvalid": "This invitation is no longer valid."
+      }
+    },
+    "errors": {
+      "INVITE_ALREADY_PENDING": "An invitation for this email is already pending.",
+      "INVITE_NOT_FOUND": "This invitation does not exist.",
+      "INVITE_ALREADY_ACCEPTED": "This invitation has already been accepted.",
+      "INVITE_REVOKED": "This invitation has been cancelled.",
+      "INVITE_EXPIRED": "This invitation has expired.",
+      "INVITE_NOT_PENDING": "This invitation is no longer valid.",
+      "INVITE_NOT_ARCHIVED": "Only archived invitations can be permanently removed.",
+      "EMAIL_MISMATCH": "This invitation was sent to a different email address.",
+      "INVITE_INVALID": "This invitation is no longer valid.",
+      "ALREADY_MEMBER": "This user is already a member of this workspace.",
+      "PROFILE_NOT_FOUND": "Your profile could not be found.",
+      "FORBIDDEN": "You don't have permission to perform this action.",
+      "PLATFORM_ADMIN_CANNOT_JOIN_WORKSPACE": "Platform admins cannot join workspaces.",
+      "PLATFORM_ADMIN_CANNOT_CREATE_WORKSPACE": "Platform admins cannot create workspaces.",
+      "UNKNOWN": "Something went wrong. Please try again."
+    }
+  },
+  "workspace": {
+    "leave": {
+      "success": "You have left the workspace."
+    }
+  },
+  "workspaces": {
+    "title": "Your workspaces",
+    "subtitle": "Select a workspace to continue",
+    "openWorkspace": "Open {name}",
+    "switchingWorkspace": "Switching workspace…",
+    "empty": {
+      "title": "No workspaces yet",
+      "description": "Create your first workspace to get started.",
+      "createWorkspace": "Create workspace"
+    }
+  },
+  "sidebar": {
+    "general": "General",
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "settings": "Settings",
+    "switchWorkspace": "Switch workspace",
+    "upgradePlan": "Upgrade plan",
+    "upgradePlanSub": "Unlock all features",
+    "collaboration": "Collaboration",
+    "members": "Members",
+    "operations": "Operations",
+    "billingOverview": "Billing",
+    "subscription": "Subscription",
+    "paymentMethods": "Payment methods",
+    "invoices": "Invoices",
+    "usage": "Usage",
+    "configuration": "Configuration",
+    "profile": "Profile"
+  },
+  "workspaceProjects": {
+    "title": "Projects",
+    "description": "Create and manage projects in this workspace."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of your workspace",
+    "new": "New",
+    "stats": {
+      "totalProjects": "Total Projects",
+      "teamMembers": "Team Members",
+      "activity": "Activity",
+      "noProjects": "No projects yet",
+      "justYou": "Just you so far",
+      "noActivity": "No activity yet"
+    },
+    "emptyProjects": {
+      "title": "No projects yet",
+      "description": "Create your first project to start collaborating.",
+      "createProject": "Create project"
+    },
+    "analytics": {
+      "sections": {
+        "overview": "Executive overview",
+        "performance": "Performance analytics",
+        "insights": "Workspace insights",
+        "activity": "Activity feed",
+        "resources": "Resource monitoring"
+      },
+      "vsLastPeriod": "vs last period",
+      "kpis": {
+        "activeUsers": "Active users",
+        "totalProjects": "Total projects",
+        "apiRequests": "API requests",
+        "storageUsage": "Storage usage"
+      },
+      "charts": {
+        "activityTrend": "Activity trend",
+        "activityTrendDescription": "Sessions and workspace events over the last 12 months",
+        "usageTrend": "Usage trend",
+        "usageTrendDescription": "API and AI consumption compared month over month",
+        "growth": "Team growth",
+        "growthDescription": "Active members in your workspace",
+        "heatmap": "Engagement heatmap",
+        "heatmapDescription": "Activity intensity by day and time block"
+      },
+      "insights": {
+        "topProjects": "Most active projects",
+        "topUsers": "Most active users",
+        "featureAdoption": "Feature adoption",
+        "aiUsage": "AI usage",
+        "healthScore": "Workspace health",
+        "healthScoreDescription": "Composite score across activity, usage, and reliability",
+        "activityScore": "Activity score",
+        "actions": "actions",
+        "prompts": "Prompts",
+        "tokens": "Tokens",
+        "workflows": "Workflows"
+      },
+      "timeline": {
+        "title": "Recent activity",
+        "description": "Latest events across projects, team, and infrastructure"
+      },
+      "resources": {
+        "storage": "Storage consumption",
+        "storageCenter": "Used",
+        "apiUsage": "API usage (7d)",
+        "processing": "Processing volume",
+        "requests": "Request trends (24h)"
+      },
+      "empty": {
+        "noActivity": "No activity yet",
+        "noAnalytics": "No analytics available",
+        "waitingForData": "Waiting for data"
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "backToWorkspace": "Back to workspace",
+    "toggleNav": "Toggle settings navigation",
+    "toggleBillingNav": "Toggle billing navigation",
+    "permission": {
+      "ownerOnlyTitle": "Owner access required",
+      "ownerOnlyDescription": "Only the workspace owner can view and manage payment methods, invoices, and subscription billing for this workspace. Contact the workspace owner if you need changes."
+    },
+    "sidebar": {
+      "workspace": "Workspace",
+      "account": "Account",
+      "general": "General",
+      "members": "Members",
+      "billing": "Subscriptions",
+      "paymentMethods": "Payment methods",
+      "invoices": "Invoices",
+      "usage": "Usage",
+      "dangerZone": "Danger Zone",
+      "profile": "Profile"
+    },
+    "profile": {
+      "title": "Profile",
+      "description": "Manage your personal account settings.",
+      "personalInfo": "Personal information",
+      "personalInfoDescription": "Update your display name shown to teammates.",
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Jane Smith",
+      "email": "Email",
+      "emailDescription": "Your email address cannot be changed here.",
+      "saveChanges": "Save changes",
+      "saving": "Saving…",
+      "saved": "Profile updated.",
+      "saveFailed": "Failed to update profile.",
+      "security": "Security",
+      "securityDescription": "Manage your password and two-factor authentication.",
+      "twoFactor": "Two-factor authentication",
+      "twoFactorDescription": "Add an extra layer of security to your account using an authenticator app.",
+      "changePassword": "Change password",
+      "changePasswordDescription": "Send a password reset link to your email address.",
+      "sendResetEmail": "Send reset email",
+      "sendingResetEmail": "Sending…",
+      "passwordResetSent": "Password reset email sent. Check your inbox.",
+      "passwordResetFailed": "Failed to send password reset email.",
+      "validation": {
+        "fullNameMin": "Full name must be at least 2 characters."
+      }
+    },
+    "general": {
+      "title": "General",
+      "description": "Manage your workspace name and identifier.",
+      "workspaceDetails": "Workspace details",
+      "workspaceDetailsDescription": "Update the display name of your workspace.",
+      "workspaceName": "Workspace name",
+      "workspaceNamePlaceholder": "My Workspace",
+      "workspaceNameEmpty": "Workspace name cannot be empty.",
+      "slug": "Slug",
+      "slugDescription": "The slug is used in URLs and cannot be changed.",
+      "saveChanges": "Save changes",
+      "saving": "Saving…",
+      "changesSaved": "Changes saved.",
+      "workspaceNameUpdated": "Workspace name updated.",
+      "workspaceNameUpdateFailed": "Failed to update workspace name.",
+      "workspaceDeleted": "Workspace deleted.",
+      "workspaceDeleteFailed": "Failed to delete workspace."
+    },
+    "members": {
+      "title": "Members",
+      "description": "Manage who has access to this workspace.",
+      "teamMembers": "Team members",
+      "noInvitationsSent": "No invitations sent yet.",
+      "noInvitationsSentDescription": "Invite team members to give them access to this workspace.",
+      "membersCount": "{count} member",
+      "membersCountPlural": "{count} members",
+      "invitations": "Invitations",
+      "pendingInvitation": "{count} pending invitation",
+      "pendingInvitations": "{count} pending invitations",
+      "noPendingInvitations": "No pending invitations.",
+      "archivedCount": "{count, plural, one {# archived invitation.} other {# archived invitations.}}",
+      "showArchived": "Show archived",
+      "showArchivedCount": "{count, plural, one {Show # archived invitation} other {Show # archived invitations}}",
+      "hideArchived": "Hide archived",
+      "inviteMember": "Invite member",
+      "joined": "Joined {date}",
+      "you": "(you)",
+      "inviteSent": "Invitation sent!"
+    },
+    "memberToasts": {
+      "removed": "Member removed.",
+      "removeFailed": "Failed to remove member.",
+      "roleUpdated": "Member role updated.",
+      "roleUpdateFailed": "Failed to update role."
+    },
+    "inviteDialog": {
+      "title": "Invite a member",
+      "description": "Send an email invitation. The link expires in 48 hours.",
+      "emailAddress": "Email address",
+      "emailPlaceholder": "colleague@company.com",
+      "role": "Role",
+      "sendInvite": "Send invite",
+      "sending": "Sending…",
+      "alreadyPending": "An invitation for this email is already pending.",
+      "sendError": "Failed to send invitation. Please try again."
+    },
+    "inviteToasts": {
+      "cancelled": "Invitation cancelled.",
+      "cancelFailed": "Failed to cancel invitation.",
+      "resent": "Invitation resent.",
+      "resentFailed": "Failed to resend invitation.",
+      "deleted": "Archived invitation removed.",
+      "deleteFailed": "Failed to remove archived invitation."
+    },
+    "deleteArchivedDialog": {
+      "title": "Remove archived invitation",
+      "description": "Permanently remove the archived invitation for {email}? This cannot be undone.",
+      "confirm": "Remove permanently",
+      "deleting": "Removing…"
+    },
+    "revokeDialog": {
+      "title": "Cancel invitation",
+      "description": "Cancel the invitation for {email}? They will no longer be able to use this link.",
+      "confirm": "Cancel invitation",
+      "cancelling": "Cancelling…",
+      "resendTitle": "Resend invite",
+      "cancelTitle": "Cancel invite"
+    },
+    "inviteStatus": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "expired": "Expired",
+      "revoked": "Revoked"
+    },
+    "inviteRow": {
+      "invited": "Invited {date}",
+      "invitedBy": "Invited {date} by {name}",
+      "expires": "· expires {date}"
+    },
+    "removeDialog": {
+      "leaveTitle": "Leave workspace",
+      "removeTitle": "Remove member",
+      "leaveDescription": "Are you sure you want to leave this workspace? You will lose access immediately.",
+      "removeDescription": "Remove {name} from this workspace? They will lose access immediately.",
+      "leaveConfirm": "Leave workspace",
+      "removeConfirm": "Remove member",
+      "removing": "Removing…"
+    },
+    "billing": {
+      "title": "Subscriptions",
+      "yourPlan": "Your plan",
+      "mostPopular": "Most popular",
+      "description": "Manage your subscription and payment details.",
+      "subscriptionActivated": "Subscription activated",
+      "subscriptionActivatedDescription": "Your plan is now active. Thank you for subscribing.",
+      "activating": "Activating your subscription…",
+      "activatingDescription": "This usually takes a few seconds.",
+      "redirectingToCheckout": "Redirecting to checkout…",
+      "takingLonger": "Taking longer than expected",
+      "takingLongerDescription": "Your subscription may still be processing. Refresh the page in a moment to check.",
+      "noPermission": "Only workspace owners can manage subscriptions.",
+      "renewsOn": "Renews on {date}",
+      "accessUntil": "Access until {date}",
+      "billedMonthly": "Billed monthly",
+      "billedYearly": "Billed yearly",
+      "unknownPlan": "Current plan",
+      "cancelSubscription": "Cancel",
+      "resumeSubscription": "Keep subscription",
+      "cancelScheduledDowngrade": "Keep current plan",
+      "cancellationScheduled": "Cancellation scheduled",
+      "cancellationScheduledDescription": "Your subscription will be canceled on {date}. You'll keep access until then.",
+      "scheduledDowngrade": "Downgrade to {plan} scheduled",
+      "scheduledDowngradeDescription": "Your plan will change on {date}. You keep full access until then.",
+      "paymentFailed": "Payment failed",
+      "paymentFailedDescription": "We couldn't charge your card. Update your payment method before {date} to avoid losing access.",
+      "upgradeSuccess": "Upgraded to {plan}. Changes take effect immediately.",
+      "downgradeScheduled": "Downgrade to {plan} scheduled for {date}.",
+      "cancelSuccess": "Subscription will be canceled at the end of the billing period.",
+      "resumeSuccess": "Scheduled change removed. Your subscription continues as normal.",
+      "actionFailed": "Something went wrong. Please try again.",
+      "downgradeAlreadyScheduled": "A lower plan is already scheduled for this billing period. Cancel the scheduled change first to choose a different plan.",
+      "downgradeActionsBlockedHint": "A downgrade is already scheduled. Use Keep current plan above if you want to cancel it first.",
+      "scheduledDowngradePlansNotice": "Additional downgrades are disabled while a plan change is already scheduled for the end of this billing period.",
+      "cancelDialog": {
+        "title": "Cancel subscription",
+        "description": "Your subscription will remain active until {date}. You will not be charged again.",
+        "confirm": "Yes, cancel",
+        "confirming": "Canceling…",
+        "back": "Keep subscription"
+      },
+      "resumeDialog": {
+        "title": "Keep subscription",
+        "description": "This will reactivate your subscription and cancel any scheduled changes.",
+        "confirm": "Yes, keep it",
+        "confirming": "Saving…",
+        "back": "Go back"
+      },
+      "planChangeDialog": {
+        "upgradeTitle": "Upgrade plan",
+        "downgradeTitle": "Downgrade plan",
+        "from": "Current plan",
+        "to": "New plan",
+        "noPlan": "No plan",
+        "upgradeEffectTitle": "Takes effect immediately",
+        "upgradeEffectDescription": "Your new plan features are available as soon as the upgrade is confirmed.",
+        "prorationTitle": "Prorated charge",
+        "prorationDescription": "You'll be charged only for the remaining time in your current billing period.",
+        "downgradeEffectTitle": "Takes effect at period end",
+        "downgradeEffectDescription": "You'll keep your current plan until {date}. The new plan starts after that.",
+        "downgradeEffectDescriptionNoDate": "You'll keep your current plan until the end of the billing period.",
+        "confirmUpgrade": "Confirm upgrade",
+        "confirmDowngrade": "Schedule downgrade",
+        "confirming": "Processing…",
+        "cancel": "Cancel",
+        "upgradePending": "Payment processing for {plan}. Your plan will activate once confirmed.",
+        "prorationLoading": "Calculating charge…",
+        "prorationAmountDue": "You will be charged {amount} today for the remainder of your billing period.",
+        "freePrice": "Free",
+        "paymentMethodTitle": "Payment method",
+        "noPaymentMethod": "Add a payment method before upgrading.",
+        "useAnotherCard": "Use another card",
+        "useDefaultCard": "Use default card"
+      },
+      "paymentMethods": {
+        "title": "Payment methods",
+        "description": "Manage saved cards for renewals and upgrades.",
+        "defaultBadge": "Default",
+        "cardSummary": "{brand} ···· {last4}",
+        "expires": "Expires {date}",
+        "makeDefault": "Make default",
+        "remove": "Remove",
+        "onlyCardRemoveHint": "Add another card first to remove this one.",
+        "manageCard": "Card actions",
+        "addCard": "Add card",
+        "addCardTitle": "Add payment method",
+        "saveCard": "Save card",
+        "cancel": "Cancel",
+        "loading": "Loading payment methods…",
+        "loadingForm": "Preparing secure card form…",
+        "empty": "No saved cards yet.",
+        "emptyDescription": "Add a card for renewals and plan upgrades.",
+        "addSuccess": "Payment method saved.",
+        "defaultUpdated": "Default payment method updated.",
+        "removeSuccess": "Payment method removed.",
+        "actionFailed": "Something went wrong. Please try again.",
+        "retrySuccess": "Payment completed successfully.",
+        "retryFailed": "Payment could not be completed."
+      },
+      "paymentRecovery": {
+        "title": "Payment failed",
+        "description": "We could not charge your default payment method. Choose another card or add a new one, then retry.",
+        "loading": "Loading saved cards…",
+        "addNewCard": "Add new card",
+        "retryPayment": "Retry payment"
+      },
+      "upcomingInvoice": {
+        "title": "Next payment",
+        "summary": "{amount}",
+        "summaryWithDate": "{amount} on {date}"
+      },
+      "invoices": {
+        "view": "View",
+        "download": "Download",
+        "retry": "Retry",
+        "loadMore": "Load more",
+        "empty": "No invoices yet",
+        "emptyDescription": "Your workspace invoices will appear here once billing activity begins.",
+        "actionFailed": "Something went wrong. Please try again.",
+        "retrySuccess": "Payment completed successfully.",
+        "retryFailed": "Payment could not be completed.",
+        "retryRequiresAction": "Additional authentication is required to complete this payment.",
+        "period": "{start} – {end}",
+        "paymentMethod": "Paid with {method}",
+        "columns": {
+          "invoice": "Invoice",
+          "date": "Date",
+          "amount": "Amount",
+          "status": "Status",
+          "actions": "Actions"
+        },
+        "status": {
+          "paid": "Paid",
+          "open": "Open",
+          "draft": "Draft",
+          "void": "Void",
+          "uncollectible": "Uncollectible",
+          "failed": "Failed",
+          "refunded": "Refunded"
+        }
+      },
+      "enterprise": {
+        "title": "Enterprise Subscription",
+        "badge": "Enterprise",
+        "negotiatedPrice": "Negotiated price",
+        "renewalDate": "Renewal date",
+        "month": "mo",
+        "year": "yr",
+        "customEntitlements": "Custom entitlements",
+        "unlimited": "Unlimited",
+        "seats": "seats",
+        "projects": "projects",
+        "auditLogs": "Audit logs",
+        "prioritySupport": "Priority support",
+        "analytics": "Analytics",
+        "contactSales": "To modify your enterprise contract, contact your account manager."
+      },
+      "promoCode": "Have a promo code?",
+      "promoCodePlaceholder": "e.g. LAUNCH20",
+      "apply": "Apply",
+      "remove": "Remove",
+      "upgradePending": "Payment processing for {plan}. Your plan will activate once payment is confirmed."
+    },
+    "paymentMethods": {
+      "title": "Payment methods",
+      "description": "Manage saved cards for renewals, upgrades, and payment recovery.",
+      "noSubscription": "Start a subscription on the Subscriptions page before adding payment methods."
+    },
+    "invoices": {
+      "title": "Invoices",
+      "description": "Review invoice history, download PDFs, and retry failed payments.",
+      "noSubscription": "Start a subscription on the Subscriptions page before invoices are available."
+    },
+    "usage": {
+      "title": "Usage",
+      "description": "Track this workspace's consumption against your plan limits for the current billing period.",
+      "currentPlan": "Plan: {planName}",
+      "noSubscription": "No active subscription — usage is tracked against a calendar-month window.",
+      "usageThisPeriod": "Usage this period"
+    },
+    "danger": {
+      "title": "Danger Zone",
+      "description": "Irreversible and destructive actions. Proceed with caution.",
+      "deleteWorkspace": "Delete workspace",
+      "deleteWorkspaceDescription": "Permanently delete {workspaceName} and all of its data. This action cannot be undone. All members will immediately lose access.",
+      "onlyOwnerCanDelete": "Only the workspace owner can delete this workspace.",
+      "deleteConfirmLabel": "Delete workspace",
+      "deleteConfirmPending": "Deleting…",
+      "deleteConfirmHint": "To confirm, type {workspaceName} below."
+    }
+  },
+  "admin": {
+    "confirmDialog": {
+      "cancel": "Cancel",
+      "processing": "Processing...",
+      "reasonPlaceholder": "Reason (optional)...",
+      "reasonRequired": "A reason is required."
+    },
+    "toasts": {
+      "userBanned": "User banned successfully.",
+      "userBanFailed": "Failed to ban user.",
+      "userUnbanned": "User unbanned.",
+      "userUnbanFailed": "Failed to unban user.",
+      "userDeleted": "User deleted.",
+      "userDeleteFailed": "Failed to delete user.",
+      "userSoftDeleted": "User soft-deleted.",
+      "userSoftDeleteFailed": "Failed to soft-delete user.",
+      "userRestored": "User restored.",
+      "userRestoreFailed": "Failed to restore user.",
+      "userHardDeleted": "User permanently deleted.",
+      "userHardDeleteFailed": "Failed to permanently delete user.",
+      "workspaceBanned": "Workspace banned.",
+      "workspaceBanFailed": "Failed to ban workspace.",
+      "workspaceUnbanned": "Workspace unbanned.",
+      "workspaceUnbanFailed": "Failed to unban workspace.",
+      "workspaceDeleted": "Workspace deleted.",
+      "workspaceDeleteFailed": "Failed to delete workspace.",
+      "memberAdded": "Member added.",
+      "memberAddFailed": "Failed to add member.",
+      "memberRemoved": "Member removed.",
+      "memberRemoveFailed": "Failed to remove member.",
+      "memberRoleChanged": "Member role changed.",
+      "memberRoleChangeFailed": "Failed to change role.",
+      "billingSettingsSaved": "Yearly discount saved.",
+      "billingSettingsFailed": "Failed to save discount.",
+      "planCreated": "Plan created.",
+      "planCreateFailed": "Failed to create plan.",
+      "planUpdated": "Plan updated.",
+      "planUpdateFailed": "Failed to update plan.",
+      "planDeleted": "Plan deleted.",
+      "planDeleteFailed": "Failed to delete plan.",
+      "promoCreated": "Promo code created.",
+      "promoCreateFailed": "Failed to create promo code.",
+      "promoDeactivateFailed": "Failed to deactivate promo code.",
+      "promoReactivateFailed": "Failed to reactivate promo code.",
+      "promoDeleted": "Promo code deleted.",
+      "promoDeleteFailed": "Failed to delete promo code.",
+      "promoUpdated": "Promo code updated.",
+      "promoUpdateFailed": "Failed to update promo code."
+    },
+    "overview": {
+      "title": "Overview",
+      "description": "Live platform health, usage, and billing at a glance."
+    },
+    "overviewAnalytics": {
+      "sections": {
+        "platformOverview": "Platform overview",
+        "platformOverviewDescription": "Current totals across users, workspaces, memberships, and subscriptions.",
+        "platformActivity": "Platform activity",
+        "platformActivityDescription": "Usage volume and the most active workspaces in the selected window.",
+        "billingDistribution": "Billing distribution",
+        "billingDistributionDescription": "Status and plan mix from recent subscription records.",
+        "workspaceActivity": "Workspace activity",
+        "workspaceActivityDescription": "Workspaces with the largest member bases."
+      },
+      "usageWindows": {
+        "24h": "24h",
+        "1h": "1h",
+        "7d": "7d",
+        "30d": "30d",
+        "all": "All time"
+      },
+      "usageByMetric": "Usage by metric",
+      "usageByMetricDescription": "Event volume in the last {window}.",
+      "topUsageWorkspaces": "Most active workspaces",
+      "topUsageWorkspacesDescription": "Workspaces driving the most usage events in this window.",
+      "subscriptionsByStatus": "Subscriptions by status",
+      "subscriptionsByStatusDescription": "Distribution from the latest subscription records.",
+      "subscriptionsByPlan": "Subscriptions by plan",
+      "subscriptionsByPlanDescription": "Plan mix across billed workspaces.",
+      "largestWorkspaces": "Largest workspaces",
+      "largestWorkspacesDescription": "Workspaces ranked by member count.",
+      "statusActive": "Active",
+      "statusTrialing": "Trialing",
+      "statusPastDue": "Past due",
+      "statusCanceled": "Canceled",
+      "statusIncomplete": "Incomplete",
+      "pastDueClear": "All subscriptions in good standing",
+      "pastDueCount": "Past due: {count}",
+      "unknownPlan": "Unknown plan",
+      "metricLabel": "{name}",
+      "avgMembersDescription": "Average {value} members per workspace",
+      "usageEventsKpi": "Usage events ({window})",
+      "usageEventsDescription": "{workspaces} active workspaces in window",
+      "usageUnavailable": "Usage data unavailable for your role",
+      "usageRowMeta": "{events} events · {metrics} metrics",
+      "noPlan": "No plan",
+      "memberCount": "{count} members",
+      "noWorkspaces": "No workspaces found.",
+      "noUsageActivity": "No usage activity in this window.",
+      "noData": "No data to display",
+      "noUsageMetrics": "No usage metrics recorded",
+      "noSubscriptions": "No subscription records",
+      "invites": {
+        "title": "Invitations",
+        "description": "Workspace invitation activity across the platform. Manage invites from workspace settings.",
+        "manageWorkspaces": "View workspaces",
+        "pending": "Pending invites",
+        "pendingHint": "Awaiting acceptance",
+        "sent": "Invites sent",
+        "sentHint": "Total invitations issued",
+        "completed": "Accepted",
+        "completedHint": "Sent minus still pending"
+      }
+    },
+    "recentSubscriptions": "Recent Subscriptions",
+    "noSubscriptions": "No subscriptions yet.",
+    "sidebar": {
+      "brand": "Admin Panel",
+      "brandSub": "Platform",
+      "backToApp": "Back to App",
+      "nav": {
+        "overview": "Overview",
+        "users": "Users",
+        "workspaces": "Workspaces",
+        "billing": "Subscriptions",
+        "plans": "Plans",
+        "promoCodes": "Promo Codes",
+        "referrals": "Referrals",
+        "usage": "Usage",
+        "auditLog": "Audit Log",
+        "legal": "Legal",
+        "enterprise": "Enterprise",
+        "platformAdmins": "Platform Admins"
+      }
+    },
+    "platformAdmins": {
+      "title": "Platform Admins",
+      "description": "Invite and manage platform administrators.",
+      "searchPlaceholder": "Search admins...",
+      "empty": "No platform admins found.",
+      "roleFilter": {
+        "all": "All roles",
+        "super_admin": "Super Admin",
+        "platform_admin": "Platform Admin",
+        "platform_viewer": "Viewer"
+      },
+      "columns": {
+        "user": "User",
+        "email": "Email",
+        "role": "Role",
+        "createdBy": "Created by",
+        "status": "Status",
+        "createdAt": "Created",
+        "actions": "Actions"
+      },
+      "roles": {
+        "super_admin": "Super Admin",
+        "platform_admin": "Platform Admin",
+        "platform_viewer": "Viewer"
+      },
+      "status": {
+        "active": "Active",
+        "disabled": "Disabled"
+      },
+      "actions": {
+        "disable": "Disable",
+        "enable": "Enable",
+        "remove": "Remove"
+      },
+      "invite": {
+        "trigger": "Invite admin",
+        "title": "Invite platform admin",
+        "description": "Send an invitation to grant platform admin access.",
+        "email": "Email address",
+        "emailPlaceholder": "admin@company.com",
+        "role": "Role",
+        "send": "Send invite",
+        "sending": "Sending...",
+        "sent": "Invitation sent.",
+        "sendError": "Failed to send invitation.",
+        "roles": {
+          "platform_admin": "Platform Admin",
+          "platform_viewer": "Viewer"
+        }
+      },
+      "sections": {
+        "admins": "Active Admins",
+        "pendingInvites": "Pending Invites"
+      },
+      "inviteStatus": {
+        "pending": "Pending",
+        "accepted": "Accepted",
+        "expired": "Expired",
+        "revoked": "Cancelled"
+      },
+      "inviteRow": {
+        "invited": "Invited {date}",
+        "invitedBy": "Invited {date} by {name}",
+        "expires": "· expires {date}"
+      },
+      "revokeDialog": {
+        "title": "Cancel invitation",
+        "description": "Cancel the invitation for {email}?",
+        "confirm": "Cancel invitation",
+        "cancelling": "Cancelling…",
+        "resendTitle": "Resend invitation"
+      },
+      "deleteArchivedDialog": {
+        "title": "Remove archived invitation",
+        "description": "Permanently remove the archived invitation for {email}? This cannot be undone.",
+        "confirm": "Remove permanently",
+        "deleting": "Removing…"
+      },
+      "pending": {
+        "empty": "No invitations sent yet.",
+        "emptyDescription": "Invite a new platform admin to get started.",
+        "noPending": "No pending invitations",
+        "showArchived": "Show archived",
+        "showArchivedCount": "Show archived ({count})",
+        "hideArchived": "Hide archived",
+        "deleteExpired": "Delete expired",
+        "deleteSuccess": "Archived invitation removed.",
+        "deleteFailed": "Failed to remove archived invitation.",
+        "resendSuccess": "Invitation resent.",
+        "revokeSuccess": "Invitation cancelled.",
+        "deleteExpiredSuccess": "Removed {count} expired invitation(s)."
+      },
+      "removeDialog": {
+        "title": "Remove platform admin",
+        "description": "This permanently removes platform admin access and deletes the account. This cannot be undone.",
+        "confirm": "Remove admin",
+        "removing": "Removing…"
+      },
+      "toasts": {
+        "roleUpdated": "Admin role updated.",
+        "roleUpdateFailed": "Failed to update admin role.",
+        "disabled": "Admin disabled.",
+        "disableFailed": "Failed to disable admin.",
+        "enabled": "Admin re-enabled.",
+        "enableFailed": "Failed to enable admin.",
+        "removed": "Admin removed.",
+        "removeFailed": "Failed to remove admin."
+      },
+      "errors": {
+        "INVITE_ALREADY_PENDING": "A pending invitation already exists for this email.",
+        "ALREADY_PLATFORM_ADMIN": "This user is already a platform admin.",
+        "USER_ALREADY_EXISTS": "Existing users cannot become platform admins. Only new accounts are eligible.",
+        "MAGIC_LINK_FAILED": "Could not send the sign-in link. Try again.",
+        "TENANT_USER_CANNOT_BECOME_PLATFORM_ADMIN": "Existing workspace members cannot become platform admins.",
+        "SUPER_ADMIN_EMAIL_RESERVED": "This email is reserved for the platform super admin.",
+        "LAST_SUPER_ADMIN": "Cannot modify the last super admin.",
+        "CANNOT_REMOVE_SUPER_ADMIN": "Super admins cannot be removed.",
+        "CANNOT_DISABLE_SUPER_ADMIN": "Super admins cannot be disabled.",
+        "AUTH_USER_DELETE_FAILED": "Admin was removed from the platform but the auth account could not be deleted. Contact support.",
+        "ADMIN_REMOVE_FAILED": "Failed to remove platform admin.",
+        "FORBIDDEN": "You do not have permission for this action.",
+        "ONBOARDING_REQUIRED": "Complete platform onboarding before your admin access is activated."
+      }
+    },
+    "pagination": {
+      "prev": "Prev",
+      "next": "Next",
+      "showing": "Showing {start}–{end} of {total}"
+    },
+    "search": {
+      "placeholder": "Search..."
+    },
+    "listRefresh": {
+      "ariaLabel": "Refresh list",
+      "label": "Refresh",
+      "refreshing": "Refreshing…",
+      "toolbarAriaLabel": "List actions"
+    },
+    "users": {
+      "title": "Users",
+      "empty": "No users found.",
+      "platformAdmins": "Platform Admins",
+      "platformAdminsDesc": "Show only users with admin access",
+      "showDeleted": "Deleted Users",
+      "showDeletedDesc": "Include soft-deleted accounts",
+      "searchPlaceholder": "Search users...",
+      "totalCount": "{count} total user",
+      "totalCountPlural": "{count} total users",
+      "view": "View",
+      "status": {
+        "deleted": "Deleted",
+        "banned": "Banned",
+        "admin": "Admin",
+        "noProfile": "No profile",
+        "noWorkspace": "No workspace"
+      },
+      "columns": {
+        "userId": "User ID",
+        "user": "User",
+        "email": "Email",
+        "workspaces": "Workspaces",
+        "authProvider": "Auth Provider",
+        "joined": "Joined"
+      }
+    },
+    "workspaces": {
+      "title": "Workspaces",
+      "empty": "No workspaces found.",
+      "searchPlaceholder": "Search workspaces...",
+      "totalCount": "{count} total workspace",
+      "totalCountPlural": "{count} total workspaces",
+      "view": "View",
+      "columns": {
+        "workspaceId": "Workspace ID",
+        "workspace": "Workspace",
+        "plan": "Plan",
+        "status": "Status",
+        "members": "Members",
+        "created": "Created"
+      },
+      "copyId": "Copy workspace ID"
+    },
+    "plans": {
+      "title": "Plans",
+      "addPlan": "Add Plan",
+      "empty": "No plans found. Create your first plan.",
+      "totalCount": "{count} plan",
+      "totalCountPlural": "{count} plans",
+      "active": "Active",
+      "inactive": "Inactive",
+      "customPrice": "Custom",
+      "columns": {
+        "plan": "Plan",
+        "description": "Description",
+        "billingModel": "Billing Model",
+        "price": "Price",
+        "status": "Status"
+      },
+      "yearlyDiscount": {
+        "title": "Yearly discount",
+        "description": "Set one yearly billing discount for every plan. Leave empty to hide the monthly/yearly switch.",
+        "placeholder": "20",
+        "save": "Save",
+        "saving": "Saving...",
+        "hint": "Applies to all paid plans on landing pricing, workspace billing, and checkout.",
+        "validation": "Enter a whole number from 1 to 99, or leave it empty."
+      },
+      "billingModels": {
+        "seat_based": "Seat-based",
+        "usage_based": "Usage-based",
+        "credit_based": "Credit-based",
+        "tier_based": "Tier-based"
+      },
+      "intervals": {
+        "month": "Monthly",
+        "year": "Yearly"
+      },
+      "deletePlan": {
+        "title": "Delete Plan",
+        "description": "Permanently delete the \"{name}\" plan? Existing subscriptions referencing this plan will be affected.",
+        "confirm": "Delete Plan"
+      },
+      "formDialog": {
+        "titleAdd": "Add Plan",
+        "titleEdit": "Edit Plan",
+        "cancel": "Cancel",
+        "saving": "Saving...",
+        "createPlan": "Create Plan",
+        "saveChanges": "Save Changes",
+        "validation": {
+          "nameRequired": "Name is required.",
+          "currencyRequired": "Currency is required.",
+          "priceAmountInvalid": "Enter a valid price amount.",
+          "featuresRequired": "Features must be valid JSON.",
+          "limitsRequired": "Limits must be valid JSON."
+        }
+      }
+    },
+    "billing": {
+      "title": "Subscriptions",
+      "empty": "No subscriptions found.",
+      "totalCount": "{count} subscription",
+      "totalCountPlural": "{count} subscriptions",
+      "actions": {
+        "cancel": "Cancel",
+        "manage": "Manage",
+        "reactivate": "Reactivate"
+      },
+      "statusLabels": {
+        "noPlan": "No plan",
+        "active": "Active",
+        "trialing": "Trial",
+        "past_due": "Past Due",
+        "canceled": "Canceled",
+        "incomplete": "Incomplete",
+        "canceling": "Canceling"
+      },
+      "columns": {
+        "subscriptionId": "Subscription ID",
+        "workspace": "Workspace",
+        "plan": "Plan",
+        "status": "Status",
+        "periodEnd": "Period End",
+        "stripeCustomer": "Stripe Customer",
+        "defaultPaymentMethod": "Default Payment Method",
+        "lastFailedInvoice": "Last Failed Invoice",
+        "lastPaymentFailedAt": "Last Payment Failed",
+        "created": "Created"
+      },
+      "copyId": "Copy subscription ID",
+      "statusOptions": {
+        "all": "All",
+        "active": "Active",
+        "trialing": "Trialing",
+        "pastDue": "Past Due",
+        "canceled": "Canceled"
+      },
+      "cancelDialog": {
+        "title": "Cancel subscription",
+        "description": "Cancel the subscription for {workspaceName}. Stripe will be updated immediately.",
+        "cancelImmediatelyLabel": "Cancel immediately",
+        "cancelImmediatelyHintImmediate": "Access ends now. No refund is issued automatically.",
+        "cancelImmediatelyHintPeriodEnd": "Access continues until the current billing period ends.",
+        "reasonPlaceholder": "Reason (optional)...",
+        "back": "Back",
+        "cancelling": "Cancelling...",
+        "cancelImmediately": "Cancel immediately",
+        "cancelAtPeriodEnd": "Cancel at period end",
+        "successImmediate": "Subscription cancelled immediately.",
+        "successPeriodEnd": "Subscription scheduled for cancellation at period end.",
+        "error": "Something went wrong."
+      },
+      "reactivateDialog": {
+        "title": "Reactivate subscription",
+        "description": "Remove the scheduled cancellation for {workspaceName}. The subscription will continue to renew normally at the end of the current billing period.",
+        "reasonPlaceholder": "Reason (optional)...",
+        "back": "Back",
+        "reactivating": "Reactivating...",
+        "reactivate": "Reactivate subscription"
+      },
+      "manageDialog": {
+        "title": "Manage subscription",
+        "intro": "This subscription for {workspaceName} is scheduled to end at the current period boundary. Choose whether to keep billing active or end access immediately. Stripe and your database are updated together; changes apply only after the action completes successfully.",
+        "close": "Close",
+        "backToOptions": "Back to options",
+        "reactivateHeading": "Reactivate subscription",
+        "reactivateExplanation": "Clears the scheduled cancellation in Stripe and restores normal renewals. The workspace keeps paid access through the current period and into the next billing cycle unless you change the plan again.",
+        "reactivateOpen": "Continue",
+        "cancelImmediateHeading": "Cancel immediately",
+        "cancelImmediateExplanation": "Ends the subscription in Stripe right away and revokes paid access without waiting for the period end. This does not automatically issue refunds; use Stripe or your finance process if a credit is required.",
+        "cancelImmediateOpen": "Continue",
+        "cancelConfirmTitle": "Cancel subscription immediately",
+        "cancelConfirmDescription": "You are about to cancel the subscription for {workspaceName} immediately. Confirm only if the customer should lose paid access now.",
+        "reactivateSuccess": "Subscription reactivated. Scheduled cancellation was removed."
+      }
+    },
+    "promoCodes": {
+      "title": "Promo Codes",
+      "createCode": "Create Code",
+      "empty": "No promo codes yet. Create one to get started.",
+      "totalCount": "{count} code",
+      "totalCountPlural": "{count} codes",
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive",
+        "never": "Never"
+      },
+      "actions": {
+        "edit": "Edit",
+        "deactivate": "Deactivate",
+        "reactivate": "Reactivate",
+        "delete": "Delete"
+      },
+      "formDialog": {
+        "titleCreate": "Create Promo Code",
+        "titleEdit": "Edit Promo Code",
+        "editDescription": "Code and discount are fixed after creation. You can update limits, expiry, and referral owner.",
+        "cancel": "Cancel",
+        "saving": "Saving...",
+        "creating": "Creating...",
+        "saveChanges": "Save Changes",
+        "createCode": "Create Code",
+        "validation": {
+          "codeRequired": "Code is required.",
+          "codeFormat": "3–32 characters: letters, numbers, hyphens, underscores.",
+          "discountValueInvalid": "Discount value must be greater than 0.",
+          "discountValueGt0": "Discount value must be greater than 0.",
+          "maxRedemptionsGt0": "Max redemptions must be greater than 0.",
+          "percentageMax100": "Percentage discount cannot exceed 100."
+        }
+      },
+      "columns": {
+        "code": "Code",
+        "discount": "Discount",
+        "redemptions": "Redemptions",
+        "expires": "Expires",
+        "status": "Status",
+        "referralOwner": "Referral Owner",
+        "stripeCoupon": "Stripe Coupon",
+        "actions": "Actions"
+      },
+      "deleteDialog": {
+        "title": "Delete Promo Code",
+        "description": "This will permanently delete the promo code and all its redemption records. This cannot be undone.",
+        "confirm": "Delete"
+      }
+    },
+    "referrals": {
+      "title": "Referrals",
+      "empty": "No referrals yet. Referrals are created when a workspace subscribes using a promo code that has a referral owner.",
+      "totalCount": "{count} referral",
+      "totalCountPlural": "{count} referrals",
+      "promoStats": {
+        "title": "Performance by Promo Code",
+        "noData": "No data yet.",
+        "columns": {
+          "code": "Code",
+          "referrals": "Referrals",
+          "converted": "Converted",
+          "rate": "Rate",
+          "revenue": "Revenue"
+        }
+      },
+      "influencerStats": {
+        "title": "Influencer Performance",
+        "noData": "No data yet.",
+        "columns": {
+          "referrer": "Referrer",
+          "workspace": "Workspace",
+          "referrals": "Referrals",
+          "converted": "Converted",
+          "revenue": "Revenue"
+        }
+      },
+      "subscriptionStatus": {
+        "active": "Active",
+        "trialing": "Trial",
+        "past_due": "Past Due",
+        "canceled": "Canceled",
+        "incomplete": "Incomplete"
+      },
+      "columns": {
+        "promoCode": "Promo Code",
+        "referrer": "Referrer",
+        "referredWorkspace": "Referred Workspace",
+        "status": "Status",
+        "subscription": "Subscription",
+        "created": "Created"
+      },
+      "statusOptions": {
+        "all": "All",
+        "pending": "Pending",
+        "converted": "Converted",
+        "rewarded": "Rewarded"
+      }
+    },
+    "auditLog": {
+      "title": "Audit Log",
+      "empty": "No audit log entries found.",
+      "manage": "Manage",
+      "totalCount": "{count} entry",
+      "totalCountPlural": "{count} entries",
+      "columns": {
+        "action": "Action",
+        "target": "Target",
+        "admin": "Admin",
+        "reason": "Reason",
+        "date": "Date"
+      },
+      "filterOptions": {
+        "all": "All",
+        "ban_user": "Ban User",
+        "unban_user": "Unban User",
+        "soft_delete_user": "Soft Delete User",
+        "restore_user": "Restore User",
+        "hard_delete_user": "Hard Delete User",
+        "ban_workspace": "Ban Workspace",
+        "unban_workspace": "Unban Workspace",
+        "delete_workspace": "Delete Workspace",
+        "add_workspace_member": "Add Member",
+        "remove_workspace_member": "Remove Member",
+        "change_workspace_member_role": "Change Member Role",
+        "subscription_cancel_immediately": "Cancel Subscription",
+        "subscription_cancel_at_period_end": "Cancel at Period End",
+        "subscription_reactivated": "Reactivate Subscription",
+        "enterprise_assign": "Assign Enterprise",
+        "enterprise_remove": "Remove Enterprise"
+      },
+      "actionLabels": {
+        "ban_user": "Ban User",
+        "unban_user": "Unban User",
+        "soft_delete_user": "Soft Delete",
+        "restore_user": "Restore User",
+        "hard_delete_user": "Hard Delete",
+        "delete_user": "Delete User",
+        "ban_workspace": "Ban Workspace",
+        "unban_workspace": "Unban Workspace",
+        "delete_workspace": "Delete Workspace",
+        "add_workspace_member": "Add Member",
+        "remove_workspace_member": "Remove Member",
+        "change_workspace_member_role": "Change Member Role",
+        "subscription_cancel_immediately": "Cancel Subscription",
+        "subscription_cancel_at_period_end": "Cancel at Period End",
+        "subscription_reactivated": "Reactivate Subscription",
+        "enterprise_assign": "Assign Enterprise",
+        "enterprise_remove": "Remove Enterprise",
+        "platform_admin_invite_created": "Platform Admin Invite Created",
+        "platform_admin_invite_accepted": "Platform Admin Invite Accepted",
+        "platform_admin_invite_revoked": "Platform Admin Invite Revoked",
+        "platform_admin_invite_resent": "Platform Admin Invite Resent",
+        "platform_admin_invite_deleted": "Platform Admin Invite Deleted",
+        "platform_admin_role_updated": "Platform Admin Role Updated",
+        "platform_admin_disabled": "Platform Admin Disabled",
+        "platform_admin_enabled": "Platform Admin Enabled",
+        "platform_admin_removed": "Platform Admin Removed",
+        "platform_admin_deleted": "Platform Admin Deleted"
+      }
+    },
+    "usage": {
+      "title": "Platform Usage",
+      "description": "Observe every tracked event across workspaces. Use the filters to investigate abuse, runaway AI usage, or unexpected spikes.",
+      "empty": "No usage events match the current filters.",
+      "system": "system",
+      "filter": {
+        "window": "Window",
+        "metric": "Metric",
+        "all": "All",
+        "windowOptions": {
+          "1h": "1h",
+          "24h": "24h",
+          "7d": "7d",
+          "30d": "30d",
+          "All": "All"
+        }
+      },
+      "summaryCards": {
+        "events": "Events ({window})",
+        "eventsDescription": "Raw events across all workspaces",
+        "activeWorkspaces": "Active workspaces",
+        "activeWorkspacesDescription": "Distinct workspaces in the {window} window",
+        "metricsTracked": "Metrics tracked",
+        "metricsTrackedDescription": "Unique metric names seen",
+        "abuseThreshold": "Abuse threshold",
+        "abuseThresholdDescription": "Rows over this are highlighted below",
+        "volumeByMetric": "Volume by metric",
+        "noUsage": "No usage in this window.",
+        "topWorkspaces": "Top workspaces (possible abuse)",
+        "noActivity": "No workspace activity."
+      },
+      "columns": {
+        "when": "When",
+        "workspace": "Workspace",
+        "user": "User",
+        "event": "Event",
+        "metric": "Metric",
+        "value": "Value",
+        "eventId": "Event ID"
+      }
+    },
+    "enterprise": {
+      "title": "Enterprise Subscriptions",
+      "description": "Assign workspace-scoped custom enterprise subscriptions with negotiated pricing and entitlement overrides.",
+      "assign": "Assign Enterprise",
+      "edit": "Edit",
+      "remove": "Remove",
+      "removeConfirm": "Remove Enterprise Subscription",
+      "removeConfirmDesc": "This will revert the workspace to standard plan entitlements. The Stripe subscription will remain unchanged.",
+      "emptyState": "No enterprise subscriptions assigned yet.",
+      "totalCount": "{count} enterprise subscription",
+      "totalCountPlural": "{count} enterprise subscriptions",
+      "columns": {
+        "workspace": "Workspace",
+        "plan": "Plan",
+        "pricing": "Custom Pricing",
+        "pricingSuffixMo": "/mo",
+        "pricingSuffixYr": "/yr",
+        "status": "Status",
+        "renewalDate": "Renewal",
+        "assignedBy": "Assigned By",
+        "assignedAt": "Assigned"
+      },
+      "status": {
+        "active": "Active",
+        "trialing": "Trialing",
+        "past_due": "Past Due",
+        "canceled": "Canceled",
+        "incomplete": "Incomplete",
+        "upgrade_pending": "Upgrade Pending"
+      },
+      "form": {
+        "workspaceId": "Workspace ID",
+        "subscriptionId": "Subscription ID",
+        "customPriceMonthly": "Monthly Price (cents)",
+        "customPriceYearly": "Yearly Price (cents)",
+        "currency": "Currency",
+        "contractNotes": "Contract Notes",
+        "entitlementOverrides": "Entitlement Overrides (JSON)",
+        "enterprisePlanProductId": "Enterprise Stripe Product ID",
+        "reason": "Reason",
+        "save": "Save",
+        "cancel": "Cancel",
+        "invalidJson": "Invalid JSON in entitlement overrides.",
+        "validation": {
+          "currencyRequired": "Currency is required."
+        }
+      },
+      "toasts": {
+        "assigned": "Enterprise subscription assigned.",
+        "updated": "Enterprise subscription updated.",
+        "removed": "Enterprise subscription removed.",
+        "error": "Something went wrong."
+      }
+    },
+    "legal": {
+      "pageTitle": "Legal Documents",
+      "title": "Legal Documents",
+      "description": "Edit Terms of Service and Privacy Policy per locale.",
+      "save": "Save",
+      "saving": "Saving…",
+      "contentPlaceholder": "Enter document content…",
+      "lastUpdated": "Last updated {date}",
+      "documentTypes": {
+        "terms": "Terms of Service",
+        "privacy": "Privacy Policy"
+      },
+      "locales": {
+        "en": "English",
+        "tr": "Turkish",
+        "ru": "Russian",
+        "de": "German"
+      },
+      "toasts": {
+        "saved": "Document saved.",
+        "saveFailed": "Failed to save document."
+      }
+    },
+    "stats": {
+      "totalUsers": "Total Users",
+      "totalWorkspaces": "Total Workspaces",
+      "activeSubscriptions": "Active Subscriptions",
+      "pastDue": "Past Due",
+      "pendingInvites": "Pending Invites",
+      "invitesSent": "Invites Sent",
+      "totalMemberships": "Total Memberships",
+      "avgMemberships": "Avg Memberships / Workspace"
+    },
+    "userDetailDialog": {
+      "title": "User Details",
+      "notFound": "User no longer exists. They may have been permanently deleted.",
+      "adminActionsTitle": "Admin Actions",
+      "platformAdminNote": "Platform admins cannot be banned, deleted, or removed.",
+      "readOnlyNote": "You have read-only access. User management actions are not available for your role.",
+      "workspaces": "Workspaces ({count})",
+      "noWorkspaces": "No workspaces.",
+      "banReason": "Ban reason: {reason}",
+      "softDeletedOn": "Soft-deleted on {date}",
+      "badges": {
+        "softDeleted": "Soft Deleted",
+        "admin": "Admin"
+      },
+      "profile": {
+        "joined": "Joined {date}",
+        "deleted": "Deleted {date}"
+      },
+      "actions": {
+        "ban": {
+          "label": "Ban User",
+          "loading": "Banning...",
+          "confirmTitle": "Ban User",
+          "confirmDescription": "This will ban {email}. They will lose access to the platform.",
+          "confirmLabel": "Ban User",
+          "reasonPlaceholder": "Reason for ban (optional)..."
+        },
+        "unban": {
+          "label": "Unban User",
+          "loading": "Unbanning...",
+          "confirmTitle": "Unban User",
+          "confirmDescription": "This will restore access for {email}.",
+          "confirmLabel": "Unban User"
+        },
+        "softDelete": {
+          "label": "Soft Delete",
+          "loading": "Deleting...",
+          "confirmTitle": "Soft Delete User",
+          "confirmDescription": "{email} will be hidden from all queries and blocked from signing in. Their data is preserved and the account can be restored at any time.",
+          "confirmLabel": "Soft Delete",
+          "reasonPlaceholder": "Reason for soft deletion (required)..."
+        },
+        "restore": {
+          "label": "Restore User",
+          "loading": "Restoring...",
+          "confirmTitle": "Restore User",
+          "confirmDescription": "This will restore {email} to full active status. All memberships and data are intact.",
+          "confirmLabel": "Restore User",
+          "reasonPlaceholder": "Reason for restore (optional)..."
+        },
+        "hardDelete": {
+          "label": "Hard Delete",
+          "loading": "Deleting...",
+          "confirmTitle": "Hard Delete User",
+          "confirmDescription": "This will permanently delete {email}, all their memberships, invites, and remove their auth credentials. This cannot be undone.",
+          "confirmLabel": "Hard Delete Permanently",
+          "reasonPlaceholder": "Reason for permanent deletion (required)..."
+        }
+      }
+    },
+    "workspaceDetailDialog": {
+      "title": "Workspace Details",
+      "subscription": "Subscription",
+      "noActiveSubscription": "No active subscription.",
+      "pendingInvites": "Pending Invites ({count})",
+      "membersCount": "Members ({count})",
+      "noMembers": "No members yet.",
+      "created": "Created {date}",
+      "banReason": "Ban reason: {reason}",
+      "adminActionsTitle": "Admin Actions",
+      "readOnlyNote": "You have read-only access. Workspace management actions are not available for your role.",
+      "removeMember": "Remove member",
+      "actions": {
+        "banWorkspace": "Ban Workspace",
+        "unbanning": "Unbanning...",
+        "unbanWorkspace": "Unban Workspace",
+        "deleteWorkspace": "Delete Workspace",
+        "banConfirmTitle": "Ban Workspace",
+        "banConfirmDescription": "This will ban workspace \"{name}\". All members will lose access.",
+        "banConfirmLabel": "Ban Workspace",
+        "banReasonPlaceholder": "Reason for ban (optional)...",
+        "deleteConfirmTitle": "Delete Workspace",
+        "deleteConfirmDescription": "This will permanently delete \"{name}\" including all members, subscriptions, and data. This cannot be undone.",
+        "deleteConfirmLabel": "Delete Permanently",
+        "deleteReasonPlaceholder": "Reason for deletion (required)..."
+      },
+      "addMember": {
+        "dialogTitle": "Add Member to Workspace",
+        "cancel": "Cancel",
+        "adding": "Adding...",
+        "addMember": "Add Member",
+        "removalReasonPlaceholder": "Reason for removal (optional)...",
+        "removeConfirmTitle": "Remove Member",
+        "removeConfirmDescription": "Remove {name} from the workspace? They will lose all access.",
+        "removeConfirmLabel": "Remove Member",
+        "roleChangeConfirmTitle": "Change Member Role",
+        "roleChangeConfirmDescription": "Change {name}'s role to \"{role}\".",
+        "roleChangeConfirmLabel": "Change Role",
+        "roleChangeReasonPlaceholder": "Reason for role change (optional)...",
+        "fields": {
+          "userId": "User ID",
+          "userIdHint": "The UUID of the user from the Users table.",
+          "userIdPlaceholder": "Paste user UUID...",
+          "role": "Role",
+          "reason": "Reason",
+          "reasonPlaceholder": "Why is this member being added...",
+          "optional": "(optional)"
+        },
+        "roles": {
+          "member": "Member",
+          "admin": "Admin"
+        }
+      }
+    },
+    "promoCodeForm": {
+      "code": "Code",
+      "codePlaceholder": "e.g. LAUNCH20",
+      "discountType": "Discount Type",
+      "percentOff": "Percent Off",
+      "amountOff": "Amount Off (cents)",
+      "maxRedemptions": "Max Redemptions",
+      "maxRedemptionsOptional": "Max Redemptions (optional)",
+      "maxRedemptionsPlaceholder": "Unlimited",
+      "expiryDate": "Expiry Date (optional)",
+      "referralOwner": "Referral Owner User ID (optional)",
+      "referralOwnerPlaceholder": "UUID of the referrer (influencer/affiliate)",
+      "discountTypes": {
+        "percentage": "Percentage (%)",
+        "fixed": "Fixed Amount"
+      }
+    },
+    "planForm": {
+      "name": "Name",
+      "slug": "Slug",
+      "description": "Description",
+      "descriptionOptional": "(optional)",
+      "billingModel": "Billing Model",
+      "interval": "Interval",
+      "price": "Price",
+      "priceSuffix": "(blank = custom pricing)",
+      "currency": "Currency",
+      "globalYearlyDiscountHint": "Yearly discount is managed globally above and applies to every plan.",
+      "stripeProductId": "Stripe Product ID",
+      "stripePriceId": "Stripe Price ID",
+      "optional": "(optional)",
+      "featuresJson": "Features (JSON)",
+      "featuresLabel": "Features",
+      "limitsJson": "Limits (JSON)",
+      "limitsLabel": "Limits",
+      "jsonI18nTitle": "{field} — Translations",
+      "jsonI18nHint": "Override the default JSON for users in this language. Leave blank to fall back to the default.",
+      "active": "Active",
+      "activeHint": "(visible to users on billing page)",
+      "i18nTitle": "Translations",
+      "i18nActive": "Active",
+      "i18nName": "Name ({locale})",
+      "i18nDescription": "Description ({locale})",
+      "i18nFeaturesJson": "Features JSON ({locale})",
+      "i18nLimitsJson": "Limits JSON ({locale})",
+      "i18nNamePlaceholder": "Plan name in this language",
+      "i18nDescriptionPlaceholder": "Plan description in this language",
+      "i18nHint": "Translations override the default values for users in that language."
+    }
+  },
+  "legal": {
+    "terms": {
+      "pageTitle": "Terms of Service",
+      "title": "Terms of Service",
+      "fallback": "Terms of Service content is not yet available."
+    },
+    "privacy": {
+      "pageTitle": "Privacy Policy",
+      "title": "Privacy Policy",
+      "fallback": "Privacy Policy content is not yet available."
+    }
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "loading": "Saving…",
+    "validation": {
+      "emailRequired": "Email is required.",
+      "emailInvalid": "Please enter a valid email address.",
+      "uuidInvalid": "Must be a valid UUID.",
+      "slugRequired": "Slug is required.",
+      "slugInvalid": "Slug must be lowercase letters, numbers, and hyphens only.",
+      "jsonInvalid": "Must be valid JSON."
+    },
+    "roles": {
+      "owner": "Owner",
+      "admin": "Admin",
+      "member": "Member"
+    },
+    "theme": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    }
+  },
+  "language": {
+    "select": "Language",
+    "en": "English",
+    "tr": "Türkçe",
+    "ru": "Русский",
+    "de": "Deutsch"
+  },
+  "email": {
+    "platformAdminInvite": {
+      "subject": "You've been invited as a {appName} platform admin",
+      "heading": "Platform admin invitation",
+      "body": "{inviterName} has invited you to join {appName} as a platform administrator.",
+      "cta": "Accept invitation",
+      "footer": "This link expires in 48 hours. If you did not expect this invitation, you can ignore this email."
+    },
+    "invite": {
+      "subject": "You've been invited to join {workspaceName}",
+      "heading": "You've been invited",
+      "body": "{inviterName} has invited you to join {workspaceName}.",
+      "cta": "Accept invitation",
+      "footer": "This link expires in 48 hours. If you did not expect this invitation, you can ignore this email."
+    },
+    "passwordReset": {
+      "subject": "Reset your password",
+      "heading": "Reset your password",
+      "body": "We received a request to reset the password for your {appName} account. Click the button below to choose a new password.",
+      "cta": "Reset password",
+      "footer": "This link expires in 30 minutes. If you did not request a password reset, you can safely ignore this email."
+    },
+    "passwordResetOAuthOnly": {
+      "subject": "Sign in with {providers} instead",
+      "heading": "Sign in with your connected account",
+      "body": "We received a password reset request for your {appName} account, but it uses {providers} for sign-in — not a password.",
+      "cta": "Sign in",
+      "footer": "If you did not request this, you can safely ignore this email."
+    },
+    "passwordChanged": {
+      "subject": "Your {appName} password was changed",
+      "heading": "Password changed",
+      "body": "Your {appName} account password was changed on {changedAt}. If this wasn't you, contact us immediately.",
+      "cta": "Contact support",
+      "footer": "If you did not change your password, contact us immediately."
+    },
+    "otp": {
+      "subject": "Your {appName} verification code",
+      "heading": "Your verification code",
+      "body": "Use the code below to verify your identity. It expires in {expiration}.",
+      "expiration": "60 seconds",
+      "footer": "If you did not request this code, you can safely ignore this email. Never share this code with anyone."
+    },
+    "verification": {
+      "subject": "Verify your email address",
+      "heading": "Verify your email",
+      "body": "Thanks for signing up for {appName}. Click the button below to verify your email address.",
+      "cta": "Verify email",
+      "footer": "If you did not create an account, you can safely ignore this email."
+    }
+  },
+  "errors": {
+    "somethingWentWrong": "Something went wrong.",
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you're looking for doesn't exist or has been moved.",
+      "goHome": "Go home",
+      "goBack": "Go back"
+    },
+    "unexpected": {
+      "title": "Something went wrong",
+      "description": "An unexpected error occurred. You can try again or return to the home page.",
+      "errorId": "Error ID",
+      "tryAgain": "Try again",
+      "goHome": "Go home"
+    }
+  }
+}

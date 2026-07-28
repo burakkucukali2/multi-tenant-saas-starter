@@ -1,0 +1,2122 @@
+{
+  "metadata": {
+    "defaultTitle": "Launchpad",
+    "titleTemplate": "%s | Launchpad",
+    "siteName": "Launchpad",
+    "description": "Die produktionsreife SaaS-Grundlage. Auth, Arbeitsbereiche, Abrechnung und ein ausgefeiltes Designsystem — starten Sie in Tagen, nicht Monaten.",
+    "pages": {
+      "home": {
+        "title": "Launchpad",
+        "description": "Produktionsreife SaaS-Basis mit Auth, Arbeitsbereichen, Abrechnung und einem ausgereiften Designsystem. Bringen Sie Ihr Produkt in Tagen live."
+      },
+      "login": {
+        "title": "Launchpad - Anmelden",
+        "description": "Melden Sie sich bei Launchpad an, um auf Arbeitsbereiche, Abrechnung und Team-Einstellungen zuzugreifen."
+      },
+      "forgotPassword": {
+        "title": "Launchpad - Passwort vergessen",
+        "description": "Fordern Sie einen sicheren Link an, um Ihr Launchpad-Passwort zurückzusetzen."
+      },
+      "resetPassword": {
+        "title": "Launchpad - Passwort zurücksetzen",
+        "description": "Legen Sie ein neues Passwort fest und erhalten Sie wieder Zugriff auf Ihr Launchpad-Konto."
+      },
+      "verify2fa": {
+        "title": "Launchpad - Zwei-Faktor-Prüfung",
+        "description": "Bestätigen Sie Ihren zweiten Faktor, um die Anmeldung bei Launchpad abzuschließen."
+      },
+      "onboarding": {
+        "title": "Launchpad - Einrichtung",
+        "description": "Vervollständigen Sie Profil und Arbeitsbereich, um Launchpad zu nutzen."
+      },
+      "platformOnboarding": {
+        "title": "Launchpad - Plattform-Admin-Einrichtung",
+        "description": "Vervollständigen Sie Ihr Plattform-Admin-Profil für den Zugriff auf das Admin-Panel."
+      },
+      "banned": {
+        "title": "Launchpad - Konto gesperrt",
+        "description": "Dieses Konto wurde gesperrt. Kontaktieren Sie den Support, wenn das ein Fehler ist."
+      },
+      "deleted": {
+        "title": "Launchpad - Konto gelöscht",
+        "description": "Dieses Konto wurde gelöscht. Sie können ein neues Konto erstellen oder den Support kontaktieren."
+      },
+      "inviteAccept": {
+        "title": "Launchpad - Einladung annehmen",
+        "description": "Prüfen und akzeptieren Sie Ihre Arbeitsbereich-Einladung auf Launchpad."
+      },
+      "themeCheckPage": {
+        "title": "Launchpad - Design-Prüfung",
+        "description": "Interne Theme- und Token-Vorschau für Launchpad."
+      },
+      "privacy": {
+        "title": "Launchpad - Datenschutz",
+        "description": "Wie Launchpad personenbezogene Daten erhebt, nutzt und schützt."
+      },
+      "terms": {
+        "title": "Launchpad - Nutzungsbedingungen",
+        "description": "Bedingungen für die Nutzung der Launchpad-Plattform und -Dienste."
+      },
+      "workspaces": {
+        "title": "Launchpad - Arbeitsbereiche",
+        "description": "Sehen und öffnen Sie Ihre Launchpad-Arbeitsbereiche, Mitglieder und Aktivitäten."
+      },
+      "workspaceDashboard": {
+        "title": "Launchpad - Arbeitsbereich",
+        "description": "Übersicht, Kennzahlen und Schnellaktionen für diesen Arbeitsbereich in Launchpad."
+      },
+      "workspaceProjects": {
+        "title": "Launchpad - Projekte",
+        "description": "Verwalten Sie Projekte und Delivery in diesem Launchpad-Arbeitsbereich."
+      },
+      "workspaceSettings": {
+        "title": "Launchpad - Arbeitsbereich-Einstellungen",
+        "description": "Profil, Mitglieder, Sicherheit und Einstellungen des Arbeitsbereichs aktualisieren."
+      },
+      "workspaceBilling": {
+        "title": "Launchpad - Abonnements",
+        "description": "Pläne, Rechnungen und Abonnementänderungen für diesen Arbeitsbereich verwalten."
+      },
+      "workspacePaymentMethods": {
+        "title": "Launchpad - Zahlungsmethoden",
+        "description": "Gespeicherte Karten und Zahlungswiederherstellung für diesen Arbeitsbereich verwalten."
+      },
+      "workspaceInvoices": {
+        "title": "Launchpad - Rechnungen",
+        "description": "Rechnungshistorie prüfen und Stripe-Rechnungen für diesen Arbeitsbereich herunterladen."
+      },
+      "admin": {
+        "title": "Launchpad - Admin",
+        "description": "Plattform-Admin-Überblick, Kennzahlen und operative Shortcuts."
+      },
+      "adminAuditLogs": {
+        "title": "Launchpad - Prüfprotokoll",
+        "description": "Sicherheitsrelevante Ereignisse auf der Plattform durchsuchen und prüfen."
+      },
+      "adminBilling": {
+        "title": "Launchpad - Abonnements",
+        "description": "Abonnements, Rechnungen und Stripe-Abrechnung für Admins."
+      },
+      "adminPlans": {
+        "title": "Launchpad - Pläne",
+        "description": "Katalogpläne, Preise und Berechtigungen für Kundinnen und Kunden konfigurieren."
+      },
+      "adminPromoCodes": {
+        "title": "Launchpad - Promo-Codes",
+        "description": "Aktionscodes und Rabatte erstellen und verwalten."
+      },
+      "adminReferrals": {
+        "title": "Launchpad - Empfehlungen",
+        "description": "Empfehlungsleistung und Prämien über die Plattform verfolgen."
+      },
+      "adminUsage": {
+        "title": "Launchpad - Nutzung",
+        "description": "Produktnutzung, Limits und Verbrauchssignale überwachen."
+      },
+      "adminUsers": {
+        "title": "Launchpad - Benutzer",
+        "description": "Profile, Rollen und Kontostatus von Plattformnutzerinnen und -nutzern suchen."
+      },
+      "adminWorkspaces": {
+        "title": "Launchpad - Arbeitsbereiche",
+        "description": "Als Admin Arbeitsbereiche, Mitgliedschaften und Abrechnungsverknüpfung prüfen."
+      },
+      "adminEnterprise": {
+        "title": "Launchpad - Enterprise",
+        "description": "Enterprise-Verträge, Funktionen und Kontoverwaltung."
+      },
+      "adminLegal": {
+        "title": "Launchpad - Rechtliches",
+        "description": "Lokalisierte Rechtstexte für Kundinnen und Kunden bearbeiten."
+      },
+      "adminPlatformAdmins": {
+        "title": "Launchpad - Plattform-Admins",
+        "description": "Plattform-Administratoren, Rollen und Einladungen verwalten."
+      },
+      "profile": {
+        "title": "Launchpad - Profil",
+        "description": "Profil, Passwort und Zwei-Faktor-Authentifizierung verwalten."
+      }
+    }
+  },
+  "nav": {
+    "features": "Funktionen",
+    "pricing": "Preise",
+    "testimonials": "Referenzen",
+    "signIn": "Anmelden",
+    "getStarted": "Loslegen",
+    "goToWorkspaces": "Zu Arbeitsbereichen",
+    "goToAdminPanel": "Admin-Panel",
+    "brand": "Launchpad",
+    "profile": "Profil",
+    "menuNavigating": "Weiterleitung…"
+  },
+  "hero": {
+    "badge": "Jetzt in der öffentlichen Beta",
+    "headline": "Starten Sie Ihr SaaS in <accent>Tagen, nicht Monaten</accent>",
+    "description": "Eine produktionsreite Grundlage mit Auth, Arbeitsbereichen, Abrechnung und einem ausgefeilten Designsystem. Hören Sie auf, Boilerplate zu bauen. Beginnen Sie mit Ihrem Produkt.",
+    "cta": "Loslegen",
+    "github": "Auf GitHub ansehen",
+    "stats": {
+      "teams": "Gestartete Teams",
+      "uptime": "Uptime-SLA",
+      "setup": "Einrichtungszeit",
+      "compliant": "Konform"
+    }
+  },
+  "features": {
+    "sectionTitle": "Alles, was Sie zum Start brauchen",
+    "auth": {
+      "title": "Auth sofort einsatzbereit",
+      "description": "OAuth mit Google, Magic Links, Sitzungsverwaltung und Onboarding-Flow — ab dem ersten Tag produktionsbereit."
+    },
+    "workspaces": {
+      "title": "Multi-Arbeitsbereich-Unterstützung",
+      "description": "Jeder Benutzer erhält seinen eigenen Arbeitsbereich mit Slug-basiertem Routing, rollenbasiertem Zugriff und Mitgliederverwaltung."
+    },
+    "billing": {
+      "title": "Abrechnung & Abonnements",
+      "description": "Stripe-Integration mit Plänen, Nutzungsmessung, Rechnungen und Kundenportal — vorkonfiguriert und einsatzbereit."
+    },
+    "designSystem": {
+      "title": "Designsystem inklusive",
+      "description": "Eine ausgefeilte Komponentenbibliothek auf Tailwind v4 mit Dark Mode, CSS-Tokens und einheitlichem Spacing."
+    },
+    "database": {
+      "title": "Supabase-Datenbank",
+      "description": "Row-Level-Security, typisierte Abfragen, Echtzeit-Subscriptions und S3-kompatibler Speicher."
+    },
+    "deploy": {
+      "title": "In Minuten deployen",
+      "description": "Ein-Klick-Deployment auf Vercel, Umgebungsvariablen-Vorlagen und eine Schritt-für-Schritt-Anleitung."
+    }
+  },
+  "socialProof": {
+    "builtOn": "Gebaut auf dem Stack, dem Sie vertrauen",
+    "stackLogoAlts": {
+      "vercel": "Vercel",
+      "supabase": "Supabase",
+      "stripe": "Stripe",
+      "nextjs": "Next.js",
+      "tailwind": "Tailwind CSS"
+    },
+    "lovedBy": "Geliebt von Entwicklern",
+    "testimonials": {
+      "sarah": {
+        "quote": "Wir sind in weniger als einer Woche von null zu einem funktionierenden Multi-Arbeitsbereich-SaaS gekommen. Auth und Arbeitsbereich-Setup allein haben uns einen Monat Arbeit gespart.",
+        "author": "Sarah Kim",
+        "role": "CTO, Formify"
+      },
+      "marcus": {
+        "quote": "Das Designsystem ist wirklich gut. Es ist nicht nur ein Shadcn-Klon — hinter den Tokens und dem Spacing steckt echtes Durchdenken.",
+        "author": "Marcus Webb",
+        "role": "Gründer, Loopdesk"
+      },
+      "priya": {
+        "quote": "Ich habe dieses Jahr vier Boilerplates ausprobiert. Dies ist das erste, bei dem ich nicht die ersten zwei Tage mit der Ordnerstruktur gekämpft habe.",
+        "author": "Priya Nair",
+        "role": "Indie-Hackerin"
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Preise",
+    "sectionTitle": "Einfache, transparente Preise",
+    "sectionDescription": "Wählen Sie einen Plan, der zu Ihrem Team passt. Upgraden Sie, wenn Sie bereit sind. Keine versteckten Gebühren.",
+    "mostPopular": "Am beliebtesten",
+    "currentPlan": "Aktueller Plan",
+    "yourPlan": "Dein Plan",
+    "contactUs": "Kontakt",
+    "cta": {
+      "currentPlan": "Aktueller Plan",
+      "contactSales": "Vertrieb kontaktieren",
+      "getStarted": "Loslegen",
+      "redirecting": "Weiterleitung...",
+      "upgrade": "Upgraden",
+      "downgrade": "Downgraden",
+      "downgradeScheduled": "Geplant"
+    },
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "$0",
+        "description": "Für Solo-Entwickler und Nebenprojekte.",
+        "cta": "Loslegen"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "$29",
+        "period": "/Mo",
+        "description": "Für wachsende Teams, die echte Produkte bauen.",
+        "cta": "Loslegen"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "Individuell",
+        "description": "Für große Teams mit Compliance-Anforderungen.",
+        "cta": "Kontakt"
+      }
+    },
+    "features": {
+      "oneWorkspace": "1 Arbeitsbereich",
+      "upTo3Members": "Bis zu 3 Teammitglieder",
+      "coreAuth": "Basis-Auth & Onboarding",
+      "communitySupport": "Community-Support",
+      "5gbStorage": "5 GB Speicher",
+      "unlimitedWorkspaces": "Unbegrenzte Arbeitsbereiche",
+      "unlimitedMembers": "Unbegrenzte Teammitglieder",
+      "advancedRbac": "Erweitertes RBAC",
+      "prioritySupport": "Prioritäts-E-Mail-Support",
+      "50gbStorage": "50 GB Speicher",
+      "customDomain": "Eigene Domain",
+      "auditLogs": "Audit-Logs",
+      "everythingInPro": "Alles aus Pro",
+      "ssoSaml": "SSO / SAML",
+      "slaGuarantee": "SLA-Garantie",
+      "dedicatedSupport": "Dedizierter Support",
+      "unlimitedStorage": "Unbegrenzter Speicher",
+      "customIntegrations": "Individuelle Integrationen",
+      "soc2Report": "SOC-2-Bericht"
+    },
+    "monthly": "Monatlich",
+    "yearly": "Jährlich",
+    "toggleBilling": "Abrechnungszeitraum umschalten",
+    "savePercent": "{pct}% sparen",
+    "yearlyNote": "Jährlich abgerechnet mit {total}/Jahr ({discountPct}% Rabatt)"
+  },
+  "cta": {
+    "title": "Ihr nächstes Produkt beginnt hier",
+    "description": "Hören Sie auf, Auth, Abrechnung und Infrastruktur zusammenzustückeln. Erhalten Sie eine vollständige Grundlage und starten Sie am ersten Tag.",
+    "primaryAction": "Loslegen",
+    "secondaryAction": "Preise ansehen"
+  },
+  "footer": {
+    "tagline": "Die produktionsreite SaaS-Grundlage für moderne Teams.",
+    "allRightsReserved": "Alle Rechte vorbehalten.",
+    "groups": {
+      "Product": "Produkt",
+      "Developers": "Entwickler",
+      "Company": "Unternehmen",
+      "Legal": "Rechtliches"
+    },
+    "links": {
+      "features": "Funktionen",
+      "pricing": "Preise",
+      "changelog": "Änderungsprotokoll",
+      "roadmap": "Roadmap",
+      "documentation": "Dokumentation",
+      "github": "GitHub",
+      "apiReference": "API-Referenz",
+      "status": "Status",
+      "about": "Über uns",
+      "blog": "Blog",
+      "careers": "Karriere",
+      "contact": "Kontakt",
+      "privacyPolicy": "Datenschutzrichtlinie",
+      "termsOfService": "Nutzungsbedingungen",
+      "cookiePolicy": "Cookie-Richtlinie"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Willkommen zurück",
+      "subtitle": "Melden Sie sich an, um fortzufahren",
+      "secureSignIn": "oder mit E-Mail anmelden",
+      "agreeText": "Mit der Anmeldung stimmen Sie unseren",
+      "termsOfService": "Nutzungsbedingungen",
+      "and": "und",
+      "privacyPolicy": "Datenschutzrichtlinie",
+      "continueWithGoogle": "Weiter mit Google",
+      "signOut": "Abmelden",
+      "email": "E-Mail",
+      "emailPlaceholder": "sie@beispiel.de",
+      "password": "Passwort",
+      "passwordPlaceholder": "Ihr Passwort",
+      "signIn": "Anmelden",
+      "signingIn": "Anmeldung…",
+      "redirecting": "Weiterleitung zu Ihrem Arbeitsbereich…",
+      "noAccount": "Kein Konto?",
+      "signUp": "Registrieren",
+      "orContinueWith": "oder fortfahren mit",
+      "emailConfirmed": "Ihre E-Mail wurde bestätigt. Sie können sich jetzt anmelden.",
+      "confirmationError": "E-Mail-Bestätigung fehlgeschlagen. Bitte versuchen Sie es erneut.",
+      "emailLinkInvalidOrExpired": "Der E-Mail-Link ist ungültig oder abgelaufen",
+      "errors": {
+        "invalidCredentials": "Ungültige E-Mail oder Passwort.",
+        "emailNotVerified": "Bitte bestätigen Sie Ihre E-Mail vor der Anmeldung.",
+        "accountNotFound": "Kein Konto mit dieser E-Mail gefunden.",
+        "tooManyRequests": "Zu viele Versuche. Bitte versuchen Sie es später.",
+        "unexpected": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+      },
+      "forgotPassword": "Passwort vergessen?",
+      "validation": {
+        "emailRequired": "E-Mail ist erforderlich.",
+        "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+        "passwordRequired": "Passwort ist erforderlich."
+      }
+    },
+    "signup": {
+      "title": "Konto erstellen",
+      "subtitle": "Registrieren Sie sich, um loszulegen",
+      "email": "E-Mail",
+      "emailPlaceholder": "sie@beispiel.de",
+      "password": "Passwort",
+      "passwordPlaceholder": "Mind. 8 Zeichen",
+      "confirmPassword": "Passwort bestätigen",
+      "confirmPasswordPlaceholder": "Passwort wiederholen",
+      "passwordMatch": "Passwörter stimmen überein",
+      "passwordMismatch": "Passwörter stimmen noch nicht überein",
+      "createAccount": "Konto erstellen",
+      "creatingAccount": "Konto wird erstellt…",
+      "continueWithGoogle": "Weiter mit Google",
+      "orContinueWith": "oder fortfahren mit",
+      "alreadyHaveAccount": "Bereits ein Konto?",
+      "signIn": "Anmelden",
+      "agreeText": "Mit der Registrierung stimmen Sie unseren",
+      "termsOfService": "Nutzungsbedingungen",
+      "and": "und",
+      "privacyPolicy": "Datenschutzrichtlinie",
+      "checkEmail": "E-Mail prüfen",
+      "checkEmailDescription": "Wir haben einen Bestätigungslink an {email} gesendet. Klicken Sie auf den Link, um Ihr Konto zu aktivieren.",
+      "errors": {
+        "emailAlreadyExists": "Ein Konto mit dieser E-Mail existiert bereits.",
+        "weakPassword": "Passwort ist zu schwach. Verwenden Sie mindestens 8 Zeichen mit Großbuchstaben und einer Zahl.",
+        "unexpected": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+      },
+      "validation": {
+        "emailRequired": "E-Mail ist erforderlich.",
+        "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+        "passwordRequired": "Passwort ist erforderlich.",
+        "passwordMin": "Passwort muss mindestens 8 Zeichen lang sein.",
+        "passwordUppercase": "Passwort muss mindestens einen Großbuchstaben enthalten.",
+        "passwordNumber": "Passwort muss mindestens eine Zahl enthalten.",
+        "confirmPasswordRequired": "Bitte bestätigen Sie Ihr Passwort.",
+        "confirmPasswordMatch": "Passwörter stimmen nicht überein."
+      }
+    },
+    "mfa": {
+      "validation": {
+        "codeFormat": "Der Code muss 6 Ziffern haben.",
+        "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+      },
+      "verifyTitle": "Zwei-Faktor-Authentifizierung",
+      "verifySubtitle": "Wir haben einen 6-stelligen Code an Ihre E-Mail gesendet. Geben Sie ihn unten ein.",
+      "code": "Bestätigungscode",
+      "codePlaceholder": "000000",
+      "verify": "Bestätigen",
+      "verifying": "Überprüfung…",
+      "backToSignIn": "Zurück zur Anmeldung",
+      "sendingCode": "Code wird gesendet…",
+      "resendCode": "Code erneut senden",
+      "resendIn": "Erneut senden in {seconds}s",
+      "codeSent": "Ein neuer Code wurde an Ihre E-Mail gesendet.",
+      "errors": {
+        "invalidCode": "Ungültiger Code. Bitte versuchen Sie es erneut.",
+        "expiredCode": "Dieser Code ist abgelaufen. Bitte fordern Sie einen neuen an.",
+        "tooManyAttempts": "Zu viele Fehlversuche. Bitte melden Sie sich erneut an.",
+        "rateLimited": "Zu viele Anfragen. Bitte warten Sie, bevor Sie einen neuen Code anfordern.",
+        "sendFailed": "Code konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+        "unexpected": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+      },
+      "enroll": {
+        "title": "Zwei-Faktor-Authentifizierung aktivieren",
+        "description": "Wir senden bei jeder Anmeldung einen 6-stelligen Code an Ihre E-Mail.",
+        "codeLabel": "Bestätigungscode",
+        "codePlaceholder": "000000",
+        "confirm": "2FA aktivieren",
+        "confirming": "Bestätigung…",
+        "success": "Zwei-Faktor-Authentifizierung aktiviert.",
+        "checkEmail": "E-Mail prüfen",
+        "checkEmailDescription": "Wir haben einen 6-stelligen Code an Ihre E-Mail gesendet. Geben Sie ihn unten ein, um 2FA zu aktivieren.",
+        "errors": {
+          "invalidCode": "Ungültiger Code. Bitte versuchen Sie es erneut.",
+          "expiredCode": "Dieser Code ist abgelaufen. Bitte fordern Sie einen neuen an.",
+          "tooManyAttempts": "Zu viele Fehlversuche. Bitte versuchen Sie es erneut.",
+          "sendFailed": "Code konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+          "unexpected": "2FA konnte nicht aktiviert werden. Bitte versuchen Sie es erneut."
+        }
+      },
+      "disable": {
+        "title": "Zwei-Faktor-Authentifizierung deaktivieren",
+        "description": "Wir senden einen 6-stelligen Code an Ihre E-Mail zur Bestätigung.",
+        "codeLabel": "Bestätigungscode",
+        "codePlaceholder": "000000",
+        "confirm": "2FA deaktivieren",
+        "confirming": "Deaktivierung…",
+        "success": "Zwei-Faktor-Authentifizierung deaktiviert.",
+        "checkEmail": "E-Mail prüfen",
+        "checkEmailDescription": "Wir haben einen 6-stelligen Code an Ihre E-Mail gesendet. Geben Sie ihn unten ein, um 2FA zu deaktivieren.",
+        "errors": {
+          "invalidCode": "Ungültiger Code. Bitte versuchen Sie es erneut.",
+          "expiredCode": "Dieser Code ist abgelaufen. Bitte fordern Sie einen neuen an.",
+          "tooManyAttempts": "Zu viele Fehlversuche. Bitte versuchen Sie es erneut.",
+          "sendFailed": "Code konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+          "unexpected": "2FA konnte nicht deaktiviert werden. Bitte versuchen Sie es erneut."
+        }
+      },
+      "status": {
+        "enabled": "Aktiviert — bei jeder Anmeldung wird ein E-Mail-Code abgefragt.",
+        "disabled": "Nicht aktiviert",
+        "enableButton": "2FA aktivieren",
+        "disableButton": "2FA deaktivieren"
+      }
+    },
+    "forgotPassword": {
+      "title": "Passwort vergessen?",
+      "subtitle": "Geben Sie Ihre E-Mail ein, und wir senden Ihnen einen Link zum Zurücksetzen.",
+      "email": "E-Mail",
+      "emailPlaceholder": "sie@beispiel.de",
+      "submit": "Link senden",
+      "submitting": "Wird gesendet…",
+      "successTitle": "E-Mail prüfen",
+      "successDescription": "Falls ein Konto für {email} existiert, erhalten Sie in Kürze einen Link zum Zurücksetzen.",
+      "backToLogin": "Zurück zur Anmeldung",
+      "errors": {
+        "unexpected": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+      }
+    },
+    "resetPassword": {
+      "title": "Neues Passwort festlegen",
+      "subtitle": "Geben Sie ein neues Passwort für Ihr Konto ein.",
+      "verifying": "Link wird überprüft…",
+      "newPassword": "Neues Passwort",
+      "newPasswordPlaceholder": "Mind. 12 Zeichen",
+      "confirmPassword": "Neues Passwort bestätigen",
+      "confirmPasswordPlaceholder": "Passwort wiederholen",
+      "updatePassword": "Passwort aktualisieren",
+      "updating": "Aktualisierung…",
+      "updateFailed": "Passwort konnte nicht aktualisiert werden. Bitte fordern Sie einen neuen Link an.",
+      "successTitle": "Passwort aktualisiert",
+      "successDescription": "Ihr Passwort wurde geändert. Weiterleitung zur Anmeldung…",
+      "passwordMatch": "Passwörter stimmen überein",
+      "passwordMismatch": "Passwörter stimmen noch nicht überein",
+      "linkErrorTitle": "Dieser Zurücksetzungslink ist ungültig",
+      "linkErrorDescription": "Der Link ist möglicherweise abgelaufen oder wurde bereits verwendet. Fordern Sie einen neuen an.",
+      "linkExpiredDescription": "Dieser Zurücksetzungslink ist abgelaufen. Fordern Sie einen neuen an.",
+      "linkUsedDescription": "Dieser Zurücksetzungslink wurde bereits verwendet. Fordern Sie einen neuen an.",
+      "requestNewLink": "Neuen Link anfordern",
+      "backToLogin": "Zurück zur Anmeldung",
+      "strength": {
+        "label": "Passwortstärke",
+        "weak": "Schwach",
+        "fair": "Mittel",
+        "good": "Gut",
+        "strong": "Stark"
+      },
+      "validation": {
+        "passwordRequired": "Passwort ist erforderlich.",
+        "passwordMin": "Passwort muss mindestens 12 Zeichen lang sein.",
+        "passwordUppercase": "Passwort muss mindestens einen Großbuchstaben enthalten.",
+        "passwordNumber": "Passwort muss mindestens eine Zahl enthalten.",
+        "confirmPasswordRequired": "Bitte bestätigen Sie Ihr Passwort.",
+        "confirmPasswordMatch": "Passwörter stimmen nicht überein.",
+        "passwordReused": "Wählen Sie ein Passwort, das Sie kürzlich nicht verwendet haben."
+      }
+    },
+    "platformOnboarding": {
+      "title": "Admin-Profil einrichten",
+      "subtitle": "Vervollständigen Sie Ihr Profil für das Plattform-Admin-Panel",
+      "subtitleVerified": "Ihre E-Mail ist bestätigt. Schließen Sie die Einrichtung ab, indem Sie Ihr Profil vervollständigen.",
+      "emailVerifiedTitle": "E-Mail erfolgreich bestätigt",
+      "emailVerifiedDescription": "Sie sind angemeldet. Schließen Sie die folgenden Schritte ab, um Ihren Plattform-Admin-Zugang zu aktivieren.",
+      "fullName": "Vollständiger Name",
+      "fullNamePlaceholder": "Max Mustermann",
+      "language": "Sprache",
+      "theme": "Design",
+      "themeLight": "Hell",
+      "themeDark": "Dunkel",
+      "themeSystem": "System",
+      "continue": "Weiter zum Admin-Panel",
+      "continuing": "Speichern...",
+      "languages": {
+        "en": "Englisch",
+        "tr": "Türkisch",
+        "ru": "Russisch",
+        "de": "Deutsch"
+      },
+      "validation": {
+        "fullNameMin": "Der vollständige Name muss mindestens 2 Zeichen haben.",
+        "fullNameMax": "Der vollständige Name darf höchstens 100 Zeichen haben."
+      }
+    },
+    "onboarding": {
+      "title": "Arbeitsbereich einrichten",
+      "subtitle": "Erzählen Sie uns etwas über sich",
+      "fullName": "Vollständiger Name",
+      "fullNamePlaceholder": "Max Mustermann",
+      "fullNameDescription": "So werden Sie Ihren Teammitgliedern angezeigt.",
+      "workspaceName": "Arbeitsbereichsname",
+      "workspaceNamePlaceholder": "Acme GmbH",
+      "workspaceNameDescription": "Der Name Ihres Unternehmens oder Teams.",
+      "createWorkspace": "Arbeitsbereich erstellen",
+      "creatingWorkspace": "Arbeitsbereich wird erstellt...",
+      "footerNote": "Sie können diese Einstellungen später ändern.",
+      "validation": {
+        "fullNameMin": "Der vollständige Name muss mindestens 2 Zeichen haben.",
+        "fullNameMax": "Der vollständige Name darf höchstens 100 Zeichen haben.",
+        "workspaceNameMin": "Der Arbeitsbereichsname muss mindestens 2 Zeichen haben.",
+        "workspaceNameMax": "Der Arbeitsbereichsname darf höchstens 100 Zeichen haben."
+      }
+    },
+    "banned": {
+      "title": "Konto gesperrt",
+      "description": "Ihr Konto wurde von einem Administrator gesperrt. Sie können auf keine Arbeitsbereiche zugreifen.",
+      "contactSupport": "Wenn Sie glauben, dass dies ein Fehler ist, kontaktieren Sie bitte den Support.",
+      "backToSignIn": "Zurück zur Anmeldung",
+      "pageTitle": "Konto gesperrt"
+    },
+    "deleted": {
+      "title": "Konto gelöscht",
+      "description": "Ihr Konto wurde zur Löschung vorgemerkt. Sie können nicht mehr auf Ihre Arbeitsbereiche oder Daten zugreifen.",
+      "contactSupport": "Wenn Sie glauben, dass dies ein Fehler ist, kontaktieren Sie bitte den Support zur Wiederherstellung.",
+      "backToSignIn": "Zurück zur Anmeldung",
+      "pageTitle": "Konto gelöscht"
+    }
+  },
+  "invite": {
+    "notFound": {
+      "title": "Ungültige Einladung",
+      "description": "Dieser Einladungslink ist ungültig oder existiert nicht. Er wurde möglicherweise gelöscht."
+    },
+    "revoked": {
+      "title": "Einladung widerrufen",
+      "description": "Diese Einladung wurde von einem Administrator widerrufen. Bitten Sie um eine neue."
+    },
+    "expired": {
+      "title": "Einladung abgelaufen",
+      "description": "Dieser Einladungslink ist abgelaufen. Bitten Sie den Administrator, ihn erneut zu senden."
+    },
+    "used": {
+      "title": "Bereits angenommen",
+      "description": "Diese Einladung wurde bereits verwendet.",
+      "goToWorkspaces": "Zu Arbeitsbereichen"
+    },
+    "wrongAccount": {
+      "title": "Falsches Konto",
+      "description": "Diese Einladung wurde an eine andere E-Mail gesendet. Sie sind derzeit als {userEmail} angemeldet.",
+      "hint": "Melden Sie sich mit dem richtigen Konto an und öffnen Sie den Link erneut.",
+      "signInDifferent": "Mit anderem Konto anmelden"
+    },
+    "joining": {
+      "title": "Beitritt zum Arbeitsbereich…",
+      "description": "Bitte warten Sie, während wir Ihren Zugang einrichten."
+    },
+    "success": {
+      "title": "Willkommen an Bord!",
+      "description": "Sie sind dem Arbeitsbereich erfolgreich beigetreten.",
+      "redirecting": "Sie werden zu Ihrem Arbeitsbereich weitergeleitet…",
+      "goToWorkspaces": "Zu Arbeitsbereichen"
+    },
+    "error": {
+      "title": "Einladung konnte nicht angenommen werden",
+      "fallback": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+      "goToWorkspaces": "Zu Arbeitsbereichen"
+    },
+    "platform": {
+      "goToSetup": "Einrichtung fortsetzen",
+      "redirecting": "Weiterleitung zur Profil-Einrichtung…",
+      "goToAdmin": "Zum Admin-Panel"
+    },
+    "platformAuth": {
+      "title": "Plattform-Admin-Konto einrichten",
+      "description": "Sie wurden als Plattform-Administrator für {email} eingeladen. Erstellen Sie Ihr Konto, um fortzufahren.",
+      "orCreateWithPassword": "Oder Konto mit Passwort erstellen",
+      "verificationPending": {
+        "title": "E-Mail prüfen",
+        "description": "Wir haben einen Bestätigungslink an {email} gesendet. Öffnen Sie ihn, um die Einrichtung Ihres Plattform-Admin-Kontos fortzusetzen.",
+        "hint": "E-Mail nicht erhalten?",
+        "resentHint": "Ein neuer Bestätigungslink wurde gesendet.",
+        "resendVerification": "Bestätigungs-E-Mail erneut senden",
+        "resending": "Wird gesendet…",
+        "resent": "Bestätigungs-E-Mail gesendet.",
+        "resendError": "Bestätigungs-E-Mail konnte nicht gesendet werden.",
+        "restartSignup": "Anderes Passwort verwenden"
+      },
+      "errors": {
+        "emailMismatch": "Sie müssen die eingeladene E-Mail-Adresse verwenden.",
+        "inviteInvalid": "Diese Einladung ist nicht mehr gültig."
+      }
+    },
+    "errors": {
+      "INVITE_ALREADY_PENDING": "Eine Einladung für diese E-Mail steht bereits aus.",
+      "INVITE_NOT_FOUND": "Diese Einladung existiert nicht.",
+      "INVITE_ALREADY_ACCEPTED": "Diese Einladung wurde bereits angenommen.",
+      "INVITE_REVOKED": "Diese Einladung wurde widerrufen.",
+      "INVITE_EXPIRED": "Diese Einladung ist abgelaufen.",
+      "INVITE_NOT_PENDING": "Diese Einladung ist nicht mehr gültig.",
+      "INVITE_NOT_ARCHIVED": "Nur archivierte Einladungen können dauerhaft entfernt werden.",
+      "EMAIL_MISMATCH": "Diese Einladung wurde an eine andere E-Mail gesendet.",
+      "INVITE_INVALID": "Diese Einladung ist nicht mehr gültig.",
+      "ALREADY_MEMBER": "Dieser Benutzer ist bereits Mitglied.",
+      "PROFILE_NOT_FOUND": "Ihr Profil konnte nicht gefunden werden.",
+      "FORBIDDEN": "Sie haben keine Berechtigung für diese Aktion.",
+      "PLATFORM_ADMIN_CANNOT_JOIN_WORKSPACE": "Plattform-Admins können keinen Arbeitsbereichen beitreten.",
+      "PLATFORM_ADMIN_CANNOT_CREATE_WORKSPACE": "Plattform-Admins können keine Arbeitsbereiche erstellen.",
+      "UNKNOWN": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+    }
+  },
+  "workspace": {
+    "leave": {
+      "success": "Sie haben den Arbeitsbereich verlassen."
+    }
+  },
+  "workspaces": {
+    "title": "Ihre Arbeitsbereiche",
+    "subtitle": "Wählen Sie einen Arbeitsbereich",
+    "openWorkspace": "{name} öffnen",
+    "switchingWorkspace": "Arbeitsbereich wird gewechselt…",
+    "empty": {
+      "title": "Noch keine Arbeitsbereiche",
+      "description": "Erstellen Sie Ihren ersten Arbeitsbereich.",
+      "createWorkspace": "Arbeitsbereich erstellen"
+    }
+  },
+  "sidebar": {
+    "general": "Allgemein",
+    "dashboard": "Dashboard",
+    "projects": "Projekte",
+    "settings": "Einstellungen",
+    "switchWorkspace": "Arbeitsbereich wechseln",
+    "upgradePlan": "Plan upgraden",
+    "upgradePlanSub": "Alle Funktionen freischalten",
+    "collaboration": "Zusammenarbeit",
+    "members": "Mitglieder",
+    "operations": "Operationen",
+    "billingOverview": "Abrechnung",
+    "subscription": "Abonnement",
+    "paymentMethods": "Zahlungsmethoden",
+    "invoices": "Rechnungen",
+    "usage": "Nutzung",
+    "configuration": "Konfiguration",
+    "profile": "Profil"
+  },
+  "workspaceProjects": {
+    "title": "Projekte",
+    "description": "Erstellen und verwalten Sie Projekte in diesem Arbeitsbereich."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Übersicht Ihres Arbeitsbereichs",
+    "new": "Neu",
+    "stats": {
+      "totalProjects": "Projekte gesamt",
+      "teamMembers": "Teammitglieder",
+      "activity": "Aktivität",
+      "noProjects": "Noch keine Projekte",
+      "justYou": "Bisher nur Sie",
+      "noActivity": "Noch keine Aktivität"
+    },
+    "emptyProjects": {
+      "title": "Noch keine Projekte",
+      "description": "Erstellen Sie Ihr erstes Projekt, um zusammenzuarbeiten.",
+      "createProject": "Projekt erstellen"
+    },
+    "analytics": {
+      "sections": {
+        "overview": "Management-Übersicht",
+        "performance": "Leistungsanalyse",
+        "insights": "Workspace-Einblicke",
+        "activity": "Aktivitätsfeed",
+        "resources": "Ressourcenüberwachung"
+      },
+      "vsLastPeriod": "vs. Vorperiode",
+      "kpis": {
+        "activeUsers": "Aktive Nutzer",
+        "totalProjects": "Projekte gesamt",
+        "apiRequests": "API-Anfragen",
+        "storageUsage": "Speichernutzung"
+      },
+      "charts": {
+        "activityTrend": "Aktivitätstrend",
+        "activityTrendDescription": "Sitzungen und Ereignisse der letzten 12 Monate",
+        "usageTrend": "Nutzungstrend",
+        "usageTrendDescription": "API- und KI-Verbrauch im Monatsvergleich",
+        "growth": "Teamwachstum",
+        "growthDescription": "Aktive Mitglieder im Arbeitsbereich",
+        "heatmap": "Engagement-Heatmap",
+        "heatmapDescription": "Aktivitätsintensität nach Tag und Tageszeit"
+      },
+      "insights": {
+        "topProjects": "Aktivste Projekte",
+        "topUsers": "Aktivste Nutzer",
+        "featureAdoption": "Feature-Adoption",
+        "aiUsage": "KI-Nutzung",
+        "healthScore": "Workspace-Gesundheit",
+        "healthScoreDescription": "Composite-Score aus Aktivität, Nutzung und Zuverlässigkeit",
+        "activityScore": "Aktivitätswert",
+        "actions": "Aktionen",
+        "prompts": "Prompts",
+        "tokens": "Tokens",
+        "workflows": "Workflows"
+      },
+      "timeline": {
+        "title": "Letzte Aktivität",
+        "description": "Neueste Ereignisse zu Projekten, Team und Infrastruktur"
+      },
+      "resources": {
+        "storage": "Speicherverbrauch",
+        "storageCenter": "Genutzt",
+        "apiUsage": "API-Nutzung (7T)",
+        "processing": "Verarbeitungsvolumen",
+        "requests": "Anfragentrends (24h)"
+      },
+      "empty": {
+        "noActivity": "Noch keine Aktivität",
+        "noAnalytics": "Keine Analysen verfügbar",
+        "waitingForData": "Warte auf Daten"
+      }
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "backToWorkspace": "Zurück zum Arbeitsbereich",
+    "toggleNav": "Navigation umschalten",
+    "toggleBillingNav": "Abrechnungsnavigation umschalten",
+    "permission": {
+      "ownerOnlyTitle": "Zugriff nur für Eigentümer",
+      "ownerOnlyDescription": "Nur der Arbeitsbereichseigentümer kann Zahlungsmethoden, Rechnungen und Abonnement-Abrechnung in diesem Arbeitsbereich einsehen und verwalten. Wenden Sie sich an den Eigentümer, wenn Änderungen nötig sind."
+    },
+    "sidebar": {
+      "workspace": "Arbeitsbereich",
+      "account": "Konto",
+      "general": "Allgemein",
+      "members": "Mitglieder",
+      "billing": "Abonnements",
+      "paymentMethods": "Zahlungsmethoden",
+      "invoices": "Rechnungen",
+      "usage": "Nutzung",
+      "dangerZone": "Gefahrenzone",
+      "profile": "Profil"
+    },
+    "profile": {
+      "title": "Profil",
+      "description": "Verwalten Sie Ihre persönlichen Kontoeinstellungen.",
+      "personalInfo": "Persönliche Informationen",
+      "personalInfoDescription": "Aktualisieren Sie Ihren Anzeigenamen.",
+      "fullName": "Vollständiger Name",
+      "fullNamePlaceholder": "Max Mustermann",
+      "email": "E-Mail",
+      "emailDescription": "Ihre E-Mail kann hier nicht geändert werden.",
+      "saveChanges": "Änderungen speichern",
+      "saving": "Speichern…",
+      "saved": "Profil aktualisiert.",
+      "saveFailed": "Profil konnte nicht aktualisiert werden.",
+      "security": "Sicherheit",
+      "securityDescription": "Verwalten Sie Ihr Passwort und die Zwei-Faktor-Authentifizierung.",
+      "twoFactor": "Zwei-Faktor-Authentifizierung",
+      "twoFactorDescription": "Fügen Sie eine zusätzliche Sicherheitsebene mit einer Authenticator-App hinzu.",
+      "changePassword": "Passwort ändern",
+      "changePasswordDescription": "Senden Sie einen Link zum Zurücksetzen an Ihre E-Mail.",
+      "sendResetEmail": "Link senden",
+      "sendingResetEmail": "Wird gesendet…",
+      "passwordResetSent": "E-Mail zum Zurücksetzen gesendet. Prüfen Sie Ihren Posteingang.",
+      "passwordResetFailed": "E-Mail zum Zurücksetzen konnte nicht gesendet werden.",
+      "validation": {
+        "fullNameMin": "Der vollständige Name muss mindestens 2 Zeichen haben."
+      }
+    },
+    "general": {
+      "title": "Allgemein",
+      "description": "Verwalten Sie den Namen und die Kennung Ihres Arbeitsbereichs.",
+      "workspaceDetails": "Arbeitsbereich-Details",
+      "workspaceDetailsDescription": "Aktualisieren Sie den Anzeigenamen.",
+      "workspaceName": "Arbeitsbereichsname",
+      "workspaceNamePlaceholder": "Mein Arbeitsbereich",
+      "workspaceNameEmpty": "Arbeitsbereichsname darf nicht leer sein.",
+      "slug": "Slug",
+      "slugDescription": "Der Slug wird in URLs verwendet und kann nicht geändert werden.",
+      "saveChanges": "Änderungen speichern",
+      "saving": "Speichern…",
+      "changesSaved": "Änderungen gespeichert.",
+      "workspaceNameUpdated": "Arbeitsbereichsname aktualisiert.",
+      "workspaceNameUpdateFailed": "Name konnte nicht aktualisiert werden.",
+      "workspaceDeleted": "Arbeitsbereich gelöscht.",
+      "workspaceDeleteFailed": "Arbeitsbereich konnte nicht gelöscht werden."
+    },
+    "members": {
+      "title": "Mitglieder",
+      "description": "Verwalten Sie den Zugriff auf diesen Arbeitsbereich.",
+      "teamMembers": "Teammitglieder",
+      "noInvitationsSent": "Noch keine Einladungen gesendet.",
+      "noInvitationsSentDescription": "Laden Sie Teammitglieder ein, um ihnen Zugang zu geben.",
+      "membersCount": "{count} Mitglied",
+      "membersCountPlural": "{count} Mitglieder",
+      "invitations": "Einladungen",
+      "pendingInvitation": "{count} ausstehende Einladung",
+      "pendingInvitations": "{count} ausstehende Einladungen",
+      "noPendingInvitations": "Keine ausstehenden Einladungen.",
+      "archivedCount": "{count, plural, one {# archivierte Einladung.} other {# archivierte Einladungen.}}",
+      "showArchived": "Archiv anzeigen",
+      "showArchivedCount": "{count, plural, one {# archivierte Einladung anzeigen} other {# archivierte Einladungen anzeigen}}",
+      "hideArchived": "Archiv ausblenden",
+      "inviteMember": "Mitglied einladen",
+      "joined": "Beigetreten {date}",
+      "you": "(Sie)",
+      "inviteSent": "Einladung gesendet!"
+    },
+    "memberToasts": {
+      "removed": "Mitglied entfernt.",
+      "removeFailed": "Mitglied konnte nicht entfernt werden.",
+      "roleUpdated": "Mitgliederrolle aktualisiert.",
+      "roleUpdateFailed": "Rolle konnte nicht aktualisiert werden."
+    },
+    "inviteDialog": {
+      "title": "Mitglied einladen",
+      "description": "Senden Sie eine E-Mail-Einladung. Der Link läuft nach 48 Stunden ab.",
+      "emailAddress": "E-Mail-Adresse",
+      "emailPlaceholder": "kollege@firma.de",
+      "role": "Rolle",
+      "sendInvite": "Einladung senden",
+      "sending": "Wird gesendet…",
+      "alreadyPending": "Eine Einladung für diese E-Mail steht bereits aus.",
+      "sendError": "Einladung konnte nicht gesendet werden. Bitte versuchen Sie es erneut."
+    },
+    "inviteToasts": {
+      "cancelled": "Einladung widerrufen.",
+      "cancelFailed": "Einladung konnte nicht widerrufen werden.",
+      "resent": "Einladung erneut gesendet.",
+      "resentFailed": "Einladung konnte nicht erneut gesendet werden.",
+      "deleted": "Archivierte Einladung entfernt.",
+      "deleteFailed": "Archivierte Einladung konnte nicht entfernt werden."
+    },
+    "deleteArchivedDialog": {
+      "title": "Archivierte Einladung entfernen",
+      "description": "Archivierte Einladung für {email} dauerhaft entfernen? Dies kann nicht rückgängig gemacht werden.",
+      "confirm": "Dauerhaft entfernen",
+      "deleting": "Wird entfernt…"
+    },
+    "revokeDialog": {
+      "title": "Einladung widerrufen",
+      "description": "Einladung für {email} widerrufen? Der Link wird ungültig.",
+      "confirm": "Einladung widerrufen",
+      "cancelling": "Widerruf…",
+      "resendTitle": "Erneut senden",
+      "cancelTitle": "Einladung widerrufen"
+    },
+    "inviteStatus": {
+      "pending": "Ausstehend",
+      "accepted": "Angenommen",
+      "expired": "Abgelaufen",
+      "revoked": "Widerrufen"
+    },
+    "inviteRow": {
+      "invited": "Eingeladen {date}",
+      "invitedBy": "Eingeladen {date} von {name}",
+      "expires": "· läuft ab {date}"
+    },
+    "removeDialog": {
+      "leaveTitle": "Arbeitsbereich verlassen",
+      "removeTitle": "Mitglied entfernen",
+      "leaveDescription": "Möchten Sie diesen Arbeitsbereich wirklich verlassen? Sie verlieren sofort den Zugang.",
+      "removeDescription": "{name} aus diesem Arbeitsbereich entfernen? Der Zugang wird sofort entzogen.",
+      "leaveConfirm": "Verlassen",
+      "removeConfirm": "Mitglied entfernen",
+      "removing": "Entfernen…"
+    },
+    "billing": {
+      "title": "Abonnements",
+      "yourPlan": "Dein Plan",
+      "mostPopular": "Am beliebtesten",
+      "description": "Verwalten Sie Ihr Abonnement und Ihre Zahlungsdaten.",
+      "subscriptionActivated": "Abonnement aktiviert",
+      "subscriptionActivatedDescription": "Ihr Plan ist jetzt aktiv. Vielen Dank für Ihr Abonnement.",
+      "activating": "Abonnement wird aktiviert…",
+      "activatingDescription": "Dies dauert normalerweise einige Sekunden.",
+      "redirectingToCheckout": "Weiterleitung zur Kasse…",
+      "takingLonger": "Dauert länger als erwartet",
+      "takingLongerDescription": "Ihr Abonnement wird möglicherweise noch verarbeitet. Aktualisieren Sie die Seite in einem Moment.",
+      "noPermission": "Nur Arbeitsbereichseigentümer können Abonnements verwalten.",
+      "renewsOn": "Verlängert sich am {date}",
+      "accessUntil": "Zugang bis {date}",
+      "billedMonthly": "Monatlich abgerechnet",
+      "billedYearly": "Jährlich abgerechnet",
+      "unknownPlan": "Aktueller Plan",
+      "cancelSubscription": "Abbrechen",
+      "resumeSubscription": "Abonnement fortsetzen",
+      "cancelScheduledDowngrade": "Aktuellen Plan behalten",
+      "cancellationScheduled": "Kündigung geplant",
+      "cancellationScheduledDescription": "Ihr Abonnement wird am {date} gekündigt. Bis dahin haben Sie weiterhin Zugang.",
+      "scheduledDowngrade": "Wechsel zu {plan} geplant",
+      "scheduledDowngradeDescription": "Ihr Plan ändert sich am {date}. Bis dahin haben Sie vollen Zugang.",
+      "paymentFailed": "Zahlung fehlgeschlagen",
+      "paymentFailedDescription": "Wir konnten Ihre Karte nicht belasten. Aktualisieren Sie Ihre Zahlungsmethode vor dem {date}, um den Zugang nicht zu verlieren.",
+      "upgradeSuccess": "Auf {plan} aufgerüstet. Änderungen treten sofort in Kraft.",
+      "downgradeScheduled": "Wechsel zu {plan} für {date} geplant.",
+      "cancelDialog": {
+        "title": "Abonnement kündigen",
+        "description": "Ihr Abonnement bleibt bis {date} aktiv. Es erfolgt keine weitere Abbuchung.",
+        "confirm": "Ja, kündigen",
+        "confirming": "Wird gekündigt…",
+        "back": "Abonnement behalten"
+      },
+      "resumeDialog": {
+        "title": "Abonnement behalten",
+        "description": "Dadurch wird Ihr Abonnement reaktiviert und alle geplanten Änderungen werden abgebrochen.",
+        "confirm": "Ja, behalten",
+        "confirming": "Wird gespeichert…",
+        "back": "Zurück"
+      },
+      "planChangeDialog": {
+        "upgradeTitle": "Plan upgraden",
+        "downgradeTitle": "Plan downgraden",
+        "from": "Aktueller Plan",
+        "to": "Neuer Plan",
+        "noPlan": "Kein Plan",
+        "upgradeEffectTitle": "Sofort wirksam",
+        "upgradeEffectDescription": "Die neuen Plan-Funktionen stehen sofort nach der Bestätigung bereit.",
+        "prorationTitle": "Anteilige Berechnung",
+        "prorationDescription": "Sie zahlen nur für die verbleibende Zeit im aktuellen Abrechnungszeitraum.",
+        "downgradeEffectTitle": "Wirksam zum Periodenende",
+        "downgradeEffectDescription": "Sie behalten Ihren aktuellen Plan bis {date}. Der neue Plan beginnt danach.",
+        "downgradeEffectDescriptionNoDate": "Sie behalten Ihren aktuellen Plan bis zum Ende des Abrechnungszeitraums.",
+        "confirmUpgrade": "Upgrade bestätigen",
+        "confirmDowngrade": "Downgrade planen",
+        "confirming": "Wird verarbeitet…",
+        "cancel": "Abbrechen",
+        "upgradePending": "Zahlung für {plan} wird verarbeitet. Ihr Plan wird nach Bestätigung aktiviert.",
+        "prorationLoading": "Betrag wird berechnet…",
+        "prorationAmountDue": "Für den verbleibenden Zeitraum Ihres Abrechnungszeitraums werden {amount} heute berechnet.",
+        "freePrice": "Kostenlos",
+        "paymentMethodTitle": "Zahlungsmethode",
+        "noPaymentMethod": "Fügen Sie vor dem Upgrade eine Zahlungsmethode hinzu.",
+        "useAnotherCard": "Andere Karte verwenden",
+        "useDefaultCard": "Standardkarte verwenden"
+      },
+      "paymentMethods": {
+        "title": "Zahlungsmethoden",
+        "description": "Gespeicherte Karten für Verlängerungen und Upgrades verwalten.",
+        "defaultBadge": "Standard",
+        "cardSummary": "{brand} ···· {last4}",
+        "expires": "Läuft ab am {date}",
+        "makeDefault": "Als Standard festlegen",
+        "remove": "Entfernen",
+        "onlyCardRemoveHint": "Fügen Sie zuerst eine weitere Karte hinzu, um diese zu entfernen.",
+        "manageCard": "Kartenaktionen",
+        "addCard": "Karte hinzufügen",
+        "addCardTitle": "Zahlungsmethode hinzufügen",
+        "saveCard": "Karte speichern",
+        "cancel": "Abbrechen",
+        "loading": "Zahlungsmethoden werden geladen…",
+        "loadingForm": "Sicheres Kartenformular wird vorbereitet…",
+        "empty": "Noch keine gespeicherten Karten.",
+        "emptyDescription": "Fügen Sie eine Karte für Verlängerungen und Plan-Upgrades hinzu.",
+        "addSuccess": "Zahlungsmethode gespeichert.",
+        "defaultUpdated": "Standard-Zahlungsmethode aktualisiert.",
+        "removeSuccess": "Zahlungsmethode entfernt.",
+        "actionFailed": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+        "retrySuccess": "Zahlung erfolgreich abgeschlossen.",
+        "retryFailed": "Zahlung konnte nicht abgeschlossen werden."
+      },
+      "paymentRecovery": {
+        "title": "Zahlung fehlgeschlagen",
+        "description": "Ihre Standard-Zahlungsmethode konnte nicht belastet werden. Wählen Sie eine andere Karte oder fügen Sie eine neue hinzu und versuchen Sie es erneut.",
+        "loading": "Gespeicherte Karten werden geladen…",
+        "addNewCard": "Neue Karte hinzufügen",
+        "retryPayment": "Zahlung erneut versuchen"
+      },
+      "upcomingInvoice": {
+        "title": "Nächste Zahlung",
+        "summary": "{amount}",
+        "summaryWithDate": "{amount} am {date}"
+      },
+      "invoices": {
+        "view": "Ansehen",
+        "download": "Herunterladen",
+        "retry": "Erneut versuchen",
+        "loadMore": "Mehr laden",
+        "empty": "Noch keine Rechnungen",
+        "emptyDescription": "Workspace-Rechnungen erscheinen hier, sobald Abrechnungsaktivität beginnt.",
+        "actionFailed": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+        "retrySuccess": "Zahlung erfolgreich abgeschlossen.",
+        "retryFailed": "Zahlung konnte nicht abgeschlossen werden.",
+        "retryRequiresAction": "Für diese Zahlung ist eine zusätzliche Authentifizierung erforderlich.",
+        "period": "{start} – {end}",
+        "paymentMethod": "Bezahlt mit {method}",
+        "columns": {
+          "invoice": "Rechnung",
+          "date": "Datum",
+          "amount": "Betrag",
+          "status": "Status",
+          "actions": "Aktionen"
+        },
+        "status": {
+          "paid": "Bezahlt",
+          "open": "Offen",
+          "draft": "Entwurf",
+          "void": "Storniert",
+          "uncollectible": "Uneinbringlich",
+          "failed": "Fehlgeschlagen",
+          "refunded": "Erstattet"
+        }
+      },
+      "cancelSuccess": "Das Abonnement wird am Ende des Abrechnungszeitraums gekündigt.",
+      "resumeSuccess": "Geplante Änderung entfernt. Ihr Abonnement läuft normal weiter.",
+      "actionFailed": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+      "downgradeAlreadyScheduled": "Für diesen Abrechnungszeitraum ist bereits ein Wechsel auf einen niedrigeren Plan geplant. Heben Sie die geplante Änderung zuerst auf, um einen anderen Plan zu wählen.",
+      "downgradeActionsBlockedHint": "Ein Downgrade ist bereits geplant. Verwenden Sie oben „Aktuellen Plan behalten“, um es zuerst abzubrechen.",
+      "scheduledDowngradePlansNotice": "Solange bereits ein Planwechsel zum Periodenende geplant ist, können keine weiteren Downgrades geplant werden.",
+      "enterprise": {
+        "title": "Enterprise-Abonnement",
+        "badge": "Enterprise",
+        "negotiatedPrice": "Ausgehandelter Preis",
+        "renewalDate": "Verlängerungsdatum",
+        "month": "Monat",
+        "year": "Jahr",
+        "customEntitlements": "Benutzerdefinierte Berechtigungen",
+        "unlimited": "Unbegrenzt",
+        "seats": "Plätze",
+        "projects": "Projekte",
+        "auditLogs": "Audit-Log",
+        "prioritySupport": "Prioritätssupport",
+        "analytics": "Analytik",
+        "contactSales": "Wenden Sie sich an Ihren Account-Manager, um Ihren Enterprise-Vertrag zu ändern."
+      },
+      "promoCode": "Haben Sie einen Promo-Code?",
+      "promoCodePlaceholder": "z.B. LAUNCH20",
+      "apply": "Anwenden",
+      "remove": "Entfernen",
+      "upgradePending": "Zahlung für {plan} wird verarbeitet. Ihr Plan wird nach Zahlungsbestätigung aktiviert."
+    },
+    "paymentMethods": {
+      "title": "Zahlungsmethoden",
+      "description": "Gespeicherte Karten für Verlängerungen, Upgrades und Zahlungswiederherstellung verwalten.",
+      "noSubscription": "Starten Sie auf der Abonnements-Seite ein Abonnement, bevor Sie Zahlungsmethoden hinzufügen."
+    },
+    "invoices": {
+      "title": "Rechnungen",
+      "description": "Prüfen Sie die Rechnungshistorie, laden Sie PDFs herunter und wiederholen Sie fehlgeschlagene Zahlungen.",
+      "noSubscription": "Starten Sie auf der Abonnements-Seite ein Abonnement, bevor Rechnungen verfügbar sind."
+    },
+    "usage": {
+      "title": "Nutzung",
+      "description": "Verfolgen Sie den Verbrauch dieses Arbeitsbereichs im aktuellen Abrechnungszeitraum.",
+      "currentPlan": "Plan: {planName}",
+      "noSubscription": "Kein aktives Abonnement — Nutzung wird monatlich erfasst.",
+      "usageThisPeriod": "Nutzung in diesem Zeitraum"
+    },
+    "danger": {
+      "title": "Gefahrenzone",
+      "description": "Unwiderrufliche und destruktive Aktionen. Gehen Sie vorsichtig vor.",
+      "deleteWorkspace": "Arbeitsbereich löschen",
+      "deleteWorkspaceDescription": "{workspaceName} und alle Daten dauerhaft löschen. Diese Aktion kann nicht rückgängig gemacht werden. Alle Mitglieder verlieren sofort den Zugang.",
+      "onlyOwnerCanDelete": "Nur der Eigentümer kann diesen Arbeitsbereich löschen.",
+      "deleteConfirmLabel": "Arbeitsbereich löschen",
+      "deleteConfirmPending": "Wird gelöscht…",
+      "deleteConfirmHint": "Geben Sie zur Bestätigung {workspaceName} ein."
+    }
+  },
+  "admin": {
+    "confirmDialog": {
+      "cancel": "Abbrechen",
+      "processing": "Verarbeitung...",
+      "reasonPlaceholder": "Grund (optional)...",
+      "reasonRequired": "Ein Grund ist erforderlich."
+    },
+    "toasts": {
+      "userBanned": "Benutzer gesperrt.",
+      "userBanFailed": "Benutzer konnte nicht gesperrt werden.",
+      "userUnbanned": "Sperre aufgehoben.",
+      "userUnbanFailed": "Sperre konnte nicht aufgehoben werden.",
+      "userDeleted": "Benutzer gelöscht.",
+      "userDeleteFailed": "Benutzer konnte nicht gelöscht werden.",
+      "userSoftDeleted": "Benutzer vorläufig gelöscht.",
+      "userSoftDeleteFailed": "Vorläufige Löschung fehlgeschlagen.",
+      "userRestored": "Benutzer wiederhergestellt.",
+      "userRestoreFailed": "Wiederherstellung fehlgeschlagen.",
+      "userHardDeleted": "Benutzer endgültig gelöscht.",
+      "userHardDeleteFailed": "Endgültige Löschung fehlgeschlagen.",
+      "workspaceBanned": "Arbeitsbereich gesperrt.",
+      "workspaceBanFailed": "Arbeitsbereich konnte nicht gesperrt werden.",
+      "workspaceUnbanned": "Arbeitsbereich-Sperre aufgehoben.",
+      "workspaceUnbanFailed": "Sperre konnte nicht aufgehoben werden.",
+      "workspaceDeleted": "Arbeitsbereich gelöscht.",
+      "workspaceDeleteFailed": "Arbeitsbereich konnte nicht gelöscht werden.",
+      "memberAdded": "Mitglied hinzugefügt.",
+      "memberAddFailed": "Mitglied konnte nicht hinzugefügt werden.",
+      "memberRemoved": "Mitglied entfernt.",
+      "memberRemoveFailed": "Mitglied konnte nicht entfernt werden.",
+      "memberRoleChanged": "Rolle geändert.",
+      "memberRoleChangeFailed": "Rolle konnte nicht geändert werden.",
+      "billingSettingsSaved": "Jahresrabatt gespeichert.",
+      "billingSettingsFailed": "Rabatt konnte nicht gespeichert werden.",
+      "planCreated": "Plan erstellt.",
+      "planCreateFailed": "Plan konnte nicht erstellt werden.",
+      "planUpdated": "Plan aktualisiert.",
+      "planUpdateFailed": "Plan konnte nicht aktualisiert werden.",
+      "planDeleted": "Plan gelöscht.",
+      "planDeleteFailed": "Plan konnte nicht gelöscht werden.",
+      "promoCreated": "Promo-Code erstellt.",
+      "promoCreateFailed": "Promo-Code konnte nicht erstellt werden.",
+      "promoDeactivateFailed": "Promo-Code konnte nicht deaktiviert werden.",
+      "promoReactivateFailed": "Promo-Code konnte nicht reaktiviert werden.",
+      "promoDeleted": "Promo-Code gelöscht.",
+      "promoDeleteFailed": "Promo-Code konnte nicht gelöscht werden.",
+      "promoUpdated": "Promo-Code aktualisiert.",
+      "promoUpdateFailed": "Promo-Code konnte nicht aktualisiert werden."
+    },
+    "overview": {
+      "title": "Übersicht",
+      "description": "Plattformzustand, Nutzung und Abrechnung auf einen Blick."
+    },
+    "overviewAnalytics": {
+      "sections": {
+        "platformOverview": "Plattformübersicht",
+        "platformOverviewDescription": "Aktuelle Summen für Nutzer, Workspaces, Mitgliedschaften und Abonnements.",
+        "platformActivity": "Plattformaktivität",
+        "platformActivityDescription": "Nutzungsvolumen und aktivste Workspaces im gewählten Zeitraum.",
+        "billingDistribution": "Abrechnungsverteilung",
+        "billingDistributionDescription": "Status- und Planmix aus den neuesten Abonnementdatensätzen.",
+        "workspaceActivity": "Workspace-Aktivität",
+        "workspaceActivityDescription": "Workspaces mit der größten Mitgliederbasis."
+      },
+      "usageWindows": {
+        "24h": "24 Std.",
+        "1h": "1 Std.",
+        "7d": "7 T.",
+        "30d": "30 T.",
+        "all": "Gesamt"
+      },
+      "usageByMetric": "Nutzung nach Metrik",
+      "usageByMetricDescription": "Ereignisvolumen in den letzten {window}.",
+      "topUsageWorkspaces": "Aktivste Workspaces",
+      "topUsageWorkspacesDescription": "Workspaces mit den meisten Nutzungsereignissen im Zeitraum.",
+      "subscriptionsByStatus": "Abonnements nach Status",
+      "subscriptionsByStatusDescription": "Verteilung aus den neuesten Abonnementdatensätzen.",
+      "subscriptionsByPlan": "Abonnements nach Plan",
+      "subscriptionsByPlanDescription": "Planmix bei abgerechneten Workspaces.",
+      "largestWorkspaces": "Größte Workspaces",
+      "largestWorkspacesDescription": "Nach Mitgliederzahl sortiert.",
+      "statusActive": "Aktiv",
+      "statusTrialing": "Testphase",
+      "statusPastDue": "Überfällig",
+      "statusCanceled": "Gekündigt",
+      "statusIncomplete": "Unvollständig",
+      "pastDueClear": "Alle Abonnements in Ordnung",
+      "pastDueCount": "Überfällig: {count}",
+      "unknownPlan": "Unbekannter Plan",
+      "metricLabel": "{name}",
+      "avgMembersDescription": "Durchschnittlich {value} Mitglieder pro Workspace",
+      "usageEventsKpi": "Nutzungsereignisse ({window})",
+      "usageEventsDescription": "{workspaces} aktive Workspaces im Zeitraum",
+      "usageUnavailable": "Nutzungsdaten für Ihre Rolle nicht verfügbar",
+      "usageRowMeta": "{events} Ereignisse · {metrics} Metriken",
+      "noPlan": "Kein Plan",
+      "memberCount": "{count} Mitglieder",
+      "noWorkspaces": "Keine Workspaces gefunden.",
+      "noUsageActivity": "Keine Nutzung in diesem Zeitraum.",
+      "noData": "Keine Daten vorhanden",
+      "noUsageMetrics": "Keine Nutzungsmetriken erfasst",
+      "noSubscriptions": "Keine Abonnementdatensätze",
+      "invites": {
+        "title": "Einladungen",
+        "description": "Workspace-Einladungsaktivität auf der Plattform. Einladungen in den Workspace-Einstellungen verwalten.",
+        "manageWorkspaces": "Workspaces anzeigen",
+        "pending": "Ausstehende Einladungen",
+        "pendingHint": "Warten auf Annahme",
+        "sent": "Gesendete Einladungen",
+        "sentHint": "Gesamt gesendet",
+        "completed": "Angenommen",
+        "completedHint": "Gesendet minus ausstehend"
+      }
+    },
+    "recentSubscriptions": "Neueste Abonnements",
+    "noSubscriptions": "Noch keine Abonnements.",
+    "sidebar": {
+      "brand": "Admin-Panel",
+      "brandSub": "Plattform",
+      "backToApp": "Zurück zur App",
+      "nav": {
+        "overview": "Übersicht",
+        "users": "Benutzer",
+        "workspaces": "Arbeitsbereiche",
+        "billing": "Abonnements",
+        "plans": "Pläne",
+        "promoCodes": "Promo-Codes",
+        "referrals": "Empfehlungen",
+        "usage": "Nutzung",
+        "auditLog": "Audit-Log",
+        "legal": "Rechtliches",
+        "enterprise": "Enterprise",
+        "platformAdmins": "Plattform-Admins"
+      }
+    },
+    "platformAdmins": {
+      "title": "Plattform-Admins",
+      "description": "Plattform-Administratoren einladen und verwalten.",
+      "searchPlaceholder": "Admins suchen...",
+      "empty": "Keine Plattform-Admins gefunden.",
+      "roleFilter": {
+        "all": "Alle Rollen",
+        "super_admin": "Super-Admin",
+        "platform_admin": "Plattform-Admin",
+        "platform_viewer": "Betrachter"
+      },
+      "columns": {
+        "user": "Benutzer",
+        "email": "E-Mail",
+        "role": "Rolle",
+        "createdBy": "Erstellt von",
+        "status": "Status",
+        "createdAt": "Erstellt",
+        "actions": "Aktionen"
+      },
+      "roles": {
+        "super_admin": "Super-Admin",
+        "platform_admin": "Plattform-Admin",
+        "platform_viewer": "Betrachter"
+      },
+      "status": {
+        "active": "Aktiv",
+        "disabled": "Deaktiviert"
+      },
+      "actions": {
+        "disable": "Deaktivieren",
+        "enable": "Aktivieren",
+        "remove": "Entfernen"
+      },
+      "invite": {
+        "trigger": "Admin einladen",
+        "title": "Plattform-Admin einladen",
+        "description": "Einladung senden, um Plattform-Admin-Zugriff zu gewähren.",
+        "email": "E-Mail-Adresse",
+        "emailPlaceholder": "admin@firma.com",
+        "role": "Rolle",
+        "send": "Einladung senden",
+        "sending": "Wird gesendet...",
+        "sent": "Einladung gesendet.",
+        "sendError": "Einladung konnte nicht gesendet werden.",
+        "roles": {
+          "platform_admin": "Plattform-Admin",
+          "platform_viewer": "Betrachter"
+        }
+      },
+      "sections": {
+        "admins": "Aktive Admins",
+        "pendingInvites": "Ausstehende Einladungen"
+      },
+      "inviteStatus": {
+        "pending": "Ausstehend",
+        "accepted": "Angenommen",
+        "expired": "Abgelaufen",
+        "revoked": "Storniert"
+      },
+      "inviteRow": {
+        "invited": "Eingeladen am {date}",
+        "invitedBy": "Eingeladen am {date} von {name}",
+        "expires": "· läuft ab am {date}"
+      },
+      "revokeDialog": {
+        "title": "Einladung stornieren",
+        "description": "Einladung für {email} stornieren?",
+        "confirm": "Einladung stornieren",
+        "cancelling": "Wird storniert…",
+        "resendTitle": "Einladung erneut senden"
+      },
+      "deleteArchivedDialog": {
+        "title": "Archivierte Einladung entfernen",
+        "description": "Archivierte Einladung für {email} dauerhaft entfernen? Dies kann nicht rückgängig gemacht werden.",
+        "confirm": "Dauerhaft entfernen",
+        "deleting": "Wird entfernt…"
+      },
+      "pending": {
+        "empty": "Noch keine Einladungen gesendet.",
+        "emptyDescription": "Laden Sie einen neuen Plattform-Admin ein.",
+        "noPending": "Keine ausstehenden Einladungen",
+        "showArchived": "Archiv anzeigen",
+        "showArchivedCount": "Archiv anzeigen ({count})",
+        "hideArchived": "Archiv ausblenden",
+        "deleteExpired": "Abgelaufene löschen",
+        "deleteSuccess": "Archivierte Einladung entfernt.",
+        "deleteFailed": "Archivierte Einladung konnte nicht entfernt werden.",
+        "resendSuccess": "Einladung erneut gesendet.",
+        "revokeSuccess": "Einladung storniert.",
+        "deleteExpiredSuccess": "{count} abgelaufene Einladung(en) entfernt."
+      },
+      "removeDialog": {
+        "title": "Plattform-Admin entfernen",
+        "description": "Dies entfernt dauerhaft den Plattform-Admin-Zugang und löscht das Konto. Dies kann nicht rückgängig gemacht werden.",
+        "confirm": "Admin entfernen",
+        "removing": "Wird entfernt…"
+      },
+      "toasts": {
+        "roleUpdated": "Admin-Rolle aktualisiert.",
+        "roleUpdateFailed": "Admin-Rolle konnte nicht aktualisiert werden.",
+        "disabled": "Admin deaktiviert.",
+        "disableFailed": "Admin konnte nicht deaktiviert werden.",
+        "enabled": "Admin reaktiviert.",
+        "enableFailed": "Admin konnte nicht reaktiviert werden.",
+        "removed": "Admin entfernt.",
+        "removeFailed": "Admin konnte nicht entfernt werden."
+      },
+      "errors": {
+        "INVITE_ALREADY_PENDING": "Für diese E-Mail existiert bereits eine ausstehende Einladung.",
+        "ALREADY_PLATFORM_ADMIN": "Dieser Benutzer ist bereits Plattform-Admin.",
+        "USER_ALREADY_EXISTS": "Bestehende Benutzer können keine Plattform-Admins werden. Nur neue Konten sind berechtigt.",
+        "MAGIC_LINK_FAILED": "Anmeldelink konnte nicht gesendet werden. Bitte erneut versuchen.",
+        "TENANT_USER_CANNOT_BECOME_PLATFORM_ADMIN": "Bestehende Workspace-Mitglieder können keine Plattform-Admins werden.",
+        "SUPER_ADMIN_EMAIL_RESERVED": "Diese E-Mail ist für den Plattform-Super-Admin reserviert.",
+        "LAST_SUPER_ADMIN": "Der letzte Super-Admin kann nicht geändert werden.",
+        "CANNOT_REMOVE_SUPER_ADMIN": "Super-Admins können nicht entfernt werden.",
+        "CANNOT_DISABLE_SUPER_ADMIN": "Super-Admins können nicht deaktiviert werden.",
+        "AUTH_USER_DELETE_FAILED": "Admin wurde von der Plattform entfernt, aber das Auth-Konto konnte nicht gelöscht werden. Kontaktieren Sie den Support.",
+        "ADMIN_REMOVE_FAILED": "Plattform-Admin konnte nicht entfernt werden.",
+        "FORBIDDEN": "Sie haben keine Berechtigung für diese Aktion.",
+        "ONBOARDING_REQUIRED": "Schließen Sie die Plattform-Einrichtung ab, bevor Ihr Admin-Zugang aktiviert wird."
+      }
+    },
+    "pagination": {
+      "prev": "Zurück",
+      "next": "Weiter",
+      "showing": "{start}–{end} von {total}"
+    },
+    "search": {
+      "placeholder": "Suchen..."
+    },
+    "listRefresh": {
+      "ariaLabel": "Liste aktualisieren",
+      "label": "Aktualisieren",
+      "refreshing": "Wird aktualisiert…",
+      "toolbarAriaLabel": "Listenaktionen"
+    },
+    "users": {
+      "title": "Benutzer",
+      "empty": "Keine Benutzer gefunden.",
+      "platformAdmins": "Plattform-Administratoren",
+      "platformAdminsDesc": "Nur Benutzer mit Admin-Zugang anzeigen",
+      "showDeleted": "Gelöschte Benutzer",
+      "showDeletedDesc": "Vorläufig gelöschte Konten einschließen",
+      "searchPlaceholder": "Benutzer suchen...",
+      "totalCount": "{count} Benutzer",
+      "totalCountPlural": "{count} Benutzer",
+      "view": "Anzeigen",
+      "status": {
+        "deleted": "Gelöscht",
+        "banned": "Gesperrt",
+        "admin": "Admin",
+        "noProfile": "Kein Profil",
+        "noWorkspace": "Kein Arbeitsbereich"
+      },
+      "columns": {
+        "userId": "Benutzer-ID",
+        "user": "Benutzer",
+        "email": "E-Mail",
+        "workspaces": "Arbeitsbereiche",
+        "authProvider": "Anmeldemethode",
+        "joined": "Beigetreten"
+      }
+    },
+    "workspaces": {
+      "title": "Arbeitsbereiche",
+      "empty": "Keine Arbeitsbereiche gefunden.",
+      "searchPlaceholder": "Arbeitsbereiche suchen...",
+      "totalCount": "{count} Arbeitsbereich",
+      "totalCountPlural": "{count} Arbeitsbereiche",
+      "view": "Anzeigen",
+      "columns": {
+        "workspaceId": "Arbeitsbereich-ID",
+        "workspace": "Arbeitsbereich",
+        "plan": "Plan",
+        "status": "Status",
+        "members": "Mitglieder",
+        "created": "Erstellt"
+      },
+      "copyId": "Arbeitsbereich-ID kopieren"
+    },
+    "plans": {
+      "title": "Pläne",
+      "addPlan": "Plan hinzufügen",
+      "empty": "Keine Pläne gefunden. Erstellen Sie Ihren ersten Plan.",
+      "totalCount": "{count} Plan",
+      "totalCountPlural": "{count} Pläne",
+      "active": "Aktiv",
+      "inactive": "Inaktiv",
+      "customPrice": "Individuell",
+      "columns": {
+        "plan": "Plan",
+        "description": "Beschreibung",
+        "billingModel": "Abrechnungsmodell",
+        "price": "Preis",
+        "status": "Status"
+      },
+      "yearlyDiscount": {
+        "title": "Jahresrabatt",
+        "description": "Legen Sie einen Jahresrabatt für alle Pläne fest. Leer lassen, um den Monat/Jahr-Schalter auszublenden.",
+        "placeholder": "20",
+        "save": "Speichern",
+        "saving": "Speichern...",
+        "hint": "Gilt für alle kostenpflichtigen Pläne auf der Landing-Page, Arbeitsbereich-Abrechnung und Checkout.",
+        "validation": "Geben Sie eine ganze Zahl von 1 bis 99 ein oder lassen Sie es leer."
+      },
+      "billingModels": {
+        "seat_based": "Pro Platz",
+        "usage_based": "Nutzungsbasiert",
+        "credit_based": "Kreditbasiert",
+        "tier_based": "Stufenbasiert"
+      },
+      "intervals": {
+        "month": "Monatlich",
+        "year": "Jährlich"
+      },
+      "deletePlan": {
+        "title": "Plan löschen",
+        "description": "Plan \"{name}\" endgültig löschen? Bestehende Abonnements werden betroffen.",
+        "confirm": "Plan löschen"
+      },
+      "formDialog": {
+        "titleAdd": "Plan hinzufügen",
+        "titleEdit": "Plan bearbeiten",
+        "cancel": "Abbrechen",
+        "saving": "Speichern...",
+        "createPlan": "Plan erstellen",
+        "saveChanges": "Änderungen speichern",
+        "validation": {
+          "nameRequired": "Name ist erforderlich.",
+          "currencyRequired": "Währung ist erforderlich.",
+          "priceAmountInvalid": "Geben Sie einen gültigen Preisbetrag ein.",
+          "featuresRequired": "Funktionen müssen gültiges JSON sein.",
+          "limitsRequired": "Limits müssen gültiges JSON sein."
+        }
+      }
+    },
+    "billing": {
+      "title": "Abonnements",
+      "empty": "Keine Abonnements gefunden.",
+      "totalCount": "{count} Abonnement",
+      "totalCountPlural": "{count} Abonnements",
+      "actions": {
+        "cancel": "Kündigen",
+        "manage": "Verwalten",
+        "reactivate": "Reaktivieren"
+      },
+      "statusLabels": {
+        "noPlan": "Kein Plan",
+        "active": "Aktiv",
+        "trialing": "Testphase",
+        "past_due": "Überfällig",
+        "canceled": "Gekündigt",
+        "incomplete": "Unvollständig",
+        "canceling": "Wird gekündigt"
+      },
+      "columns": {
+        "subscriptionId": "Abonnement-ID",
+        "workspace": "Arbeitsbereich",
+        "plan": "Plan",
+        "status": "Status",
+        "periodEnd": "Periodenende",
+        "stripeCustomer": "Stripe-Kunde",
+        "defaultPaymentMethod": "Standard-Zahlungsmethode",
+        "lastFailedInvoice": "Letzte fehlgeschlagene Rechnung",
+        "lastPaymentFailedAt": "Letzter Zahlungsfehler",
+        "created": "Erstellt"
+      },
+      "copyId": "Abonnement-ID kopieren",
+      "statusOptions": {
+        "all": "Alle",
+        "active": "Aktiv",
+        "trialing": "Testphase",
+        "pastDue": "Überfällig",
+        "canceled": "Gekündigt"
+      },
+      "cancelDialog": {
+        "title": "Abonnement kündigen",
+        "description": "Abonnement für {workspaceName} kündigen. Stripe wird sofort aktualisiert.",
+        "cancelImmediatelyLabel": "Sofort kündigen",
+        "cancelImmediatelyHintImmediate": "Zugang endet sofort. Keine automatische Rückerstattung.",
+        "cancelImmediatelyHintPeriodEnd": "Zugang bleibt bis zum Ende des aktuellen Abrechnungszeitraums.",
+        "reasonPlaceholder": "Grund (optional)...",
+        "back": "Zurück",
+        "cancelling": "Kündigung...",
+        "cancelImmediately": "Sofort kündigen",
+        "cancelAtPeriodEnd": "Zum Periodenende kündigen",
+        "successImmediate": "Abonnement sofort gekündigt.",
+        "successPeriodEnd": "Kündigung zum Periodenende geplant.",
+        "error": "Etwas ist schiefgelaufen."
+      },
+      "reactivateDialog": {
+        "title": "Abonnement reaktivieren",
+        "description": "Geplante Kündigung für {workspaceName} aufheben. Das Abonnement verlängert sich normal.",
+        "reasonPlaceholder": "Grund (optional)...",
+        "back": "Zurück",
+        "reactivating": "Reaktivierung...",
+        "reactivate": "Abonnement reaktivieren"
+      },
+      "manageDialog": {
+        "title": "Abonnement verwalten",
+        "intro": "Dieses Abonnement für {workspaceName} ist zum Ende der aktuellen Periode geplant. Wählen Sie, ob die Abrechnung aktiv bleiben oder der Zugang sofort enden soll. Stripe und Ihre Datenbank werden gemeinsam aktualisiert; Änderungen gelten erst nach erfolgreichem Abschluss.",
+        "close": "Schließen",
+        "backToOptions": "Zurück zu den Optionen",
+        "reactivateHeading": "Abonnement reaktivieren",
+        "reactivateExplanation": "Hebt die geplante Kündigung in Stripe auf und stellt normale Verlängerungen wieder her. Der Arbeitsbereich behält den bezahlten Zugang bis zum Periodenende und in den nächsten Abrechnungszyklus, sofern Sie den Plan nicht erneut ändern.",
+        "reactivateOpen": "Weiter",
+        "cancelImmediateHeading": "Sofort kündigen",
+        "cancelImmediateExplanation": "Beendet das Abonnement in Stripe sofort und entzieht den bezahlten Zugang ohne Warten auf das Periodenende. Es erfolgt keine automatische Rückerstattung; nutzen Sie Stripe oder Ihre Finanzprozesse bei Bedarf.",
+        "cancelImmediateOpen": "Weiter",
+        "cancelConfirmTitle": "Abonnement sofort kündigen",
+        "cancelConfirmDescription": "Sie sind dabei, das Abonnement für {workspaceName} sofort zu kündigen. Bestätigen Sie nur, wenn der Kunde den bezahlten Zugang jetzt verlieren soll.",
+        "reactivateSuccess": "Abonnement reaktiviert. Geplante Kündigung wurde entfernt."
+      }
+    },
+    "promoCodes": {
+      "title": "Promo-Codes",
+      "createCode": "Code erstellen",
+      "empty": "Noch keine Promo-Codes. Erstellen Sie einen, um loszulegen.",
+      "totalCount": "{count} Code",
+      "totalCountPlural": "{count} Codes",
+      "status": {
+        "active": "Aktiv",
+        "inactive": "Inaktiv",
+        "never": "Nie"
+      },
+      "actions": {
+        "edit": "Bearbeiten",
+        "deactivate": "Deaktivieren",
+        "reactivate": "Reaktivieren",
+        "delete": "Löschen"
+      },
+      "formDialog": {
+        "titleCreate": "Promo-Code erstellen",
+        "titleEdit": "Promo-Code bearbeiten",
+        "editDescription": "Code und Rabatt sind nach der Erstellung fixiert. Sie können Limits, Ablaufdatum und Empfehlungseigentümer aktualisieren.",
+        "cancel": "Abbrechen",
+        "saving": "Speichern...",
+        "creating": "Erstellen...",
+        "saveChanges": "Änderungen speichern",
+        "createCode": "Code erstellen",
+        "validation": {
+          "codeRequired": "Code ist erforderlich.",
+          "codeFormat": "3–32 Zeichen: Buchstaben, Zahlen, Bindestriche und Unterstriche.",
+          "discountValueInvalid": "Der Rabattwert muss größer als 0 sein.",
+          "discountValueGt0": "Der Rabattwert muss größer als 0 sein.",
+          "maxRedemptionsGt0": "Die maximale Einlösungen muss größer als 0 sein.",
+          "percentageMax100": "Der Prozentrabatt darf 100 nicht überschreiten."
+        }
+      },
+      "columns": {
+        "code": "Code",
+        "discount": "Rabatt",
+        "redemptions": "Einlösungen",
+        "expires": "Läuft ab",
+        "status": "Status",
+        "referralOwner": "Empfehlungseigentümer",
+        "stripeCoupon": "Stripe-Coupon",
+        "actions": "Aktionen"
+      },
+      "deleteDialog": {
+        "title": "Promo-Code löschen",
+        "description": "Dies löscht den Promo-Code und alle Einlösungsdaten endgültig.",
+        "confirm": "Löschen"
+      }
+    },
+    "referrals": {
+      "title": "Empfehlungen",
+      "empty": "Noch keine Empfehlungen. Empfehlungen entstehen, wenn ein Arbeitsbereich mit einem Promo-Code abonniert, der einen Empfehlungseigentümer hat.",
+      "totalCount": "{count} Empfehlung",
+      "totalCountPlural": "{count} Empfehlungen",
+      "promoStats": {
+        "title": "Leistung nach Promo-Code",
+        "noData": "Noch keine Daten.",
+        "columns": {
+          "code": "Code",
+          "referrals": "Empfehlungen",
+          "converted": "Konvertiert",
+          "rate": "Rate",
+          "revenue": "Umsatz"
+        }
+      },
+      "influencerStats": {
+        "title": "Influencer-Leistung",
+        "noData": "Noch keine Daten.",
+        "columns": {
+          "referrer": "Empfehler",
+          "workspace": "Arbeitsbereich",
+          "referrals": "Empfehlungen",
+          "converted": "Konvertiert",
+          "revenue": "Umsatz"
+        }
+      },
+      "subscriptionStatus": {
+        "active": "Aktiv",
+        "trialing": "Testphase",
+        "past_due": "Überfällig",
+        "canceled": "Gekündigt",
+        "incomplete": "Unvollständig"
+      },
+      "columns": {
+        "promoCode": "Promo-Code",
+        "referrer": "Empfehler",
+        "referredWorkspace": "Empfohlener Arbeitsbereich",
+        "status": "Status",
+        "subscription": "Abonnement",
+        "created": "Erstellt"
+      },
+      "statusOptions": {
+        "all": "Alle",
+        "pending": "Ausstehend",
+        "converted": "Konvertiert",
+        "rewarded": "Belohnt"
+      }
+    },
+    "auditLog": {
+      "title": "Audit-Log",
+      "empty": "Keine Einträge gefunden.",
+      "manage": "Verwalten",
+      "totalCount": "{count} Eintrag",
+      "totalCountPlural": "{count} Einträge",
+      "columns": {
+        "action": "Aktion",
+        "target": "Ziel",
+        "admin": "Admin",
+        "reason": "Grund",
+        "date": "Datum"
+      },
+      "filterOptions": {
+        "all": "Alle",
+        "ban_user": "Benutzer sperren",
+        "unban_user": "Sperre aufheben",
+        "soft_delete_user": "Vorläufig löschen",
+        "restore_user": "Wiederherstellen",
+        "hard_delete_user": "Endgültig löschen",
+        "ban_workspace": "Arbeitsbereich sperren",
+        "unban_workspace": "Arbeitsbereich-Sperre aufheben",
+        "delete_workspace": "Arbeitsbereich löschen",
+        "add_workspace_member": "Mitglied hinzufügen",
+        "remove_workspace_member": "Mitglied entfernen",
+        "change_workspace_member_role": "Rolle ändern",
+        "subscription_cancel_immediately": "Abonnement kündigen",
+        "subscription_cancel_at_period_end": "Zum Periodenende kündigen",
+        "subscription_reactivated": "Abonnement reaktivieren",
+        "enterprise_assign": "Enterprise zuweisen",
+        "enterprise_remove": "Enterprise entfernen"
+      },
+      "actionLabels": {
+        "ban_user": "Sperren",
+        "unban_user": "Entsperren",
+        "soft_delete_user": "Vorläufig löschen",
+        "restore_user": "Wiederherstellen",
+        "hard_delete_user": "Endgültig löschen",
+        "delete_user": "Benutzer löschen",
+        "ban_workspace": "Arbeitsbereich sperren",
+        "unban_workspace": "Arbeitsbereich entsperren",
+        "delete_workspace": "Arbeitsbereich löschen",
+        "add_workspace_member": "Mitglied hinzufügen",
+        "remove_workspace_member": "Mitglied entfernen",
+        "change_workspace_member_role": "Rolle ändern",
+        "subscription_cancel_immediately": "Abonnement kündigen",
+        "subscription_cancel_at_period_end": "Zum Periodenende kündigen",
+        "subscription_reactivated": "Abonnement reaktivieren",
+        "enterprise_assign": "Enterprise zuweisen",
+        "enterprise_remove": "Enterprise entfernen",
+        "platform_admin_invite_created": "Plattform-Admin-Einladung erstellt",
+        "platform_admin_invite_accepted": "Plattform-Admin-Einladung angenommen",
+        "platform_admin_invite_revoked": "Plattform-Admin-Einladung widerrufen",
+        "platform_admin_invite_resent": "Plattform-Admin-Einladung erneut gesendet",
+        "platform_admin_invite_deleted": "Plattform-Admin-Einladung gelöscht",
+        "platform_admin_role_updated": "Plattform-Admin-Rolle aktualisiert",
+        "platform_admin_disabled": "Plattform-Admin deaktiviert",
+        "platform_admin_enabled": "Plattform-Admin aktiviert",
+        "platform_admin_removed": "Plattform-Admin entfernt",
+        "platform_admin_deleted": "Plattform-Admin gelöscht"
+      }
+    },
+    "usage": {
+      "title": "Plattformnutzung",
+      "description": "Beobachten Sie alle erfassten Ereignisse. Verwenden Sie Filter, um Missbrauch oder unerwartete Spitzen zu untersuchen.",
+      "empty": "Keine Ereignisse für die aktuellen Filter gefunden.",
+      "system": "System",
+      "filter": {
+        "window": "Zeitfenster",
+        "metric": "Metrik",
+        "all": "Alle",
+        "windowOptions": {
+          "1h": "1h",
+          "24h": "24h",
+          "7d": "7T",
+          "30d": "30T",
+          "All": "Alle"
+        }
+      },
+      "summaryCards": {
+        "events": "Ereignisse ({window})",
+        "eventsDescription": "Rohereignisse über alle Arbeitsbereiche",
+        "activeWorkspaces": "Aktive Arbeitsbereiche",
+        "activeWorkspacesDescription": "Verschiedene Arbeitsbereiche im {window}-Fenster",
+        "metricsTracked": "Erfasste Metriken",
+        "metricsTrackedDescription": "Eindeutige Metriknamen",
+        "abuseThreshold": "Missbrauchsschwelle",
+        "abuseThresholdDescription": "Zeilen darüber werden hervorgehoben",
+        "volumeByMetric": "Volumen nach Metrik",
+        "noUsage": "Keine Nutzung in diesem Zeitfenster.",
+        "topWorkspaces": "Top-Arbeitsbereiche (möglicher Missbrauch)",
+        "noActivity": "Keine Aktivität."
+      },
+      "columns": {
+        "when": "Wann",
+        "workspace": "Arbeitsbereich",
+        "user": "Benutzer",
+        "event": "Ereignis",
+        "metric": "Metrik",
+        "value": "Wert",
+        "eventId": "Ereignis-ID"
+      }
+    },
+    "enterprise": {
+      "title": "Enterprise-Abonnements",
+      "description": "Weisen Sie arbeitsbereichsspezifische Enterprise-Abonnements mit benutzerdefinierten Preisen und Berechtigungsüberschreibungen zu.",
+      "assign": "Enterprise zuweisen",
+      "edit": "Bearbeiten",
+      "remove": "Entfernen",
+      "removeConfirm": "Enterprise-Abonnement entfernen",
+      "removeConfirmDesc": "Der Arbeitsbereich wird auf die Standard-Plan-Berechtigungen zurückgesetzt.",
+      "emptyState": "Noch keine Enterprise-Abonnements zugewiesen.",
+      "totalCount": "{count} Enterprise-Abonnement",
+      "totalCountPlural": "{count} Enterprise-Abonnements",
+      "columns": {
+        "workspace": "Arbeitsbereich",
+        "plan": "Plan",
+        "pricing": "Benutzerdefinierter Preis",
+        "pricingSuffixMo": "/Mo.",
+        "pricingSuffixYr": "/Jahr",
+        "status": "Status",
+        "renewalDate": "Verlängerung",
+        "assignedBy": "Zugewiesen von",
+        "assignedAt": "Zugewiesen am"
+      },
+      "status": {
+        "active": "Aktiv",
+        "trialing": "Testphase",
+        "past_due": "Überfällig",
+        "canceled": "Gekündigt",
+        "incomplete": "Unvollständig",
+        "upgrade_pending": "Upgrade ausstehend"
+      },
+      "form": {
+        "workspaceId": "Arbeitsbereich-ID",
+        "subscriptionId": "Abonnement-ID",
+        "customPriceMonthly": "Monatlicher Preis (Cent)",
+        "customPriceYearly": "Jährlicher Preis (Cent)",
+        "currency": "Währung",
+        "contractNotes": "Vertragsnotizen",
+        "entitlementOverrides": "Berechtigungsüberschreibungen (JSON)",
+        "enterprisePlanProductId": "Enterprise Stripe-Produkt-ID",
+        "reason": "Grund",
+        "save": "Speichern",
+        "cancel": "Abbrechen",
+        "invalidJson": "Ungültiges JSON in Berechtigungsüberschreibungen.",
+        "validation": {
+          "currencyRequired": "Währung ist erforderlich."
+        }
+      },
+      "toasts": {
+        "assigned": "Enterprise-Abonnement zugewiesen.",
+        "updated": "Enterprise-Abonnement aktualisiert.",
+        "removed": "Enterprise-Abonnement entfernt.",
+        "error": "Etwas ist schiefgelaufen."
+      }
+    },
+    "legal": {
+      "pageTitle": "Rechtliche Dokumente",
+      "title": "Rechtliche Dokumente",
+      "description": "Nutzungsbedingungen und Datenschutzrichtlinie pro Sprache bearbeiten.",
+      "save": "Speichern",
+      "saving": "Speichern…",
+      "contentPlaceholder": "Dokumentinhalt eingeben…",
+      "lastUpdated": "Zuletzt aktualisiert {date}",
+      "documentTypes": {
+        "terms": "Nutzungsbedingungen",
+        "privacy": "Datenschutzrichtlinie"
+      },
+      "locales": {
+        "en": "Englisch",
+        "tr": "Türkisch",
+        "ru": "Russisch",
+        "de": "Deutsch"
+      },
+      "toasts": {
+        "saved": "Dokument gespeichert.",
+        "saveFailed": "Dokument konnte nicht gespeichert werden."
+      }
+    },
+    "stats": {
+      "totalUsers": "Benutzer gesamt",
+      "totalWorkspaces": "Arbeitsbereiche gesamt",
+      "activeSubscriptions": "Aktive Abonnements",
+      "pastDue": "Überfällig",
+      "pendingInvites": "Ausstehende Einladungen",
+      "invitesSent": "Einladungen gesendet",
+      "totalMemberships": "Mitgliedschaften gesamt",
+      "avgMemberships": "Ø Mitgliedschaften / Arbeitsbereich"
+    },
+    "userDetailDialog": {
+      "title": "Benutzerdetails",
+      "notFound": "Benutzer existiert nicht mehr. Möglicherweise endgültig gelöscht.",
+      "adminActionsTitle": "Admin-Aktionen",
+      "platformAdminNote": "Plattform-Administratoren können nicht gesperrt, gelöscht oder entfernt werden.",
+      "readOnlyNote": "Sie haben nur Lesezugriff. Benutzerverwaltung ist für Ihre Rolle nicht verfügbar.",
+      "workspaces": "Arbeitsbereiche ({count})",
+      "noWorkspaces": "Keine Arbeitsbereiche.",
+      "banReason": "Sperrgrund: {reason}",
+      "softDeletedOn": "Vorläufig gelöscht am {date}",
+      "badges": {
+        "softDeleted": "Vorläufig gelöscht",
+        "admin": "Admin"
+      },
+      "profile": {
+        "joined": "Beigetreten {date}",
+        "deleted": "Gelöscht {date}"
+      },
+      "actions": {
+        "ban": {
+          "label": "Sperren",
+          "loading": "Sperrung...",
+          "confirmTitle": "Benutzer sperren",
+          "confirmDescription": "{email} wird gesperrt. Plattformzugang wird entzogen.",
+          "confirmLabel": "Sperren",
+          "reasonPlaceholder": "Sperrgrund (optional)..."
+        },
+        "unban": {
+          "label": "Entsperren",
+          "loading": "Entsperrung...",
+          "confirmTitle": "Benutzer entsperren",
+          "confirmDescription": "Zugang für {email} wird wiederhergestellt.",
+          "confirmLabel": "Entsperren"
+        },
+        "softDelete": {
+          "label": "Vorläufig löschen",
+          "loading": "Löschung...",
+          "confirmTitle": "Benutzer vorläufig löschen",
+          "confirmDescription": "{email} wird aus allen Abfragen ausgeblendet und kann sich nicht anmelden. Daten bleiben erhalten und das Konto kann wiederhergestellt werden.",
+          "confirmLabel": "Vorläufig löschen",
+          "reasonPlaceholder": "Grund für Löschung (erforderlich)..."
+        },
+        "restore": {
+          "label": "Wiederherstellen",
+          "loading": "Wiederherstellung...",
+          "confirmTitle": "Benutzer wiederherstellen",
+          "confirmDescription": "{email} wird vollständig wiederhergestellt. Alle Mitgliedschaften und Daten sind intakt.",
+          "confirmLabel": "Wiederherstellen",
+          "reasonPlaceholder": "Grund für Wiederherstellung (optional)..."
+        },
+        "hardDelete": {
+          "label": "Endgültig löschen",
+          "loading": "Löschung...",
+          "confirmTitle": "Benutzer endgültig löschen",
+          "confirmDescription": "{email}, alle Mitgliedschaften, Einladungen und Anmeldedaten werden endgültig gelöscht. Dies kann nicht rückgängig gemacht werden.",
+          "confirmLabel": "Endgültig löschen",
+          "reasonPlaceholder": "Grund für endgültige Löschung (erforderlich)..."
+        }
+      }
+    },
+    "workspaceDetailDialog": {
+      "title": "Arbeitsbereich-Details",
+      "subscription": "Abonnement",
+      "noActiveSubscription": "Kein aktives Abonnement.",
+      "pendingInvites": "Ausstehende Einladungen ({count})",
+      "membersCount": "Mitglieder ({count})",
+      "noMembers": "Noch keine Mitglieder.",
+      "created": "Erstellt {date}",
+      "banReason": "Sperrgrund: {reason}",
+      "adminActionsTitle": "Admin-Aktionen",
+      "readOnlyNote": "Sie haben nur Lesezugriff. Arbeitsbereich-Verwaltung ist für Ihre Rolle nicht verfügbar.",
+      "removeMember": "Mitglied entfernen",
+      "actions": {
+        "banWorkspace": "Arbeitsbereich sperren",
+        "unbanning": "Entsperrung...",
+        "unbanWorkspace": "Arbeitsbereich entsperren",
+        "deleteWorkspace": "Arbeitsbereich löschen",
+        "banConfirmTitle": "Arbeitsbereich sperren",
+        "banConfirmDescription": "Arbeitsbereich \"{name}\" wird gesperrt. Alle Mitglieder verlieren den Zugang.",
+        "banConfirmLabel": "Sperren",
+        "banReasonPlaceholder": "Sperrgrund (optional)...",
+        "deleteConfirmTitle": "Arbeitsbereich löschen",
+        "deleteConfirmDescription": "Arbeitsbereich \"{name}\" wird mit allen Mitgliedern, Abonnements und Daten endgültig gelöscht. Dies kann nicht rückgängig gemacht werden.",
+        "deleteConfirmLabel": "Endgültig löschen",
+        "deleteReasonPlaceholder": "Löschgrund (erforderlich)..."
+      },
+      "addMember": {
+        "dialogTitle": "Mitglied zum Arbeitsbereich hinzufügen",
+        "cancel": "Abbrechen",
+        "adding": "Hinzufügen...",
+        "addMember": "Mitglied hinzufügen",
+        "removalReasonPlaceholder": "Entfernungsgrund (optional)...",
+        "removeConfirmTitle": "Mitglied entfernen",
+        "removeConfirmDescription": "{name} aus dem Arbeitsbereich entfernen? Der Zugang wird sofort entzogen.",
+        "removeConfirmLabel": "Mitglied entfernen",
+        "roleChangeConfirmTitle": "Rolle ändern",
+        "roleChangeConfirmDescription": "Rolle von {name} zu \"{role}\" ändern.",
+        "roleChangeConfirmLabel": "Rolle ändern",
+        "roleChangeReasonPlaceholder": "Grund für Rollenänderung (optional)...",
+        "fields": {
+          "userId": "Benutzer-ID",
+          "userIdHint": "Die UUID des Benutzers aus der Benutzertabelle.",
+          "userIdPlaceholder": "Benutzer-UUID einfügen...",
+          "role": "Rolle",
+          "reason": "Grund",
+          "reasonPlaceholder": "Warum wird dieses Mitglied hinzugefügt...",
+          "optional": "(optional)"
+        },
+        "roles": {
+          "member": "Mitglied",
+          "admin": "Admin"
+        }
+      }
+    },
+    "promoCodeForm": {
+      "code": "Code",
+      "codePlaceholder": "z.B. LAUNCH20",
+      "discountType": "Rabatttyp",
+      "percentOff": "Prozent Rabatt",
+      "amountOff": "Betrag (Cent)",
+      "maxRedemptions": "Max. Einlösungen",
+      "maxRedemptionsOptional": "Max. Einlösungen (optional)",
+      "maxRedemptionsPlaceholder": "Unbegrenzt",
+      "expiryDate": "Ablaufdatum (optional)",
+      "referralOwner": "Empfehlungseigentümer-ID (optional)",
+      "referralOwnerPlaceholder": "UUID des Empfehlers (Influencer/Affiliate)",
+      "discountTypes": {
+        "percentage": "Prozent (%)",
+        "fixed": "Fester Betrag"
+      }
+    },
+    "planForm": {
+      "name": "Name",
+      "slug": "Slug",
+      "description": "Beschreibung",
+      "descriptionOptional": "(optional)",
+      "billingModel": "Abrechnungsmodell",
+      "interval": "Intervall",
+      "price": "Preis",
+      "priceSuffix": "(leer = individuell)",
+      "currency": "Währung",
+      "globalYearlyDiscountHint": "Jahresrabatt wird global verwaltet und gilt für alle Pläne.",
+      "stripeProductId": "Stripe-Produkt-ID",
+      "stripePriceId": "Stripe-Preis-ID",
+      "optional": "(optional)",
+      "featuresJson": "Funktionen (JSON)",
+      "featuresLabel": "Funktionen",
+      "limitsJson": "Limits (JSON)",
+      "limitsLabel": "Limits",
+      "jsonI18nTitle": "{field} — Übersetzungen",
+      "jsonI18nHint": "Überschreiben Sie das Standard-JSON für diese Sprache. Leer lassen für Standard.",
+      "active": "Aktiv",
+      "activeHint": "(für Benutzer auf der Abrechnungsseite sichtbar)",
+      "i18nTitle": "Übersetzungen",
+      "i18nActive": "Aktiv",
+      "i18nName": "Name ({locale})",
+      "i18nDescription": "Beschreibung ({locale})",
+      "i18nFeaturesJson": "Funktionen JSON ({locale})",
+      "i18nLimitsJson": "Limits JSON ({locale})",
+      "i18nNamePlaceholder": "Planname in dieser Sprache",
+      "i18nDescriptionPlaceholder": "Planbeschreibung in dieser Sprache",
+      "i18nHint": "Übersetzungen ersetzen die Standardwerte für Benutzer in dieser Sprache."
+    }
+  },
+  "legal": {
+    "terms": {
+      "pageTitle": "Nutzungsbedingungen",
+      "title": "Nutzungsbedingungen",
+      "fallback": "Inhalt der Nutzungsbedingungen ist noch nicht verfügbar."
+    },
+    "privacy": {
+      "pageTitle": "Datenschutzrichtlinie",
+      "title": "Datenschutzrichtlinie",
+      "fallback": "Inhalt der Datenschutzrichtlinie ist noch nicht verfügbar."
+    }
+  },
+  "common": {
+    "close": "Schließen",
+    "cancel": "Abbrechen",
+    "loading": "Speichern…",
+    "validation": {
+      "emailRequired": "E-Mail ist erforderlich.",
+      "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "uuidInvalid": "Muss eine gültige UUID sein.",
+      "slugRequired": "Slug ist erforderlich.",
+      "slugInvalid": "Slug darf nur Kleinbuchstaben, Zahlen und Bindestriche enthalten.",
+      "jsonInvalid": "Muss gültiges JSON sein."
+    },
+    "roles": {
+      "owner": "Inhaber",
+      "admin": "Admin",
+      "member": "Mitglied"
+    },
+    "theme": {
+      "light": "Hell",
+      "dark": "Dunkel",
+      "system": "System"
+    }
+  },
+  "language": {
+    "select": "Sprache",
+    "en": "English",
+    "tr": "Türkçe",
+    "ru": "Русский",
+    "de": "Deutsch"
+  },
+  "email": {
+    "platformAdminInvite": {
+      "subject": "Sie wurden als {appName} Plattform-Admin eingeladen",
+      "heading": "Plattform-Admin-Einladung",
+      "body": "{inviterName} hat Sie eingeladen, {appName} als Plattform-Administrator beizutreten.",
+      "cta": "Einladung annehmen",
+      "footer": "Dieser Link läuft in 48 Stunden ab. Wenn Sie diese Einladung nicht erwartet haben, ignorieren Sie die E-Mail."
+    },
+    "invite": {
+      "subject": "Sie wurden zu {workspaceName} eingeladen",
+      "heading": "Sie wurden eingeladen",
+      "body": "{inviterName} hat Sie eingeladen, {workspaceName} beizutreten.",
+      "cta": "Einladung annehmen",
+      "footer": "Dieser Link läuft in 48 Stunden ab. Wenn Sie diese Einladung nicht erwartet haben, können Sie diese E-Mail ignorieren."
+    },
+    "passwordReset": {
+      "subject": "Passwort zurücksetzen",
+      "heading": "Passwort zurücksetzen",
+      "body": "Wir haben eine Anfrage zum Zurücksetzen des Passworts für Ihr {appName}-Konto erhalten. Klicken Sie auf die Schaltfläche, um ein neues Passwort zu wählen.",
+      "cta": "Passwort zurücksetzen",
+      "footer": "Dieser Link läuft in 30 Minuten ab. Wenn Sie kein Zurücksetzen angefordert haben, können Sie diese E-Mail ignorieren."
+    },
+    "passwordResetOAuthOnly": {
+      "subject": "Melden Sie sich stattdessen mit {providers} an",
+      "heading": "Mit Ihrem verbundenen Konto anmelden",
+      "body": "Wir haben eine Passwort-Zurücksetzung für Ihr {appName}-Konto erhalten, aber die Anmeldung erfolgt über {providers} — nicht per Passwort.",
+      "cta": "Anmelden",
+      "footer": "Wenn Sie diese Anfrage nicht gestellt haben, können Sie diese E-Mail ignorieren."
+    },
+    "passwordChanged": {
+      "subject": "Ihr {appName}-Passwort wurde geändert",
+      "heading": "Passwort geändert",
+      "body": "Das Passwort Ihres {appName}-Kontos wurde am {changedAt} geändert. Wenn Sie das nicht waren, kontaktieren Sie uns sofort.",
+      "cta": "Support kontaktieren",
+      "footer": "Wenn Sie Ihr Passwort nicht geändert haben, kontaktieren Sie uns sofort."
+    },
+    "otp": {
+      "subject": "Ihr {appName}-Bestätigungscode",
+      "heading": "Ihr Bestätigungscode",
+      "body": "Verwenden Sie den folgenden Code zur Identitätsprüfung. Er läuft in {expiration} ab.",
+      "expiration": "60 Sekunden",
+      "footer": "Wenn Sie diesen Code nicht angefordert haben, können Sie diese E-Mail ignorieren. Teilen Sie diesen Code niemals mit anderen."
+    },
+    "verification": {
+      "subject": "E-Mail-Adresse bestätigen",
+      "heading": "E-Mail bestätigen",
+      "body": "Vielen Dank für Ihre Registrierung bei {appName}. Klicken Sie auf die Schaltfläche, um Ihre E-Mail-Adresse zu bestätigen.",
+      "cta": "E-Mail bestätigen",
+      "footer": "Wenn Sie kein Konto erstellt haben, können Sie diese E-Mail ignorieren."
+    }
+  },
+  "errors": {
+    "somethingWentWrong": "Etwas ist schiefgelaufen.",
+    "notFound": {
+      "title": "Seite nicht gefunden",
+      "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+      "goHome": "Zur Startseite",
+      "goBack": "Zurück"
+    },
+    "unexpected": {
+      "title": "Etwas ist schiefgelaufen",
+      "description": "Ein unerwarteter Fehler ist aufgetreten. Sie können es erneut versuchen oder zur Startseite zurückkehren.",
+      "errorId": "Fehler-ID",
+      "tryAgain": "Erneut versuchen",
+      "goHome": "Zur Startseite"
+    }
+  }
+}

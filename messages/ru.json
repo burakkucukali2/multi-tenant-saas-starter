@@ -1,0 +1,2123 @@
+{
+  "metadata": {
+    "defaultTitle": "Launchpad",
+    "titleTemplate": "%s | Launchpad",
+    "siteName": "Launchpad",
+    "description": "Готовая к продакшену SaaS-платформа. Авторизация, рабочие пространства, биллинг и продуманная дизайн-система — запускайтесь за дни, а не месяцы.",
+    "pages": {
+      "home": {
+        "title": "Launchpad",
+        "description": "Готовая к продакшену SaaS-основа с авторизацией, рабочими пространствами, биллингом и продуманной дизайн-системой. Запустите продукт за дни."
+      },
+      "login": {
+        "title": "Launchpad - Вход",
+        "description": "Войдите в Launchpad, чтобы открыть рабочие пространства, биллинг и настройки команды."
+      },
+      "forgotPassword": {
+        "title": "Launchpad - Забыли пароль",
+        "description": "Запросите безопасную ссылку для сброса пароля Launchpad."
+      },
+      "resetPassword": {
+        "title": "Launchpad - Сброс пароля",
+        "description": "Задайте новый пароль и восстановите доступ к аккаунту Launchpad."
+      },
+      "verify2fa": {
+        "title": "Launchpad - Проверка 2FA",
+        "description": "Подтвердите второй фактор, чтобы завершить вход в Launchpad."
+      },
+      "onboarding": {
+        "title": "Launchpad - Первый запуск",
+        "description": "Завершите профиль и настройку рабочего пространства, чтобы начать работу в Launchpad."
+      },
+      "platformOnboarding": {
+        "title": "Launchpad - Настройка администратора платформы",
+        "description": "Завершите профиль администратора платформы для доступа к панели администратора."
+      },
+      "banned": {
+        "title": "Launchpad - Аккаунт заблокирован",
+        "description": "Этот аккаунт заблокирован. Свяжитесь с поддержкой, если это ошибка."
+      },
+      "deleted": {
+        "title": "Launchpad - Аккаунт удалён",
+        "description": "Этот аккаунт удалён. Вы можете создать новый или обратиться в поддержку."
+      },
+      "inviteAccept": {
+        "title": "Launchpad - Принять приглашение",
+        "description": "Просмотрите и примите приглашение в рабочее пространство Launchpad."
+      },
+      "themeCheckPage": {
+        "title": "Launchpad - Проверка темы",
+        "description": "Внутренний предпросмотр темы и токенов Launchpad."
+      },
+      "privacy": {
+        "title": "Launchpad - Политика конфиденциальности",
+        "description": "Как Launchpad собирает, использует и защищает ваши персональные данные."
+      },
+      "terms": {
+        "title": "Launchpad - Условия использования",
+        "description": "Правила и условия использования платформы и сервисов Launchpad."
+      },
+      "workspaces": {
+        "title": "Launchpad - Рабочие пространства",
+        "description": "Просматривайте и открывайте рабочие пространства, участников и активность Launchpad."
+      },
+      "workspaceDashboard": {
+        "title": "Launchpad - Рабочее пространство",
+        "description": "Обзор, метрики и быстрые действия для этого рабочего пространства в Launchpad."
+      },
+      "workspaceProjects": {
+        "title": "Launchpad - Проекты",
+        "description": "Управляйте проектами и поставкой в этом рабочем пространстве Launchpad."
+      },
+      "workspaceSettings": {
+        "title": "Launchpad - Настройки пространства",
+        "description": "Обновите профиль пространства, участников, безопасность и предпочтения."
+      },
+      "workspaceBilling": {
+        "title": "Launchpad - Подписки",
+        "description": "Управляйте планами, счетами и изменениями подписки для этого пространства."
+      },
+      "workspacePaymentMethods": {
+        "title": "Launchpad - Способы оплаты",
+        "description": "Управляйте сохраненными картами и восстановлением платежей для этого пространства."
+      },
+      "workspaceInvoices": {
+        "title": "Launchpad - Счета",
+        "description": "Просматривайте историю счетов и скачивайте Stripe-счета для этого пространства."
+      },
+      "admin": {
+        "title": "Launchpad - Админ",
+        "description": "Обзор администратора платформы, метрики и оперативные действия."
+      },
+      "adminAuditLogs": {
+        "title": "Launchpad - Журнал аудита",
+        "description": "Ищите и просматривайте события, важные для безопасности платформы."
+      },
+      "adminBilling": {
+        "title": "Launchpad - Подписки",
+        "description": "Подписки, счета и операции Stripe для администраторов."
+      },
+      "adminPlans": {
+        "title": "Launchpad - Тарифы",
+        "description": "Настройка каталожных планов, цен и прав для клиентов."
+      },
+      "adminPromoCodes": {
+        "title": "Launchpad - Промокоды",
+        "description": "Создание и управление промокодами и скидками."
+      },
+      "adminReferrals": {
+        "title": "Launchpad - Рефералы",
+        "description": "Отслеживайте эффективность рефералов и вознаграждения на платформе."
+      },
+      "adminUsage": {
+        "title": "Launchpad - Использование",
+        "description": "Мониторинг использования продукта, лимитов и сигналов потребления."
+      },
+      "adminUsers": {
+        "title": "Launchpad - Пользователи",
+        "description": "Поиск профилей, ролей и состояний аккаунтов пользователей платформы."
+      },
+      "adminWorkspaces": {
+        "title": "Launchpad - Пространства",
+        "description": "Как администратор просматривайте пространства, членства и связь с биллингом."
+      },
+      "adminEnterprise": {
+        "title": "Launchpad - Корпоратив",
+        "description": "Корпоративные контракты, функции и управление аккаунтами."
+      },
+      "adminLegal": {
+        "title": "Launchpad - Юридические документы",
+        "description": "Редактирование локализованных юридических документов для клиентов."
+      },
+      "adminPlatformAdmins": {
+        "title": "Launchpad - Админы платформы",
+        "description": "Управление администраторами платформы, ролями и приглашениями."
+      },
+      "profile": {
+        "title": "Launchpad - Профиль",
+        "description": "Управление профилем, паролем и настройками двухфакторной аутентификации."
+      }
+    }
+  },
+  "nav": {
+    "features": "Возможности",
+    "pricing": "Цены",
+    "testimonials": "Отзывы",
+    "signIn": "Войти",
+    "getStarted": "Начать",
+    "goToWorkspaces": "Перейти к пространствам",
+    "goToAdminPanel": "Панель администратора",
+    "brand": "Launchpad",
+    "profile": "Профиль",
+    "menuNavigating": "Переход…"
+  },
+  "hero": {
+    "badge": "Публичная бета",
+    "headline": "Запустите свой SaaS за <accent>дни, а не месяцы</accent>",
+    "description": "Готовая платформа с авторизацией, рабочими пространствами, биллингом и дизайн-системой. Перестаньте писать шаблонный код. Начните создавать продукт.",
+    "cta": "Начать",
+    "github": "Смотреть на GitHub",
+    "stats": {
+      "teams": "Команд запущено",
+      "uptime": "SLA доступности",
+      "setup": "Время настройки",
+      "compliant": "Соответствие"
+    }
+  },
+  "features": {
+    "sectionTitle": "Всё необходимое для запуска",
+    "auth": {
+      "title": "Авторизация из коробки",
+      "description": "OAuth с Google, магические ссылки, управление сессиями и онбординг — готово к продакшену с первого дня."
+    },
+    "workspaces": {
+      "title": "Мульти-пространства",
+      "description": "Каждый пользователь получает собственное рабочее пространство с маршрутизацией по slug, ролевым доступом и управлением участниками."
+    },
+    "billing": {
+      "title": "Биллинг и подписки",
+      "description": "Интеграция со Stripe: тарифы, учёт использования, счета и клиентский портал — всё подключено и готово."
+    },
+    "designSystem": {
+      "title": "Дизайн-система в комплекте",
+      "description": "Проработанная библиотека компонентов на Tailwind v4 с тёмной темой, CSS-токенами и единообразными отступами."
+    },
+    "database": {
+      "title": "База данных Supabase",
+      "description": "Безопасность на уровне строк, типизированные запросы, подписки в реальном времени и S3-совместимое хранилище."
+    },
+    "deploy": {
+      "title": "Деплой за минуты",
+      "description": "Развёртывание на Vercel в один клик, шаблоны переменных окружения и пошаговое руководство."
+    }
+  },
+  "socialProof": {
+    "builtOn": "Построено на стеке, которому вы доверяете",
+    "stackLogoAlts": {
+      "vercel": "Vercel",
+      "supabase": "Supabase",
+      "stripe": "Stripe",
+      "nextjs": "Next.js",
+      "tailwind": "Tailwind CSS"
+    },
+    "lovedBy": "Любим разработчиками",
+    "testimonials": {
+      "sarah": {
+        "quote": "Мы перешли от нуля к работающему мульти-пространственному SaaS менее чем за неделю. Авторизация и настройка пространств сэкономили нам месяц работы.",
+        "author": "Sarah Kim",
+        "role": "CTO, Formify"
+      },
+      "marcus": {
+        "quote": "Дизайн-система действительно хороша. Это не просто клон Shadcn — за токенами и отступами стоит реальная мысль.",
+        "author": "Marcus Webb",
+        "role": "Основатель, Loopdesk"
+      },
+      "priya": {
+        "quote": "Я попробовала четыре boilerplate за этот год. Это первый, где я не потратила два дня на борьбу со структурой папок.",
+        "author": "Priya Nair",
+        "role": "Инди-хакер"
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Цены",
+    "sectionTitle": "Простые и прозрачные цены",
+    "sectionDescription": "Выберите план, подходящий вашей команде. Обновитесь, когда будете готовы. Никаких скрытых комиссий.",
+    "mostPopular": "Самый популярный",
+    "currentPlan": "Текущий план",
+    "yourPlan": "Ваш план",
+    "contactUs": "Связаться",
+    "cta": {
+      "currentPlan": "Текущий план",
+      "contactSales": "Связаться с продажами",
+      "getStarted": "Начать",
+      "redirecting": "Перенаправление...",
+      "upgrade": "Повысить",
+      "downgrade": "Понизить",
+      "downgradeScheduled": "Запланировано"
+    },
+    "plans": {
+      "starter": {
+        "name": "Стартовый",
+        "price": "",
+        "description": "Для сольных разработчиков и побочных проектов.",
+        "cta": "Начать"
+      },
+      "pro": {
+        "name": "Про",
+        "price": "",
+        "period": "/мес",
+        "description": "Для растущих команд, создающих реальные продукты.",
+        "cta": "Начать"
+      },
+      "enterprise": {
+        "name": "Корпоративный",
+        "price": "Индивидуально",
+        "description": "Для крупных команд с требованиями соответствия.",
+        "cta": "Связаться"
+      }
+    },
+    "features": {
+      "oneWorkspace": "1 рабочее пространство",
+      "upTo3Members": "До 3 участников",
+      "coreAuth": "Базовая авторизация и онбординг",
+      "communitySupport": "Поддержка сообщества",
+      "5gbStorage": "5 ГБ хранилища",
+      "unlimitedWorkspaces": "Неограниченные пространства",
+      "unlimitedMembers": "Неограниченное число участников",
+      "advancedRbac": "Расширенный RBAC",
+      "prioritySupport": "Приоритетная поддержка по email",
+      "50gbStorage": "50 ГБ хранилища",
+      "customDomain": "Свой домен",
+      "auditLogs": "Журнал аудита",
+      "everythingInPro": "Всё из плана Про",
+      "ssoSaml": "SSO / SAML",
+      "slaGuarantee": "Гарантия SLA",
+      "dedicatedSupport": "Выделенная поддержка",
+      "unlimitedStorage": "Неограниченное хранилище",
+      "customIntegrations": "Пользовательские интеграции",
+      "soc2Report": "Отчёт SOC 2"
+    },
+    "monthly": "Ежемесячно",
+    "yearly": "Ежегодно",
+    "toggleBilling": "Переключить период оплаты",
+    "savePercent": "Скидка {pct}%",
+    "yearlyNote": "Выставляется ежегодно по {total}/год (скидка {discountPct}%)"
+  },
+  "cta": {
+    "title": "Ваш следующий продукт начинается здесь",
+    "description": "Перестаньте собирать авторизацию, биллинг и инфраструктуру по частям. Получите готовую основу и запускайтесь в первый день.",
+    "primaryAction": "Начать",
+    "secondaryAction": "Смотреть цены"
+  },
+  "footer": {
+    "tagline": "Готовая к продакшену SaaS-платформа для современных команд.",
+    "allRightsReserved": "Все права защищены.",
+    "builtWith": "Создано на Next.js, Supabase и Tailwind CSS.",
+    "groups": {
+      "Product": "Продукт",
+      "Developers": "Разработчики",
+      "Company": "Компания",
+      "Legal": "Юридическая информация"
+    },
+    "links": {
+      "features": "Возможности",
+      "pricing": "Цены",
+      "changelog": "История изменений",
+      "roadmap": "Дорожная карта",
+      "documentation": "Документация",
+      "github": "GitHub",
+      "apiReference": "Справка по API",
+      "status": "Статус",
+      "about": "О нас",
+      "blog": "Блог",
+      "careers": "Карьера",
+      "contact": "Контакты",
+      "privacyPolicy": "Политика конфиденциальности",
+      "termsOfService": "Условия использования",
+      "cookiePolicy": "Политика файлов cookie"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "С возвращением",
+      "subtitle": "Войдите в аккаунт, чтобы продолжить",
+      "secureSignIn": "или войдите с помощью email",
+      "agreeText": "Входя, вы соглашаетесь с нашими",
+      "termsOfService": "Условиями использования",
+      "and": "и",
+      "privacyPolicy": "Политикой конфиденциальности",
+      "continueWithGoogle": "Продолжить с Google",
+      "signOut": "Выйти",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "password": "Пароль",
+      "passwordPlaceholder": "Ваш пароль",
+      "signIn": "Войти",
+      "signingIn": "Вход…",
+      "redirecting": "Перенаправление в рабочее пространство…",
+      "noAccount": "Нет аккаунта?",
+      "signUp": "Зарегистрироваться",
+      "orContinueWith": "или продолжить с",
+      "emailConfirmed": "Ваш email подтверждён. Теперь вы можете войти.",
+      "confirmationError": "Не удалось подтвердить email. Попробуйте ещё раз.",
+      "emailLinkInvalidOrExpired": "Ссылка в письме недействительна или срок её действия истёк",
+      "errors": {
+        "invalidCredentials": "Неверный email или пароль.",
+        "emailNotVerified": "Подтвердите email перед входом.",
+        "accountNotFound": "Аккаунт с таким email не найден.",
+        "tooManyRequests": "Слишком много попыток. Попробуйте позже.",
+        "unexpected": "Что-то пошло не так. Попробуйте снова."
+      },
+      "forgotPassword": "Забыли пароль?",
+      "validation": {
+        "emailRequired": "Email обязателен.",
+        "emailInvalid": "Введите корректный email.",
+        "passwordRequired": "Пароль обязателен."
+      }
+    },
+    "signup": {
+      "title": "Создать аккаунт",
+      "subtitle": "Зарегистрируйтесь, чтобы начать",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "password": "Пароль",
+      "passwordPlaceholder": "Мин. 8 символов",
+      "confirmPassword": "Подтвердите пароль",
+      "confirmPasswordPlaceholder": "Повторите пароль",
+      "passwordMatch": "Пароли совпадают",
+      "passwordMismatch": "Пароли пока не совпадают",
+      "createAccount": "Создать аккаунт",
+      "creatingAccount": "Создание аккаунта…",
+      "continueWithGoogle": "Продолжить с Google",
+      "orContinueWith": "или продолжить с",
+      "alreadyHaveAccount": "Уже есть аккаунт?",
+      "signIn": "Войти",
+      "agreeText": "Создавая аккаунт, вы соглашаетесь с нашими",
+      "termsOfService": "Условиями использования",
+      "and": "и",
+      "privacyPolicy": "Политикой конфиденциальности",
+      "checkEmail": "Проверьте почту",
+      "checkEmailDescription": "Мы отправили ссылку для подтверждения на {email}. Перейдите по ссылке для активации аккаунта.",
+      "errors": {
+        "emailAlreadyExists": "Аккаунт с таким email уже существует.",
+        "weakPassword": "Пароль слишком слабый. Используйте минимум 8 символов с заглавной буквой и цифрой.",
+        "unexpected": "Что-то пошло не так. Попробуйте снова."
+      },
+      "validation": {
+        "emailRequired": "Email обязателен.",
+        "emailInvalid": "Введите корректный email.",
+        "passwordRequired": "Пароль обязателен.",
+        "passwordMin": "Пароль должен содержать минимум 8 символов.",
+        "passwordUppercase": "Пароль должен содержать хотя бы одну заглавную букву.",
+        "passwordNumber": "Пароль должен содержать хотя бы одну цифру.",
+        "confirmPasswordRequired": "Подтвердите пароль.",
+        "confirmPasswordMatch": "Пароли не совпадают."
+      }
+    },
+    "mfa": {
+      "validation": {
+        "codeFormat": "Код должен содержать 6 цифр.",
+        "emailInvalid": "Введите действительный адрес email."
+      },
+      "verifyTitle": "Двухфакторная аутентификация",
+      "verifySubtitle": "Мы отправили 6-значный код на ваш email. Введите его ниже.",
+      "code": "Код подтверждения",
+      "codePlaceholder": "000000",
+      "verify": "Подтвердить",
+      "verifying": "Проверка…",
+      "backToSignIn": "Вернуться ко входу",
+      "sendingCode": "Отправка кода…",
+      "resendCode": "Отправить код повторно",
+      "resendIn": "Повторная отправка через {seconds} сек",
+      "codeSent": "Новый код отправлен на ваш email.",
+      "errors": {
+        "invalidCode": "Неверный код. Попробуйте снова.",
+        "expiredCode": "Код истёк. Запросите новый.",
+        "tooManyAttempts": "Слишком много неудачных попыток. Войдите заново.",
+        "rateLimited": "Слишком много запросов. Подождите перед повторным запросом.",
+        "sendFailed": "Не удалось отправить код. Попробуйте снова.",
+        "unexpected": "Что-то пошло не так. Попробуйте снова."
+      },
+      "enroll": {
+        "title": "Включить двухфакторную аутентификацию",
+        "description": "Мы будем отправлять 6-значный код на ваш email при каждом входе.",
+        "codeLabel": "Код подтверждения",
+        "codePlaceholder": "000000",
+        "confirm": "Включить 2FA",
+        "confirming": "Подтверждение…",
+        "success": "Двухфакторная аутентификация включена.",
+        "checkEmail": "Проверьте почту",
+        "checkEmailDescription": "Мы отправили 6-значный код на ваш email. Введите его ниже для включения 2FA.",
+        "errors": {
+          "invalidCode": "Неверный код. Попробуйте снова.",
+          "expiredCode": "Код истёк. Запросите новый.",
+          "tooManyAttempts": "Слишком много неудачных попыток. Попробуйте снова.",
+          "sendFailed": "Не удалось отправить код. Попробуйте снова.",
+          "unexpected": "Не удалось включить 2FA. Попробуйте снова."
+        }
+      },
+      "disable": {
+        "title": "Отключить двухфакторную аутентификацию",
+        "description": "Мы отправим 6-значный код на ваш email для подтверждения.",
+        "codeLabel": "Код подтверждения",
+        "codePlaceholder": "000000",
+        "confirm": "Отключить 2FA",
+        "confirming": "Отключение…",
+        "success": "Двухфакторная аутентификация отключена.",
+        "checkEmail": "Проверьте почту",
+        "checkEmailDescription": "Мы отправили 6-значный код на ваш email. Введите его ниже для отключения 2FA.",
+        "errors": {
+          "invalidCode": "Неверный код. Попробуйте снова.",
+          "expiredCode": "Код истёк. Запросите новый.",
+          "tooManyAttempts": "Слишком много неудачных попыток. Попробуйте снова.",
+          "sendFailed": "Не удалось отправить код. Попробуйте снова.",
+          "unexpected": "Не удалось отключить 2FA. Попробуйте снова."
+        }
+      },
+      "status": {
+        "enabled": "Включена — при каждом входе потребуется код из email.",
+        "disabled": "Не включена",
+        "enableButton": "Включить 2FA",
+        "disableButton": "Отключить 2FA"
+      }
+    },
+    "forgotPassword": {
+      "title": "Забыли пароль?",
+      "subtitle": "Введите email, и мы отправим ссылку для сброса.",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "submit": "Отправить ссылку",
+      "submitting": "Отправка…",
+      "successTitle": "Проверьте почту",
+      "successDescription": "Если аккаунт с {email} существует, вы получите ссылку для сброса пароля.",
+      "backToLogin": "Вернуться ко входу",
+      "errors": {
+        "unexpected": "Что-то пошло не так. Попробуйте снова."
+      }
+    },
+    "resetPassword": {
+      "title": "Установить новый пароль",
+      "subtitle": "Введите новый пароль для вашего аккаунта.",
+      "verifying": "Проверка ссылки…",
+      "newPassword": "Новый пароль",
+      "newPasswordPlaceholder": "Мин. 12 символов",
+      "confirmPassword": "Подтвердите новый пароль",
+      "confirmPasswordPlaceholder": "Повторите пароль",
+      "updatePassword": "Обновить пароль",
+      "updating": "Обновление…",
+      "updateFailed": "Не удалось обновить пароль. Запросите новую ссылку.",
+      "successTitle": "Пароль обновлён",
+      "successDescription": "Ваш пароль изменён. Перенаправление на страницу входа…",
+      "passwordMatch": "Пароли совпадают",
+      "passwordMismatch": "Пароли пока не совпадают",
+      "linkErrorTitle": "Ссылка для сброса недействительна",
+      "linkErrorDescription": "Ссылка могла истечь или уже была использована. Запросите новую, чтобы продолжить.",
+      "linkExpiredDescription": "Срок действия ссылки истёк. Запросите новую, чтобы продолжить.",
+      "linkUsedDescription": "Эта ссылка уже была использована. Запросите новую, чтобы продолжить.",
+      "requestNewLink": "Запросить новую ссылку",
+      "backToLogin": "Вернуться ко входу",
+      "strength": {
+        "label": "Надёжность пароля",
+        "weak": "Слабый",
+        "fair": "Средний",
+        "good": "Хороший",
+        "strong": "Сильный"
+      },
+      "validation": {
+        "passwordRequired": "Пароль обязателен.",
+        "passwordMin": "Пароль должен содержать минимум 12 символов.",
+        "passwordUppercase": "Пароль должен содержать хотя бы одну заглавную букву.",
+        "passwordNumber": "Пароль должен содержать хотя бы одну цифру.",
+        "confirmPasswordRequired": "Подтвердите пароль.",
+        "confirmPasswordMatch": "Пароли не совпадают.",
+        "passwordReused": "Выберите пароль, который вы недавно не использовали."
+      }
+    },
+    "platformOnboarding": {
+      "title": "Настройте профиль администратора",
+      "subtitle": "Завершите профиль для доступа к панели администратора",
+      "subtitleVerified": "Email подтверждён. Завершите настройку, заполнив профиль.",
+      "emailVerifiedTitle": "Email успешно подтверждён",
+      "emailVerifiedDescription": "Вы вошли в систему. Завершите шаги ниже, чтобы активировать доступ администратора платформы.",
+      "fullName": "Полное имя",
+      "fullNamePlaceholder": "Иван Иванов",
+      "language": "Язык",
+      "theme": "Тема",
+      "themeLight": "Светлая",
+      "themeDark": "Тёмная",
+      "themeSystem": "Системная",
+      "continue": "Перейти в панель администратора",
+      "continuing": "Сохранение...",
+      "languages": {
+        "en": "Английский",
+        "tr": "Турецкий",
+        "ru": "Русский",
+        "de": "Немецкий"
+      },
+      "validation": {
+        "fullNameMin": "Полное имя должно содержать не менее 2 символов.",
+        "fullNameMax": "Полное имя должно содержать не более 100 символов."
+      }
+    },
+    "onboarding": {
+      "title": "Настройте рабочее пространство",
+      "subtitle": "Расскажите о себе, чтобы начать",
+      "fullName": "Полное имя",
+      "fullNamePlaceholder": "Иван Иванов",
+      "fullNameDescription": "Так вас увидят участники команды.",
+      "workspaceName": "Название пространства",
+      "workspaceNamePlaceholder": "Acme Inc",
+      "workspaceNameDescription": "Название вашей компании или команды.",
+      "createWorkspace": "Создать пространство",
+      "creatingWorkspace": "Создание пространства...",
+      "footerNote": "Вы сможете изменить эти настройки позже.",
+      "validation": {
+        "fullNameMin": "Полное имя должно содержать не менее 2 символов.",
+        "fullNameMax": "Полное имя должно содержать не более 100 символов.",
+        "workspaceNameMin": "Название пространства должно содержать не менее 2 символов.",
+        "workspaceNameMax": "Название пространства должно содержать не более 100 символов."
+      }
+    },
+    "banned": {
+      "title": "Аккаунт заблокирован",
+      "description": "Ваш аккаунт заблокирован администратором. Вы не можете получить доступ к рабочим пространствам.",
+      "contactSupport": "Если вы считаете, что это ошибка, свяжитесь с поддержкой.",
+      "backToSignIn": "Вернуться ко входу",
+      "pageTitle": "Аккаунт заблокирован"
+    },
+    "deleted": {
+      "title": "Аккаунт удалён",
+      "description": "Ваш аккаунт запланирован к удалению. Вы больше не можете получить доступ к пространствам и данным.",
+      "contactSupport": "Если вы считаете, что это ошибка, свяжитесь с поддержкой для восстановления аккаунта.",
+      "backToSignIn": "Вернуться ко входу",
+      "pageTitle": "Аккаунт удалён"
+    }
+  },
+  "invite": {
+    "notFound": {
+      "title": "Недействительное приглашение",
+      "description": "Эта ссылка недействительна или не существует. Возможно, приглашение было удалено."
+    },
+    "revoked": {
+      "title": "Приглашение отменено",
+      "description": "Это приглашение отменено администратором. Попросите отправить новое."
+    },
+    "expired": {
+      "title": "Приглашение истекло",
+      "description": "Срок действия ссылки истёк. Попросите администратора отправить новое."
+    },
+    "used": {
+      "title": "Уже принято",
+      "description": "Это приглашение уже использовано.",
+      "goToWorkspaces": "Перейти к пространствам"
+    },
+    "wrongAccount": {
+      "title": "Другой аккаунт",
+      "description": "Это приглашение отправлено на другой email. Вы вошли как {userEmail}.",
+      "hint": "Войдите с нужным аккаунтом и откройте ссылку снова.",
+      "signInDifferent": "Войти с другим аккаунтом"
+    },
+    "joining": {
+      "title": "Присоединение к пространству…",
+      "description": "Пожалуйста, подождите, пока мы настраиваем доступ."
+    },
+    "success": {
+      "title": "Добро пожаловать!",
+      "description": "Вы успешно присоединились к рабочему пространству.",
+      "redirecting": "Перенаправление в рабочее пространство…",
+      "goToWorkspaces": "Перейти к пространствам"
+    },
+    "error": {
+      "title": "Не удалось принять приглашение",
+      "fallback": "Что-то пошло не так. Попробуйте снова.",
+      "goToWorkspaces": "Перейти к пространствам"
+    },
+    "platform": {
+      "goToSetup": "Продолжить настройку",
+      "redirecting": "Переход к настройке профиля…",
+      "goToAdmin": "Перейти в панель администратора"
+    },
+    "platformAuth": {
+      "title": "Создайте аккаунт администратора платформы",
+      "description": "Вас пригласили администратором платформы для {email}. Создайте аккаунт, чтобы продолжить.",
+      "orCreateWithPassword": "Или создать аккаунт с паролем",
+      "verificationPending": {
+        "title": "Проверьте email",
+        "description": "Мы отправили ссылку для подтверждения на {email}. Откройте её, чтобы продолжить настройку аккаунта администратора платформы.",
+        "hint": "Не получили письмо?",
+        "resentHint": "Новая ссылка для подтверждения отправлена.",
+        "resendVerification": "Отправить письмо подтверждения снова",
+        "resending": "Отправка…",
+        "resent": "Письмо подтверждения отправлено.",
+        "resendError": "Не удалось отправить письмо подтверждения.",
+        "restartSignup": "Использовать другой пароль"
+      },
+      "errors": {
+        "emailMismatch": "Нужно использовать приглашённый email.",
+        "inviteInvalid": "Это приглашение больше недействительно."
+      }
+    },
+    "errors": {
+      "INVITE_ALREADY_PENDING": "Приглашение для этого email уже ожидает подтверждения.",
+      "INVITE_NOT_FOUND": "Это приглашение не существует.",
+      "INVITE_ALREADY_ACCEPTED": "Это приглашение уже принято.",
+      "INVITE_REVOKED": "Это приглашение было отменено.",
+      "INVITE_EXPIRED": "Срок действия приглашения истёк.",
+      "INVITE_NOT_PENDING": "Это приглашение больше недействительно.",
+      "INVITE_NOT_ARCHIVED": "Навсегда можно удалить только архивные приглашения.",
+      "EMAIL_MISMATCH": "Это приглашение отправлено на другой email.",
+      "INVITE_INVALID": "Это приглашение больше недействительно.",
+      "ALREADY_MEMBER": "Этот пользователь уже является участником.",
+      "PROFILE_NOT_FOUND": "Ваш профиль не найден.",
+      "FORBIDDEN": "У вас нет разрешения на это действие.",
+      "PLATFORM_ADMIN_CANNOT_JOIN_WORKSPACE": "Админы платформы не могут присоединяться к workspace.",
+      "PLATFORM_ADMIN_CANNOT_CREATE_WORKSPACE": "Админы платформы не могут создавать workspace.",
+      "UNKNOWN": "Что-то пошло не так. Попробуйте снова."
+    }
+  },
+  "workspace": {
+    "leave": {
+      "success": "Вы покинули рабочее пространство."
+    }
+  },
+  "workspaces": {
+    "title": "Ваши пространства",
+    "subtitle": "Выберите рабочее пространство",
+    "openWorkspace": "Открыть {name}",
+    "switchingWorkspace": "Переключение пространства…",
+    "empty": {
+      "title": "Пока нет пространств",
+      "description": "Создайте первое рабочее пространство.",
+      "createWorkspace": "Создать пространство"
+    }
+  },
+  "sidebar": {
+    "general": "Общее",
+    "dashboard": "Панель",
+    "projects": "Проекты",
+    "settings": "Настройки",
+    "switchWorkspace": "Сменить пространство",
+    "upgradePlan": "Улучшить план",
+    "upgradePlanSub": "Открыть все функции",
+    "collaboration": "Совместная работа",
+    "members": "Участники",
+    "operations": "Операции",
+    "billingOverview": "Биллинг",
+    "subscription": "Подписка",
+    "paymentMethods": "Способы оплаты",
+    "invoices": "Счета",
+    "usage": "Использование",
+    "configuration": "Конфигурация",
+    "profile": "Профиль"
+  },
+  "workspaceProjects": {
+    "title": "Проекты",
+    "description": "Создавайте и управляйте проектами в этом рабочем пространстве."
+  },
+  "dashboard": {
+    "title": "Панель",
+    "subtitle": "Обзор рабочего пространства",
+    "new": "Новый",
+    "stats": {
+      "totalProjects": "Всего проектов",
+      "teamMembers": "Участники команды",
+      "activity": "Активность",
+      "noProjects": "Пока нет проектов",
+      "justYou": "Пока только вы",
+      "noActivity": "Пока нет активности"
+    },
+    "emptyProjects": {
+      "title": "Пока нет проектов",
+      "description": "Создайте первый проект для совместной работы.",
+      "createProject": "Создать проект"
+    },
+    "analytics": {
+      "sections": {
+        "overview": "Исполнительный обзор",
+        "performance": "Аналитика производительности",
+        "insights": "Инсайты пространства",
+        "activity": "Лента активности",
+        "resources": "Мониторинг ресурсов"
+      },
+      "vsLastPeriod": "к прошлому периоду",
+      "kpis": {
+        "activeUsers": "Активные пользователи",
+        "totalProjects": "Всего проектов",
+        "apiRequests": "API-запросы",
+        "storageUsage": "Использование хранилища"
+      },
+      "charts": {
+        "activityTrend": "Тренд активности",
+        "activityTrendDescription": "Сессии и события за последние 12 месяцев",
+        "usageTrend": "Тренд использования",
+        "usageTrendDescription": "Потребление API и ИИ по месяцам",
+        "growth": "Рост команды",
+        "growthDescription": "Активные участники в пространстве",
+        "heatmap": "Тепловая карта вовлечённости",
+        "heatmapDescription": "Интенсивность по дням и времени"
+      },
+      "insights": {
+        "topProjects": "Самые активные проекты",
+        "topUsers": "Самые активные пользователи",
+        "featureAdoption": "Внедрение функций",
+        "aiUsage": "Использование ИИ",
+        "healthScore": "Здоровье пространства",
+        "healthScoreDescription": "Сводный показатель активности и надёжности",
+        "activityScore": "Оценка активности",
+        "actions": "действий",
+        "prompts": "Запросы",
+        "tokens": "Токены",
+        "workflows": "Сценарии"
+      },
+      "timeline": {
+        "title": "Недавняя активность",
+        "description": "Последние события по проектам, команде и инфраструктуре"
+      },
+      "resources": {
+        "storage": "Потребление хранилища",
+        "storageCenter": "Использовано",
+        "apiUsage": "API (7 дн.)",
+        "processing": "Объём обработки",
+        "requests": "Тренд запросов (24 ч)"
+      },
+      "empty": {
+        "noActivity": "Пока нет активности",
+        "noAnalytics": "Аналитика недоступна",
+        "waitingForData": "Ожидание данных"
+      }
+    }
+  },
+  "settings": {
+    "title": "Настройки",
+    "backToWorkspace": "Назад к пространству",
+    "toggleNav": "Переключить навигацию",
+    "toggleBillingNav": "Переключить навигацию по выставлению счетов",
+    "permission": {
+      "ownerOnlyTitle": "Доступ только для владельца",
+      "ownerOnlyDescription": "Только владелец рабочего пространства может просматривать и управлять способами оплаты, счетами и подпиской в этом рабочем пространстве. Обратитесь к владельцу, если нужны изменения."
+    },
+    "sidebar": {
+      "workspace": "Пространство",
+      "account": "Аккаунт",
+      "general": "Общие",
+      "members": "Участники",
+      "billing": "Подписки",
+      "paymentMethods": "Способы оплаты",
+      "invoices": "Счета",
+      "usage": "Использование",
+      "dangerZone": "Опасная зона",
+      "profile": "Профиль"
+    },
+    "profile": {
+      "title": "Профиль",
+      "description": "Управление настройками аккаунта.",
+      "personalInfo": "Личная информация",
+      "personalInfoDescription": "Обновите отображаемое имя для команды.",
+      "fullName": "Полное имя",
+      "fullNamePlaceholder": "Иван Иванов",
+      "email": "Email",
+      "emailDescription": "Email нельзя изменить здесь.",
+      "saveChanges": "Сохранить",
+      "saving": "Сохранение…",
+      "saved": "Профиль обновлён.",
+      "saveFailed": "Не удалось обновить профиль.",
+      "security": "Безопасность",
+      "securityDescription": "Управление паролем и двухфакторной аутентификацией.",
+      "twoFactor": "Двухфакторная аутентификация",
+      "twoFactorDescription": "Добавьте дополнительный уровень безопасности с помощью приложения-аутентификатора.",
+      "changePassword": "Сменить пароль",
+      "changePasswordDescription": "Отправить ссылку для сброса пароля на email.",
+      "sendResetEmail": "Отправить ссылку сброса",
+      "sendingResetEmail": "Отправка…",
+      "passwordResetSent": "Письмо для сброса пароля отправлено.",
+      "passwordResetFailed": "Не удалось отправить письмо для сброса.",
+      "validation": {
+        "fullNameMin": "Полное имя должно содержать не менее 2 символов."
+      }
+    },
+    "general": {
+      "title": "Общие",
+      "description": "Управление именем и идентификатором пространства.",
+      "workspaceDetails": "Данные пространства",
+      "workspaceDetailsDescription": "Обновите отображаемое имя пространства.",
+      "workspaceName": "Название пространства",
+      "workspaceNamePlaceholder": "Моё пространство",
+      "workspaceNameEmpty": "Название не может быть пустым.",
+      "slug": "Slug",
+      "slugDescription": "Slug используется в URL и не может быть изменён.",
+      "saveChanges": "Сохранить",
+      "saving": "Сохранение…",
+      "changesSaved": "Изменения сохранены.",
+      "workspaceNameUpdated": "Название обновлено.",
+      "workspaceNameUpdateFailed": "Не удалось обновить название.",
+      "workspaceDeleted": "Пространство удалено.",
+      "workspaceDeleteFailed": "Не удалось удалить пространство."
+    },
+    "members": {
+      "title": "Участники",
+      "description": "Управление доступом к пространству.",
+      "teamMembers": "Участники команды",
+      "noInvitationsSent": "Приглашения ещё не отправлены.",
+      "noInvitationsSentDescription": "Пригласите участников для предоставления доступа.",
+      "membersCount": "{count} участник",
+      "membersCountPlural": "{count} участников",
+      "invitations": "Приглашения",
+      "pendingInvitation": "{count} ожидающее приглашение",
+      "pendingInvitations": "{count} ожидающих приглашений",
+      "noPendingInvitations": "Нет ожидающих приглашений.",
+      "archivedCount": "{count, plural, one {# архивное приглашение.} other {# архивных приглашений.}}",
+      "showArchived": "Показать архив",
+      "showArchivedCount": "{count, plural, one {Показать # архивное приглашение} other {Показать # архивных приглашений}}",
+      "hideArchived": "Скрыть архив",
+      "inviteMember": "Пригласить участника",
+      "joined": "Присоединился {date}",
+      "you": "(вы)",
+      "inviteSent": "Приглашение отправлено!"
+    },
+    "memberToasts": {
+      "removed": "Участник удалён.",
+      "removeFailed": "Не удалось удалить участника.",
+      "roleUpdated": "Роль участника обновлена.",
+      "roleUpdateFailed": "Не удалось обновить роль."
+    },
+    "inviteDialog": {
+      "title": "Пригласить участника",
+      "description": "Отправить приглашение по email. Ссылка действует 48 часов.",
+      "emailAddress": "Email",
+      "emailPlaceholder": "kollega@kompaniya.com",
+      "role": "Роль",
+      "sendInvite": "Отправить приглашение",
+      "sending": "Отправка…",
+      "alreadyPending": "Приглашение для этого email уже ожидает.",
+      "sendError": "Не удалось отправить. Попробуйте снова."
+    },
+    "inviteToasts": {
+      "cancelled": "Приглашение отменено.",
+      "cancelFailed": "Не удалось отменить приглашение.",
+      "resent": "Приглашение отправлено повторно.",
+      "resentFailed": "Не удалось повторно отправить.",
+      "deleted": "Архивное приглашение удалено.",
+      "deleteFailed": "Не удалось удалить архивное приглашение."
+    },
+    "deleteArchivedDialog": {
+      "title": "Удалить архивное приглашение",
+      "description": "Навсегда удалить архивное приглашение для {email}? Это действие нельзя отменить.",
+      "confirm": "Удалить навсегда",
+      "deleting": "Удаление…"
+    },
+    "revokeDialog": {
+      "title": "Отменить приглашение",
+      "description": "Отменить приглашение для {email}? Ссылка станет недействительной.",
+      "confirm": "Отменить приглашение",
+      "cancelling": "Отмена…",
+      "resendTitle": "Отправить повторно",
+      "cancelTitle": "Отменить приглашение"
+    },
+    "inviteStatus": {
+      "pending": "Ожидает",
+      "accepted": "Принято",
+      "expired": "Истекло",
+      "revoked": "Отменено"
+    },
+    "inviteRow": {
+      "invited": "Приглашён {date}",
+      "invitedBy": "Приглашён {date}, {name}",
+      "expires": "· истекает {date}"
+    },
+    "removeDialog": {
+      "leaveTitle": "Покинуть пространство",
+      "removeTitle": "Удалить участника",
+      "leaveDescription": "Вы уверены, что хотите покинуть это пространство? Вы сразу потеряете доступ.",
+      "removeDescription": "Удалить {name} из пространства? Доступ будет прекращён немедленно.",
+      "leaveConfirm": "Покинуть",
+      "removeConfirm": "Удалить участника",
+      "removing": "Удаление…"
+    },
+    "billing": {
+      "title": "Подписки",
+      "yourPlan": "Ваш план",
+      "mostPopular": "Самый популярный",
+      "description": "Управление подпиской и платёжными данными.",
+      "subscriptionActivated": "Подписка активирована",
+      "subscriptionActivatedDescription": "Ваш план активен. Спасибо за подписку.",
+      "activating": "Активация подписки…",
+      "activatingDescription": "Обычно это занимает несколько секунд.",
+      "redirectingToCheckout": "Переход к оплате…",
+      "takingLonger": "Дольше, чем ожидалось",
+      "takingLongerDescription": "Подписка может ещё обрабатываться. Обновите страницу через некоторое время.",
+      "noPermission": "Только владельцы рабочего пространства могут управлять подписками.",
+      "renewsOn": "Обновляется {date}",
+      "accessUntil": "Доступ до {date}",
+      "billedMonthly": "Ежемесячная оплата",
+      "billedYearly": "Ежегодная оплата",
+      "unknownPlan": "Текущий план",
+      "cancelSubscription": "Отменить",
+      "resumeSubscription": "Сохранить подписку",
+      "cancelScheduledDowngrade": "Сохранить текущий план",
+      "cancellationScheduled": "Отмена запланирована",
+      "cancellationScheduledDescription": "Ваша подписка будет отменена {date}. До тех пор у вас сохранится доступ.",
+      "scheduledDowngrade": "Переход на {plan} запланирован",
+      "scheduledDowngradeDescription": "Ваш план изменится {date}. До тех пор у вас полный доступ.",
+      "paymentFailed": "Ошибка оплаты",
+      "paymentFailedDescription": "Не удалось списать средства с вашей карты. Обновите способ оплаты до {date}, чтобы не потерять доступ.",
+      "upgradeSuccess": "Переход на {plan} выполнен. Изменения вступают в силу немедленно.",
+      "downgradeScheduled": "Переход на {plan} запланирован на {date}.",
+      "cancelDialog": {
+        "title": "Отменить подписку",
+        "description": "Ваша подписка останется активной до {date}. Повторных списаний не будет.",
+        "confirm": "Да, отменить",
+        "confirming": "Отмена…",
+        "back": "Сохранить подписку"
+      },
+      "resumeDialog": {
+        "title": "Сохранить подписку",
+        "description": "Это восстановит вашу подписку и отменит все запланированные изменения.",
+        "confirm": "Да, сохранить",
+        "confirming": "Сохранение…",
+        "back": "Назад"
+      },
+      "planChangeDialog": {
+        "upgradeTitle": "Повысить план",
+        "downgradeTitle": "Понизить план",
+        "from": "Текущий план",
+        "to": "Новый план",
+        "noPlan": "Нет плана",
+        "upgradeEffectTitle": "Действует немедленно",
+        "upgradeEffectDescription": "Функции нового плана станут доступны сразу после подтверждения.",
+        "prorationTitle": "Пропорциональная оплата",
+        "prorationDescription": "Вы заплатите только за оставшееся время текущего расчётного периода.",
+        "downgradeEffectTitle": "Действует в конце периода",
+        "downgradeEffectDescription": "Вы сохраните текущий план до {date}. После этого начнётся новый план.",
+        "downgradeEffectDescriptionNoDate": "Вы сохраните текущий план до конца расчётного периода.",
+        "confirmUpgrade": "Подтвердить повышение",
+        "confirmDowngrade": "Запланировать понижение",
+        "confirming": "Обработка…",
+        "cancel": "Отмена",
+        "upgradePending": "Платёж за {plan} обрабатывается. Тариф будет активирован после подтверждения.",
+        "prorationLoading": "Расчёт суммы…",
+        "prorationAmountDue": "С вас будет списано {amount} сегодня за оставшуюся часть расчётного периода.",
+        "freePrice": "Бесплатно",
+        "paymentMethodTitle": "Способ оплаты",
+        "noPaymentMethod": "Добавьте способ оплаты перед повышением тарифа.",
+        "useAnotherCard": "Использовать другую карту",
+        "useDefaultCard": "Использовать карту по умолчанию"
+      },
+      "paymentMethods": {
+        "title": "Способы оплаты",
+        "description": "Управляйте сохраненными картами для продлений и повышений тарифа.",
+        "defaultBadge": "По умолчанию",
+        "cardSummary": "{brand} ···· {last4}",
+        "expires": "Истекает {date}",
+        "makeDefault": "Сделать основной",
+        "remove": "Удалить",
+        "onlyCardRemoveHint": "Сначала добавьте другую карту, чтобы удалить эту.",
+        "manageCard": "Действия с картой",
+        "addCard": "Добавить карту",
+        "addCardTitle": "Добавить способ оплаты",
+        "saveCard": "Сохранить карту",
+        "cancel": "Отмена",
+        "loading": "Загрузка способов оплаты…",
+        "loadingForm": "Подготовка защищенной формы карты…",
+        "empty": "Сохраненных карт пока нет.",
+        "emptyDescription": "Добавьте карту для продлений и повышения тарифа.",
+        "addSuccess": "Способ оплаты сохранен.",
+        "defaultUpdated": "Основной способ оплаты обновлен.",
+        "removeSuccess": "Способ оплаты удален.",
+        "actionFailed": "Что-то пошло не так. Попробуйте еще раз.",
+        "retrySuccess": "Платеж успешно завершен.",
+        "retryFailed": "Не удалось завершить платеж."
+      },
+      "paymentRecovery": {
+        "title": "Платеж не прошел",
+        "description": "Не удалось списать средства с основного способа оплаты. Выберите другую карту или добавьте новую и повторите попытку.",
+        "loading": "Загрузка сохраненных карт…",
+        "addNewCard": "Добавить новую карту",
+        "retryPayment": "Повторить платеж"
+      },
+      "upcomingInvoice": {
+        "title": "Следующий платеж",
+        "summary": "{amount}",
+        "summaryWithDate": "{amount} {date}"
+      },
+      "invoices": {
+        "view": "Открыть",
+        "download": "Скачать",
+        "retry": "Повторить",
+        "loadMore": "Загрузить еще",
+        "empty": "Счетов пока нет",
+        "emptyDescription": "Счета рабочего пространства появятся здесь после начала биллинга.",
+        "actionFailed": "Что-то пошло не так. Попробуйте еще раз.",
+        "retrySuccess": "Платеж успешно завершен.",
+        "retryFailed": "Не удалось завершить платеж.",
+        "retryRequiresAction": "Для завершения платежа требуется дополнительная аутентификация.",
+        "period": "{start} – {end}",
+        "paymentMethod": "Оплачено {method}",
+        "columns": {
+          "invoice": "Счет",
+          "date": "Дата",
+          "amount": "Сумма",
+          "status": "Статус",
+          "actions": "Действия"
+        },
+        "status": {
+          "paid": "Оплачен",
+          "open": "Открыт",
+          "draft": "Черновик",
+          "void": "Аннулирован",
+          "uncollectible": "Безнадежен",
+          "failed": "Не прошел",
+          "refunded": "Возвращен"
+        }
+      },
+      "cancelSuccess": "Подписка будет отменена в конце расчётного периода.",
+      "resumeSuccess": "Запланированное изменение удалено. Ваша подписка продолжается в обычном режиме.",
+      "actionFailed": "Что-то пошло не так. Пожалуйста, попробуйте снова.",
+      "downgradeAlreadyScheduled": "Переход на более низкий тариф уже запланирован на этот расчётный период. Сначала отмените запланированное изменение, чтобы выбрать другой план.",
+      "downgradeActionsBlockedHint": "Понижение уже запланировано. Нажмите «Сохранить текущий план» выше, чтобы сначала отменить его.",
+      "scheduledDowngradePlansNotice": "Пока запланировано изменение плана на конец периода, назначить ещё одно понижение нельзя.",
+      "enterprise": {
+        "title": "Корпоративная подписка",
+        "badge": "Корпоративный",
+        "negotiatedPrice": "Согласованная цена",
+        "renewalDate": "Дата продления",
+        "month": "мес",
+        "year": "год",
+        "customEntitlements": "Индивидуальные права",
+        "unlimited": "Неограниченно",
+        "seats": "мест",
+        "projects": "проектов",
+        "auditLogs": "Журнал аудита",
+        "prioritySupport": "Приоритетная поддержка",
+        "analytics": "Аналитика",
+        "contactSales": "Для изменения корпоративного контракта свяжитесь с вашим менеджером."
+      },
+      "promoCode": "Есть промокод?",
+      "promoCodePlaceholder": "напр. LAUNCH20",
+      "apply": "Применить",
+      "remove": "Удалить",
+      "upgradePending": "Платёж за {plan} обрабатывается. Тариф активируется после подтверждения оплаты."
+    },
+    "paymentMethods": {
+      "title": "Способы оплаты",
+      "description": "Управляйте сохраненными картами для продлений, повышений тарифа и восстановления платежей.",
+      "noSubscription": "Сначала оформите подписку на странице подписок, затем добавляйте способы оплаты."
+    },
+    "invoices": {
+      "title": "Счета",
+      "description": "Просматривайте историю счетов, скачивайте PDF и повторяйте неудачные платежи.",
+      "noSubscription": "Сначала оформите подписку на странице подписок, прежде чем появятся счета."
+    },
+    "usage": {
+      "title": "Использование",
+      "description": "Отслеживайте потребление ресурсов пространства в рамках лимитов плана за текущий период.",
+      "currentPlan": "План: {planName}",
+      "noSubscription": "Нет активной подписки — использование отслеживается за календарный месяц.",
+      "usageThisPeriod": "Использование за период"
+    },
+    "danger": {
+      "title": "Опасная зона",
+      "description": "Необратимые действия. Будьте осторожны.",
+      "deleteWorkspace": "Удалить пространство",
+      "deleteWorkspaceDescription": "Безвозвратно удалить {workspaceName} и все данные. Это действие нельзя отменить. Все участники потеряют доступ.",
+      "onlyOwnerCanDelete": "Только владелец может удалить пространство.",
+      "deleteConfirmLabel": "Удалить пространство",
+      "deleteConfirmPending": "Удаление…",
+      "deleteConfirmHint": "Для подтверждения введите {workspaceName} ниже."
+    }
+  },
+  "admin": {
+    "confirmDialog": {
+      "cancel": "Отмена",
+      "processing": "Обработка...",
+      "reasonPlaceholder": "Причина (необязательно)...",
+      "reasonRequired": "Необходимо указать причину."
+    },
+    "toasts": {
+      "userBanned": "Пользователь заблокирован.",
+      "userBanFailed": "Не удалось заблокировать.",
+      "userUnbanned": "Блокировка снята.",
+      "userUnbanFailed": "Не удалось снять блокировку.",
+      "userDeleted": "Пользователь удалён.",
+      "userDeleteFailed": "Не удалось удалить.",
+      "userSoftDeleted": "Пользователь временно удалён.",
+      "userSoftDeleteFailed": "Не удалось временно удалить.",
+      "userRestored": "Пользователь восстановлен.",
+      "userRestoreFailed": "Не удалось восстановить.",
+      "userHardDeleted": "Пользователь удалён безвозвратно.",
+      "userHardDeleteFailed": "Не удалось безвозвратно удалить.",
+      "workspaceBanned": "Пространство заблокировано.",
+      "workspaceBanFailed": "Не удалось заблокировать пространство.",
+      "workspaceUnbanned": "Блокировка пространства снята.",
+      "workspaceUnbanFailed": "Не удалось снять блокировку.",
+      "workspaceDeleted": "Пространство удалено.",
+      "workspaceDeleteFailed": "Не удалось удалить пространство.",
+      "memberAdded": "Участник добавлен.",
+      "memberAddFailed": "Не удалось добавить.",
+      "memberRemoved": "Участник удалён.",
+      "memberRemoveFailed": "Не удалось удалить участника.",
+      "memberRoleChanged": "Роль изменена.",
+      "memberRoleChangeFailed": "Не удалось изменить роль.",
+      "billingSettingsSaved": "Годовая скидка сохранена.",
+      "billingSettingsFailed": "Не удалось сохранить скидку.",
+      "planCreated": "План создан.",
+      "planCreateFailed": "Не удалось создать план.",
+      "planUpdated": "План обновлён.",
+      "planUpdateFailed": "Не удалось обновить план.",
+      "planDeleted": "План удалён.",
+      "planDeleteFailed": "Не удалось удалить план.",
+      "promoCreated": "Промокод создан.",
+      "promoCreateFailed": "Не удалось создать промокод.",
+      "promoDeactivateFailed": "Не удалось деактивировать промокод.",
+      "promoReactivateFailed": "Не удалось повторно активировать промокод.",
+      "promoDeleted": "Промокод удалён.",
+      "promoDeleteFailed": "Не удалось удалить промокод.",
+      "promoUpdated": "Промокод обновлён.",
+      "promoUpdateFailed": "Не удалось обновить промокод."
+    },
+    "overview": {
+      "title": "Обзор",
+      "description": "Состояние платформы, использование и биллинг в одном месте."
+    },
+    "overviewAnalytics": {
+      "sections": {
+        "platformOverview": "Обзор платформы",
+        "platformOverviewDescription": "Текущие итоги по пользователям, рабочим пространствам, участникам и подпискам.",
+        "platformActivity": "Активность платформы",
+        "platformActivityDescription": "Объём использования и самые активные пространства за выбранный период.",
+        "billingDistribution": "Распределение биллинга",
+        "billingDistributionDescription": "Смесь статусов и планов по последним записям подписок.",
+        "workspaceActivity": "Активность пространств",
+        "workspaceActivityDescription": "Пространства с наибольшей базой участников."
+      },
+      "usageWindows": {
+        "24h": "24 ч",
+        "1h": "1 ч",
+        "7d": "7 дн.",
+        "30d": "30 дн.",
+        "all": "Всё время"
+      },
+      "usageByMetric": "Использование по метрикам",
+      "usageByMetricDescription": "Объём событий за последние {window}.",
+      "topUsageWorkspaces": "Самые активные пространства",
+      "topUsageWorkspacesDescription": "Пространства с наибольшим числом событий за период.",
+      "subscriptionsByStatus": "Подписки по статусу",
+      "subscriptionsByStatusDescription": "Распределение по последним записям подписок.",
+      "subscriptionsByPlan": "Подписки по планам",
+      "subscriptionsByPlanDescription": "Структура планов среди оплачиваемых пространств.",
+      "largestWorkspaces": "Крупнейшие пространства",
+      "largestWorkspacesDescription": "Рейтинг по числу участников.",
+      "statusActive": "Активна",
+      "statusTrialing": "Пробный период",
+      "statusPastDue": "Просрочена",
+      "statusCanceled": "Отменена",
+      "statusIncomplete": "Неполная",
+      "pastDueClear": "Все подписки в порядке",
+      "pastDueCount": "Просрочено: {count}",
+      "unknownPlan": "Неизвестный план",
+      "metricLabel": "{name}",
+      "avgMembersDescription": "В среднем {value} участников на пространство",
+      "usageEventsKpi": "События использования ({window})",
+      "usageEventsDescription": "{workspaces} активных пространств за период",
+      "usageUnavailable": "Данные использования недоступны для вашей роли",
+      "usageRowMeta": "{events} событий · {metrics} метрик",
+      "noPlan": "Без плана",
+      "memberCount": "{count} участников",
+      "noWorkspaces": "Рабочие пространства не найдены.",
+      "noUsageActivity": "Нет активности за период.",
+      "noData": "Нет данных для отображения",
+      "noUsageMetrics": "Метрики использования не записаны",
+      "noSubscriptions": "Нет записей подписок",
+      "invites": {
+        "title": "Приглашения",
+        "description": "Активность приглашений в рабочие пространства на платформе. Управляйте приглашениями в настройках пространства.",
+        "manageWorkspaces": "Просмотр пространств",
+        "pending": "Ожидающие приглашения",
+        "pendingHint": "Ожидают принятия",
+        "sent": "Отправленные приглашения",
+        "sentHint": "Всего отправлено",
+        "completed": "Принятые",
+        "completedHint": "Отправлено минус ожидающие"
+      }
+    },
+    "recentSubscriptions": "Последние подписки",
+    "noSubscriptions": "Подписок пока нет.",
+    "sidebar": {
+      "brand": "Панель администратора",
+      "brandSub": "Платформа",
+      "backToApp": "Вернуться в приложение",
+      "nav": {
+        "overview": "Обзор",
+        "users": "Пользователи",
+        "workspaces": "Пространства",
+        "billing": "Подписки",
+        "plans": "Планы",
+        "promoCodes": "Промокоды",
+        "referrals": "Рефералы",
+        "usage": "Использование",
+        "auditLog": "Журнал аудита",
+        "legal": "Юридическое",
+        "enterprise": "Корпоративные",
+        "platformAdmins": "Админы платформы"
+      }
+    },
+    "platformAdmins": {
+      "title": "Админы платформы",
+      "description": "Приглашайте и управляйте администраторами платформы.",
+      "searchPlaceholder": "Поиск админов...",
+      "empty": "Администраторы платформы не найдены.",
+      "roleFilter": {
+        "all": "Все роли",
+        "super_admin": "Супер-админ",
+        "platform_admin": "Админ платформы",
+        "platform_viewer": "Наблюдатель"
+      },
+      "columns": {
+        "user": "Пользователь",
+        "email": "Email",
+        "role": "Роль",
+        "createdBy": "Создал",
+        "status": "Статус",
+        "createdAt": "Создан",
+        "actions": "Действия"
+      },
+      "roles": {
+        "super_admin": "Супер-админ",
+        "platform_admin": "Админ платформы",
+        "platform_viewer": "Наблюдатель"
+      },
+      "status": {
+        "active": "Активен",
+        "disabled": "Отключён"
+      },
+      "actions": {
+        "disable": "Отключить",
+        "enable": "Включить",
+        "remove": "Удалить"
+      },
+      "invite": {
+        "trigger": "Пригласить админа",
+        "title": "Пригласить админа платформы",
+        "description": "Отправьте приглашение для доступа к админ-панели платформы.",
+        "email": "Email",
+        "emailPlaceholder": "admin@company.com",
+        "role": "Роль",
+        "send": "Отправить приглашение",
+        "sending": "Отправка...",
+        "sent": "Приглашение отправлено.",
+        "sendError": "Не удалось отправить приглашение.",
+        "roles": {
+          "platform_admin": "Админ платформы",
+          "platform_viewer": "Наблюдатель"
+        }
+      },
+      "sections": {
+        "admins": "Активные админы",
+        "pendingInvites": "Ожидающие приглашения"
+      },
+      "inviteStatus": {
+        "pending": "Ожидает",
+        "accepted": "Принято",
+        "expired": "Истекло",
+        "revoked": "Отменено"
+      },
+      "inviteRow": {
+        "invited": "Приглашён {date}",
+        "invitedBy": "Приглашён {date} пользователем {name}",
+        "expires": "· истекает {date}"
+      },
+      "revokeDialog": {
+        "title": "Отменить приглашение",
+        "description": "Отменить приглашение для {email}?",
+        "confirm": "Отменить приглашение",
+        "cancelling": "Отмена…",
+        "resendTitle": "Отправить снова"
+      },
+      "deleteArchivedDialog": {
+        "title": "Удалить архивное приглашение",
+        "description": "Навсегда удалить архивное приглашение для {email}? Это действие нельзя отменить.",
+        "confirm": "Удалить навсегда",
+        "deleting": "Удаление…"
+      },
+      "pending": {
+        "empty": "Приглашения ещё не отправлялись.",
+        "emptyDescription": "Пригласите нового администратора платформы.",
+        "noPending": "Нет ожидающих приглашений",
+        "showArchived": "Показать архив",
+        "showArchivedCount": "Показать архив ({count})",
+        "hideArchived": "Скрыть архив",
+        "deleteExpired": "Удалить истёкшие",
+        "deleteSuccess": "Архивное приглашение удалено.",
+        "deleteFailed": "Не удалось удалить архивное приглашение.",
+        "resendSuccess": "Приглашение отправлено снова.",
+        "revokeSuccess": "Приглашение отменено.",
+        "deleteExpiredSuccess": "Удалено истёкших приглашений: {count}."
+      },
+      "removeDialog": {
+        "title": "Удалить админа платформы",
+        "description": "Это навсегда удалит доступ к админ-панели платформы и учётную запись. Отменить нельзя.",
+        "confirm": "Удалить админа",
+        "removing": "Удаление…"
+      },
+      "toasts": {
+        "roleUpdated": "Роль админа обновлена.",
+        "roleUpdateFailed": "Не удалось обновить роль админа.",
+        "disabled": "Админ отключён.",
+        "disableFailed": "Не удалось отключить админа.",
+        "enabled": "Админ снова включён.",
+        "enableFailed": "Не удалось включить админа.",
+        "removed": "Админ удалён.",
+        "removeFailed": "Не удалось удалить админа."
+      },
+      "errors": {
+        "INVITE_ALREADY_PENDING": "Для этого email уже есть ожидающее приглашение.",
+        "ALREADY_PLATFORM_ADMIN": "Пользователь уже админ платформы.",
+        "USER_ALREADY_EXISTS": "Существующие пользователи не могут стать админами платформы. Доступны только новые аккаунты.",
+        "MAGIC_LINK_FAILED": "Не удалось отправить ссылку для входа. Попробуйте снова.",
+        "TENANT_USER_CANNOT_BECOME_PLATFORM_ADMIN": "Участники workspace не могут стать админами платформы.",
+        "SUPER_ADMIN_EMAIL_RESERVED": "Этот email зарезервирован для супер-админа платформы.",
+        "LAST_SUPER_ADMIN": "Нельзя изменить последнего супер-админа.",
+        "CANNOT_REMOVE_SUPER_ADMIN": "Супер-админов нельзя удалить.",
+        "CANNOT_DISABLE_SUPER_ADMIN": "Супер-админов нельзя отключить.",
+        "AUTH_USER_DELETE_FAILED": "Админ удалён с платформы, но учётную запись auth не удалось удалить. Обратитесь в поддержку.",
+        "ADMIN_REMOVE_FAILED": "Не удалось удалить админа платформы.",
+        "FORBIDDEN": "У вас нет прав на это действие.",
+        "ONBOARDING_REQUIRED": "Завершите настройку платформы, прежде чем будет активирован доступ администратора."
+      }
+    },
+    "pagination": {
+      "prev": "Назад",
+      "next": "Далее",
+      "showing": "Показано {start}–{end} из {total}"
+    },
+    "search": {
+      "placeholder": "Поиск..."
+    },
+    "listRefresh": {
+      "ariaLabel": "Обновить список",
+      "label": "Обновить",
+      "refreshing": "Обновление…",
+      "toolbarAriaLabel": "Действия со списком"
+    },
+    "users": {
+      "title": "Пользователи",
+      "empty": "Пользователи не найдены.",
+      "platformAdmins": "Администраторы платформы",
+      "platformAdminsDesc": "Показать только пользователей с правами администратора",
+      "showDeleted": "Удалённые пользователи",
+      "showDeletedDesc": "Включить временно удалённые аккаунты",
+      "searchPlaceholder": "Поиск пользователей...",
+      "totalCount": "{count} пользователь",
+      "totalCountPlural": "{count} пользователей",
+      "view": "Просмотр",
+      "status": {
+        "deleted": "Удалён",
+        "banned": "Заблокирован",
+        "admin": "Администратор",
+        "noProfile": "Нет профиля",
+        "noWorkspace": "Нет рабочего пространства"
+      },
+      "columns": {
+        "userId": "ID пользователя",
+        "user": "Пользователь",
+        "email": "Email",
+        "workspaces": "Пространства",
+        "authProvider": "Метод входа",
+        "joined": "Дата регистрации"
+      }
+    },
+    "workspaces": {
+      "title": "Пространства",
+      "empty": "Пространства не найдены.",
+      "searchPlaceholder": "Поиск пространств...",
+      "totalCount": "{count} пространство",
+      "totalCountPlural": "{count} пространств",
+      "view": "Просмотр",
+      "columns": {
+        "workspaceId": "ID пространства",
+        "workspace": "Пространство",
+        "plan": "План",
+        "status": "Статус",
+        "members": "Участники",
+        "created": "Создано"
+      },
+      "copyId": "Копировать ID пространства"
+    },
+    "plans": {
+      "title": "Планы",
+      "addPlan": "Добавить план",
+      "empty": "Планы не найдены. Создайте первый план.",
+      "totalCount": "{count} план",
+      "totalCountPlural": "{count} планов",
+      "active": "Активный",
+      "inactive": "Неактивный",
+      "customPrice": "Индивидуально",
+      "columns": {
+        "plan": "План",
+        "description": "Описание",
+        "billingModel": "Модель биллинга",
+        "price": "Цена",
+        "status": "Статус"
+      },
+      "yearlyDiscount": {
+        "title": "Годовая скидка",
+        "description": "Установите единую скидку на годовой биллинг для всех планов. Оставьте пустым, чтобы скрыть переключатель.",
+        "placeholder": "20",
+        "save": "Сохранить",
+        "saving": "Сохранение...",
+        "hint": "Применяется ко всем платным планам на лендинге, в биллинге пространств и при оплате.",
+        "validation": "Введите целое число от 1 до 99 или оставьте пустым."
+      },
+      "billingModels": {
+        "seat_based": "По местам",
+        "usage_based": "По использованию",
+        "credit_based": "По кредитам",
+        "tier_based": "По уровням"
+      },
+      "intervals": {
+        "month": "Ежемесячно",
+        "year": "Ежегодно"
+      },
+      "deletePlan": {
+        "title": "Удалить план",
+        "description": "Удалить план \"{name}\" безвозвратно? Существующие подписки будут затронуты.",
+        "confirm": "Удалить план"
+      },
+      "formDialog": {
+        "titleAdd": "Добавить план",
+        "titleEdit": "Редактировать план",
+        "cancel": "Отмена",
+        "saving": "Сохранение...",
+        "createPlan": "Создать план",
+        "saveChanges": "Сохранить изменения",
+        "validation": {
+          "nameRequired": "Название обязательно.",
+          "currencyRequired": "Валюта обязательна.",
+          "priceAmountInvalid": "Введите корректную сумму.",
+          "featuresRequired": "Функции должны быть валидным JSON.",
+          "limitsRequired": "Лимиты должны быть валидным JSON."
+        }
+      }
+    },
+    "billing": {
+      "title": "Подписки",
+      "empty": "Подписки не найдены.",
+      "totalCount": "{count} подписка",
+      "totalCountPlural": "{count} подписок",
+      "actions": {
+        "cancel": "Отменить",
+        "manage": "Управление",
+        "reactivate": "Возобновить"
+      },
+      "statusLabels": {
+        "noPlan": "Нет плана",
+        "active": "Активная",
+        "trialing": "Пробная",
+        "past_due": "Просрочена",
+        "canceled": "Отменена",
+        "incomplete": "Незавершена",
+        "canceling": "Отменяется"
+      },
+      "columns": {
+        "subscriptionId": "ID подписки",
+        "workspace": "Пространство",
+        "plan": "План",
+        "status": "Статус",
+        "periodEnd": "Конец периода",
+        "stripeCustomer": "Клиент Stripe",
+        "defaultPaymentMethod": "Способ оплаты по умолчанию",
+        "lastFailedInvoice": "Последний неудачный счёт",
+        "lastPaymentFailedAt": "Последний сбой оплаты",
+        "created": "Создано"
+      },
+      "copyId": "Копировать ID подписки",
+      "statusOptions": {
+        "all": "Все",
+        "active": "Активные",
+        "trialing": "Пробные",
+        "pastDue": "Просроченные",
+        "canceled": "Отменённые"
+      },
+      "cancelDialog": {
+        "title": "Отменить подписку",
+        "description": "Отменить подписку для {workspaceName}. Stripe будет обновлён немедленно.",
+        "cancelImmediatelyLabel": "Отменить немедленно",
+        "cancelImmediatelyHintImmediate": "Доступ прекратится сейчас. Возврат средств не производится автоматически.",
+        "cancelImmediatelyHintPeriodEnd": "Доступ сохраняется до конца текущего периода.",
+        "reasonPlaceholder": "Причина (необязательно)...",
+        "back": "Назад",
+        "cancelling": "Отмена...",
+        "cancelImmediately": "Отменить немедленно",
+        "cancelAtPeriodEnd": "Отменить в конце периода",
+        "successImmediate": "Подписка отменена немедленно.",
+        "successPeriodEnd": "Подписка запланирована к отмене в конце периода.",
+        "error": "Что-то пошло не так."
+      },
+      "reactivateDialog": {
+        "title": "Возобновить подписку",
+        "description": "Убрать запланированную отмену для {workspaceName}. Подписка продолжит обновляться в конце текущего периода.",
+        "reasonPlaceholder": "Причина (необязательно)...",
+        "back": "Назад",
+        "reactivating": "Возобновление...",
+        "reactivate": "Возобновить подписку"
+      },
+      "manageDialog": {
+        "title": "Управление подпиской",
+        "intro": "Подписка для {workspaceName} запланирована к завершению на границе текущего периода. Выберите: сохранить оплату активной или немедленно отключить доступ. Stripe и база данных обновляются согласованно; изменения применяются только после успешного завершения операции.",
+        "close": "Закрыть",
+        "backToOptions": "Назад к вариантам",
+        "reactivateHeading": "Возобновить подписку",
+        "reactivateExplanation": "Снимает запланированную отмену в Stripe и восстанавливает обычные продления. Пространство сохраняет платный доступ до конца периода и в следующий цикл, если вы снова не измените план.",
+        "reactivateOpen": "Далее",
+        "cancelImmediateHeading": "Отменить немедленно",
+        "cancelImmediateExplanation": "Немедленно завершает подписку в Stripe и отзывает платный доступ без ожидания конца периода. Автоматического возврата нет; при необходимости используйте Stripe или финансовый процесс.",
+        "cancelImmediateOpen": "Далее",
+        "cancelConfirmTitle": "Немедленная отмена подписки",
+        "cancelConfirmDescription": "Вы собираетесь немедленно отменить подписку для {workspaceName}. Подтверждайте только если клиент должен потерять платный доступ сейчас.",
+        "reactivateSuccess": "Подписка возобновлена. Запланированная отмена снята."
+      }
+    },
+    "promoCodes": {
+      "title": "Промокоды",
+      "createCode": "Создать код",
+      "empty": "Промокодов пока нет. Создайте первый.",
+      "totalCount": "{count} код",
+      "totalCountPlural": "{count} кодов",
+      "status": {
+        "active": "Активный",
+        "inactive": "Неактивный",
+        "never": "Никогда"
+      },
+      "actions": {
+        "edit": "Редактировать",
+        "deactivate": "Деактивировать",
+        "reactivate": "Активировать",
+        "delete": "Удалить"
+      },
+      "formDialog": {
+        "titleCreate": "Создать промокод",
+        "titleEdit": "Редактировать промокод",
+        "editDescription": "Код и скидка фиксируются при создании. Можно обновить лимиты, срок действия и владельца реферала.",
+        "cancel": "Отмена",
+        "saving": "Сохранение...",
+        "creating": "Создание...",
+        "saveChanges": "Сохранить изменения",
+        "createCode": "Создать код",
+        "validation": {
+          "codeRequired": "Код обязателен.",
+          "codeFormat": "3–32 символа: буквы, цифры, дефисы и подчёркивания.",
+          "discountValueInvalid": "Значение скидки должно быть больше 0.",
+          "discountValueGt0": "Значение скидки должно быть больше 0.",
+          "maxRedemptionsGt0": "Максимум использований должен быть больше 0.",
+          "percentageMax100": "Процентная скидка не может превышать 100."
+        }
+      },
+      "columns": {
+        "code": "Код",
+        "discount": "Скидка",
+        "redemptions": "Использования",
+        "expires": "Истекает",
+        "status": "Статус",
+        "referralOwner": "Владелец реферала",
+        "stripeCoupon": "Купон Stripe",
+        "actions": "Действия"
+      },
+      "deleteDialog": {
+        "title": "Удалить промокод",
+        "description": "Промокод и все записи об использовании будут удалены безвозвратно.",
+        "confirm": "Удалить"
+      }
+    },
+    "referrals": {
+      "title": "Рефералы",
+      "empty": "Рефералов пока нет. Рефералы создаются, когда пространство подписывается с промокодом, имеющим владельца реферала.",
+      "totalCount": "{count} реферал",
+      "totalCountPlural": "{count} рефералов",
+      "promoStats": {
+        "title": "Эффективность по промокоду",
+        "noData": "Данных пока нет.",
+        "columns": {
+          "code": "Код",
+          "referrals": "Рефералы",
+          "converted": "Конвертировано",
+          "rate": "Конверсия",
+          "revenue": "Доход"
+        }
+      },
+      "influencerStats": {
+        "title": "Эффективность инфлюенсеров",
+        "noData": "Данных пока нет.",
+        "columns": {
+          "referrer": "Реферер",
+          "workspace": "Пространство",
+          "referrals": "Рефералы",
+          "converted": "Конвертировано",
+          "revenue": "Доход"
+        }
+      },
+      "subscriptionStatus": {
+        "active": "Активная",
+        "trialing": "Пробная",
+        "past_due": "Просрочена",
+        "canceled": "Отменена",
+        "incomplete": "Незавершена"
+      },
+      "columns": {
+        "promoCode": "Промокод",
+        "referrer": "Реферер",
+        "referredWorkspace": "Привлечённое пространство",
+        "status": "Статус",
+        "subscription": "Подписка",
+        "created": "Создано"
+      },
+      "statusOptions": {
+        "all": "Все",
+        "pending": "Ожидает",
+        "converted": "Конвертирован",
+        "rewarded": "Вознаграждён"
+      }
+    },
+    "auditLog": {
+      "title": "Журнал аудита",
+      "empty": "Записи не найдены.",
+      "manage": "Управление",
+      "totalCount": "{count} запись",
+      "totalCountPlural": "{count} записей",
+      "columns": {
+        "action": "Действие",
+        "target": "Цель",
+        "admin": "Администратор",
+        "reason": "Причина",
+        "date": "Дата"
+      },
+      "filterOptions": {
+        "all": "Все",
+        "ban_user": "Заблокировать пользователя",
+        "unban_user": "Разблокировать пользователя",
+        "soft_delete_user": "Временно удалить",
+        "restore_user": "Восстановить пользователя",
+        "hard_delete_user": "Безвозвратно удалить",
+        "ban_workspace": "Заблокировать пространство",
+        "unban_workspace": "Разблокировать пространство",
+        "delete_workspace": "Удалить пространство",
+        "add_workspace_member": "Добавить участника",
+        "remove_workspace_member": "Удалить участника",
+        "change_workspace_member_role": "Изменить роль",
+        "subscription_cancel_immediately": "Отменить подписку",
+        "subscription_cancel_at_period_end": "Отменить в конце периода",
+        "subscription_reactivated": "Возобновить подписку",
+        "enterprise_assign": "Назначить Enterprise",
+        "enterprise_remove": "Удалить Enterprise"
+      },
+      "actionLabels": {
+        "ban_user": "Заблокировать",
+        "unban_user": "Разблокировать",
+        "soft_delete_user": "Временно удалить",
+        "restore_user": "Восстановить",
+        "hard_delete_user": "Безвозвратно удалить",
+        "delete_user": "Удалить пользователя",
+        "ban_workspace": "Заблокировать пространство",
+        "unban_workspace": "Разблокировать пространство",
+        "delete_workspace": "Удалить пространство",
+        "add_workspace_member": "Добавить участника",
+        "remove_workspace_member": "Удалить участника",
+        "change_workspace_member_role": "Изменить роль",
+        "subscription_cancel_immediately": "Отменить подписку",
+        "subscription_cancel_at_period_end": "Отменить в конце периода",
+        "subscription_reactivated": "Возобновить подписку",
+        "enterprise_assign": "Назначить Enterprise",
+        "enterprise_remove": "Удалить Enterprise",
+        "platform_admin_invite_created": "Создано приглашение админа платформы",
+        "platform_admin_invite_accepted": "Приглашение админа платформы принято",
+        "platform_admin_invite_revoked": "Приглашение админа платформы отозвано",
+        "platform_admin_invite_resent": "Приглашение админа платформы отправлено повторно",
+        "platform_admin_invite_deleted": "Приглашение админа платформы удалено",
+        "platform_admin_role_updated": "Роль админа платформы изменена",
+        "platform_admin_disabled": "Админ платформы отключён",
+        "platform_admin_enabled": "Админ платформы включён",
+        "platform_admin_removed": "Админ платформы удалён",
+        "platform_admin_deleted": "Админ платформы безвозвратно удалён"
+      }
+    },
+    "usage": {
+      "title": "Использование платформы",
+      "description": "Наблюдайте за всеми отслеживаемыми событиями. Используйте фильтры для выявления злоупотреблений или неожиданных всплесков.",
+      "empty": "Событий по текущим фильтрам не найдено.",
+      "system": "система",
+      "filter": {
+        "window": "Окно",
+        "metric": "Метрика",
+        "all": "Все",
+        "windowOptions": {
+          "1h": "1ч",
+          "24h": "24ч",
+          "7d": "7д",
+          "30d": "30д",
+          "All": "Все"
+        }
+      },
+      "summaryCards": {
+        "events": "События ({window})",
+        "eventsDescription": "Все события по пространствам",
+        "activeWorkspaces": "Активные пространства",
+        "activeWorkspacesDescription": "Уникальные пространства за {window}",
+        "metricsTracked": "Отслеживаемые метрики",
+        "metricsTrackedDescription": "Уникальные названия метрик",
+        "abuseThreshold": "Порог злоупотреблений",
+        "abuseThresholdDescription": "Строки выше этого значения подсвечены",
+        "volumeByMetric": "Объём по метрике",
+        "noUsage": "Нет использования в этом окне.",
+        "topWorkspaces": "Топ пространств (возможное злоупотребление)",
+        "noActivity": "Нет активности."
+      },
+      "columns": {
+        "when": "Когда",
+        "workspace": "Пространство",
+        "user": "Пользователь",
+        "event": "Событие",
+        "metric": "Метрика",
+        "value": "Значение",
+        "eventId": "ID события"
+      }
+    },
+    "enterprise": {
+      "title": "Корпоративные подписки",
+      "description": "Назначайте пользовательские корпоративные подписки с индивидуальными ценами и правами.",
+      "assign": "Назначить",
+      "edit": "Изменить",
+      "remove": "Удалить",
+      "removeConfirm": "Удалить корпоративную подписку",
+      "removeConfirmDesc": "Рабочее пространство вернётся к стандартным правам тарифного плана.",
+      "emptyState": "Корпоративных подписок ещё нет.",
+      "totalCount": "{count} корпоративная подписка",
+      "totalCountPlural": "{count} корпоративных подписок",
+      "columns": {
+        "workspace": "Рабочее пространство",
+        "plan": "Тариф",
+        "pricing": "Индивидуальная цена",
+        "pricingSuffixMo": "/мес",
+        "pricingSuffixYr": "/год",
+        "status": "Статус",
+        "renewalDate": "Продление",
+        "assignedBy": "Назначил",
+        "assignedAt": "Дата назначения"
+      },
+      "status": {
+        "active": "Активна",
+        "trialing": "Пробный период",
+        "past_due": "Просрочена",
+        "canceled": "Отменена",
+        "incomplete": "Незавершена",
+        "upgrade_pending": "Ожидает обновления"
+      },
+      "form": {
+        "workspaceId": "ID рабочего пространства",
+        "subscriptionId": "ID подписки",
+        "customPriceMonthly": "Ежемесячная цена (центы)",
+        "customPriceYearly": "Ежегодная цена (центы)",
+        "currency": "Валюта",
+        "contractNotes": "Примечания к контракту",
+        "entitlementOverrides": "Переопределения прав (JSON)",
+        "enterprisePlanProductId": "Stripe Product ID корпоративного плана",
+        "reason": "Причина",
+        "save": "Сохранить",
+        "cancel": "Отмена",
+        "invalidJson": "Неверный JSON в переопределениях прав.",
+        "validation": {
+          "currencyRequired": "Валюта обязательна."
+        }
+      },
+      "toasts": {
+        "assigned": "Корпоративная подписка назначена.",
+        "updated": "Корпоративная подписка обновлена.",
+        "removed": "Корпоративная подписка удалена.",
+        "error": "Что-то пошло не так."
+      }
+    },
+    "legal": {
+      "pageTitle": "Юридические документы",
+      "title": "Юридические документы",
+      "description": "Редактируйте Условия использования и Политику конфиденциальности по языкам.",
+      "save": "Сохранить",
+      "saving": "Сохранение…",
+      "contentPlaceholder": "Введите содержание документа…",
+      "lastUpdated": "Последнее обновление {date}",
+      "documentTypes": {
+        "terms": "Условия использования",
+        "privacy": "Политика конфиденциальности"
+      },
+      "locales": {
+        "en": "Английский",
+        "tr": "Турецкий",
+        "ru": "Русский",
+        "de": "Немецкий"
+      },
+      "toasts": {
+        "saved": "Документ сохранён.",
+        "saveFailed": "Не удалось сохранить документ."
+      }
+    },
+    "stats": {
+      "totalUsers": "Всего пользователей",
+      "totalWorkspaces": "Всего пространств",
+      "activeSubscriptions": "Активные подписки",
+      "pastDue": "Просроченные",
+      "pendingInvites": "Ожидающие приглашения",
+      "invitesSent": "Приглашений отправлено",
+      "totalMemberships": "Всего участий",
+      "avgMemberships": "Среднее участий / пространство"
+    },
+    "userDetailDialog": {
+      "title": "Детали пользователя",
+      "notFound": "Пользователь больше не существует. Возможно, он был безвозвратно удалён.",
+      "adminActionsTitle": "Действия администратора",
+      "platformAdminNote": "Администраторов платформы нельзя заблокировать, удалить или исключить.",
+      "readOnlyNote": "У вас доступ только для чтения. Действия по управлению пользователями недоступны для вашей роли.",
+      "workspaces": "Пространства ({count})",
+      "noWorkspaces": "Нет пространств.",
+      "banReason": "Причина блокировки: {reason}",
+      "softDeletedOn": "Временно удалён {date}",
+      "badges": {
+        "softDeleted": "Временно удалён",
+        "admin": "Администратор"
+      },
+      "profile": {
+        "joined": "Зарегистрирован {date}",
+        "deleted": "Удалён {date}"
+      },
+      "actions": {
+        "ban": {
+          "label": "Заблокировать",
+          "loading": "Блокировка...",
+          "confirmTitle": "Заблокировать пользователя",
+          "confirmDescription": "{email} будет заблокирован. Доступ к платформе будет закрыт.",
+          "confirmLabel": "Заблокировать",
+          "reasonPlaceholder": "Причина блокировки (необязательно)..."
+        },
+        "unban": {
+          "label": "Разблокировать",
+          "loading": "Разблокировка...",
+          "confirmTitle": "Разблокировать пользователя",
+          "confirmDescription": "Доступ для {email} будет восстановлен.",
+          "confirmLabel": "Разблокировать"
+        },
+        "softDelete": {
+          "label": "Временно удалить",
+          "loading": "Удаление...",
+          "confirmTitle": "Временно удалить пользователя",
+          "confirmDescription": "{email} будет скрыт из всех запросов и не сможет входить. Данные сохраняются, аккаунт можно восстановить.",
+          "confirmLabel": "Временно удалить",
+          "reasonPlaceholder": "Причина удаления (обязательно)..."
+        },
+        "restore": {
+          "label": "Восстановить",
+          "loading": "Восстановление...",
+          "confirmTitle": "Восстановить пользователя",
+          "confirmDescription": "{email} будет восстановлен в полностью активный статус. Все участия и данные сохранены.",
+          "confirmLabel": "Восстановить",
+          "reasonPlaceholder": "Причина восстановления (необязательно)..."
+        },
+        "hardDelete": {
+          "label": "Безвозвратно удалить",
+          "loading": "Удаление...",
+          "confirmTitle": "Безвозвратно удалить пользователя",
+          "confirmDescription": "{email}, все участия, приглашения и учётные данные будут удалены безвозвратно. Это нельзя отменить.",
+          "confirmLabel": "Удалить безвозвратно",
+          "reasonPlaceholder": "Причина удаления (обязательно)..."
+        }
+      }
+    },
+    "workspaceDetailDialog": {
+      "title": "Детали пространства",
+      "subscription": "Подписка",
+      "noActiveSubscription": "Нет активной подписки.",
+      "pendingInvites": "Ожидающие приглашения ({count})",
+      "membersCount": "Участники ({count})",
+      "noMembers": "Участников пока нет.",
+      "created": "Создано {date}",
+      "banReason": "Причина блокировки: {reason}",
+      "adminActionsTitle": "Действия администратора",
+      "readOnlyNote": "У вас доступ только для чтения. Действия по управлению рабочими пространствами недоступны для вашей роли.",
+      "removeMember": "Удалить участника",
+      "actions": {
+        "banWorkspace": "Заблокировать пространство",
+        "unbanning": "Разблокировка...",
+        "unbanWorkspace": "Разблокировать пространство",
+        "deleteWorkspace": "Удалить пространство",
+        "banConfirmTitle": "Заблокировать пространство",
+        "banConfirmDescription": "Пространство \"{name}\" будет заблокировано. Все участники потеряют доступ.",
+        "banConfirmLabel": "Заблокировать",
+        "banReasonPlaceholder": "Причина блокировки (необязательно)...",
+        "deleteConfirmTitle": "Удалить пространство",
+        "deleteConfirmDescription": "Пространство \"{name}\" будет удалено вместе со всеми участниками, подписками и данными. Это нельзя отменить.",
+        "deleteConfirmLabel": "Удалить безвозвратно",
+        "deleteReasonPlaceholder": "Причина удаления (обязательно)..."
+      },
+      "addMember": {
+        "dialogTitle": "Добавить участника в пространство",
+        "cancel": "Отмена",
+        "adding": "Добавление...",
+        "addMember": "Добавить участника",
+        "removalReasonPlaceholder": "Причина удаления (необязательно)...",
+        "removeConfirmTitle": "Удалить участника",
+        "removeConfirmDescription": "Удалить {name} из пространства? Доступ будет закрыт.",
+        "removeConfirmLabel": "Удалить участника",
+        "roleChangeConfirmTitle": "Изменить роль участника",
+        "roleChangeConfirmDescription": "Изменить роль {name} на \"{role}\".",
+        "roleChangeConfirmLabel": "Изменить роль",
+        "roleChangeReasonPlaceholder": "Причина изменения роли (необязательно)...",
+        "fields": {
+          "userId": "ID пользователя",
+          "userIdHint": "UUID пользователя из таблицы пользователей.",
+          "userIdPlaceholder": "Вставьте UUID пользователя...",
+          "role": "Роль",
+          "reason": "Причина",
+          "reasonPlaceholder": "Почему добавляется этот участник...",
+          "optional": "(необязательно)"
+        },
+        "roles": {
+          "member": "Участник",
+          "admin": "Администратор"
+        }
+      }
+    },
+    "promoCodeForm": {
+      "code": "Код",
+      "codePlaceholder": "напр. LAUNCH20",
+      "discountType": "Тип скидки",
+      "percentOff": "Процент скидки",
+      "amountOff": "Сумма скидки (копейки)",
+      "maxRedemptions": "Макс. использований",
+      "maxRedemptionsOptional": "Макс. использований (необязательно)",
+      "maxRedemptionsPlaceholder": "Безлимит",
+      "expiryDate": "Срок действия (необязательно)",
+      "referralOwner": "ID владельца реферала (необязательно)",
+      "referralOwnerPlaceholder": "UUID реферера (инфлюенсера/партнёра)",
+      "discountTypes": {
+        "percentage": "Процент (%)",
+        "fixed": "Фиксированная сумма"
+      }
+    },
+    "planForm": {
+      "name": "Название",
+      "slug": "Slug",
+      "description": "Описание",
+      "descriptionOptional": "(необязательно)",
+      "billingModel": "Модель биллинга",
+      "interval": "Интервал",
+      "price": "Цена",
+      "priceSuffix": "(пусто = индивидуально)",
+      "currency": "Валюта",
+      "globalYearlyDiscountHint": "Годовая скидка управляется глобально и применяется ко всем планам.",
+      "stripeProductId": "Stripe Product ID",
+      "stripePriceId": "Stripe Price ID",
+      "optional": "(необязательно)",
+      "featuresJson": "Возможности (JSON)",
+      "featuresLabel": "Возможности",
+      "limitsJson": "Лимиты (JSON)",
+      "limitsLabel": "Лимиты",
+      "jsonI18nTitle": "{field} — Переводы",
+      "jsonI18nHint": "Переопределите JSON для этого языка. Оставьте пустым для значений по умолчанию.",
+      "active": "Активный",
+      "activeHint": "(видим пользователям на странице биллинга)",
+      "i18nTitle": "Переводы",
+      "i18nActive": "Активный",
+      "i18nName": "Название ({locale})",
+      "i18nDescription": "Описание ({locale})",
+      "i18nFeaturesJson": "Возможности JSON ({locale})",
+      "i18nLimitsJson": "Лимиты JSON ({locale})",
+      "i18nNamePlaceholder": "Название плана на этом языке",
+      "i18nDescriptionPlaceholder": "Описание плана на этом языке",
+      "i18nHint": "Переводы заменяют значения по умолчанию для пользователей на этом языке."
+    }
+  },
+  "legal": {
+    "terms": {
+      "pageTitle": "Условия использования",
+      "title": "Условия использования",
+      "fallback": "Содержание Условий использования пока недоступно."
+    },
+    "privacy": {
+      "pageTitle": "Политика конфиденциальности",
+      "title": "Политика конфиденциальности",
+      "fallback": "Содержание Политики конфиденциальности пока недоступно."
+    }
+  },
+  "common": {
+    "close": "Закрыть",
+    "cancel": "Отмена",
+    "loading": "Сохранение…",
+    "validation": {
+      "emailRequired": "Email обязателен.",
+      "emailInvalid": "Введите действительный адрес email.",
+      "uuidInvalid": "Должен быть действительный UUID.",
+      "slugRequired": "Slug обязателен.",
+      "slugInvalid": "Slug может содержать только строчные буквы, цифры и дефисы.",
+      "jsonInvalid": "Должен быть валидный JSON."
+    },
+    "roles": {
+      "owner": "Владелец",
+      "admin": "Администратор",
+      "member": "Участник"
+    },
+    "theme": {
+      "light": "Светлая",
+      "dark": "Тёмная",
+      "system": "Системная"
+    }
+  },
+  "language": {
+    "select": "Язык",
+    "en": "English",
+    "tr": "Türkçe",
+    "ru": "Русский",
+    "de": "Deutsch"
+  },
+  "email": {
+    "platformAdminInvite": {
+      "subject": "Вас пригласили администратором платформы {appName}",
+      "heading": "Приглашение администратора платформы",
+      "body": "{inviterName} приглашает вас стать администратором платформы {appName}.",
+      "cta": "Принять приглашение",
+      "footer": "Ссылка действует 48 часов. Если вы не ожидали это приглашение, проигнорируйте письмо."
+    },
+    "invite": {
+      "subject": "Вас пригласили в {workspaceName}",
+      "heading": "Вас пригласили",
+      "body": "{inviterName} приглашает вас присоединиться к {workspaceName}.",
+      "cta": "Принять приглашение",
+      "footer": "Ссылка действует 48 часов. Если вы не ожидали это приглашение, проигнорируйте это письмо."
+    },
+    "passwordReset": {
+      "subject": "Сброс пароля",
+      "heading": "Сбросьте пароль",
+      "body": "Мы получили запрос на сброс пароля для вашего аккаунта {appName}. Нажмите кнопку ниже, чтобы выбрать новый пароль.",
+      "cta": "Сбросить пароль",
+      "footer": "Ссылка действует 30 минут. Если вы не запрашивали сброс пароля, проигнорируйте это письмо."
+    },
+    "passwordResetOAuthOnly": {
+      "subject": "Войдите через {providers}",
+      "heading": "Войдите через подключённый аккаунт",
+      "body": "Мы получили запрос на сброс пароля для аккаунта {appName}, но вход выполняется через {providers}, а не пароль.",
+      "cta": "Войти",
+      "footer": "Если вы не отправляли этот запрос, проигнорируйте это письмо."
+    },
+    "passwordChanged": {
+      "subject": "Пароль {appName} изменён",
+      "heading": "Пароль изменён",
+      "body": "Пароль вашего аккаунта {appName} был изменён {changedAt}. Если это были не вы, немедленно свяжитесь с нами.",
+      "cta": "Связаться с поддержкой",
+      "footer": "Если вы не меняли пароль, немедленно свяжитесь с нами."
+    },
+    "otp": {
+      "subject": "Код подтверждения {appName}",
+      "heading": "Ваш код подтверждения",
+      "body": "Используйте код ниже для подтверждения личности. Код истекает через {expiration}.",
+      "expiration": "60 секунд",
+      "footer": "Если вы не запрашивали этот код, проигнорируйте это письмо. Никому не сообщайте этот код."
+    },
+    "verification": {
+      "subject": "Подтвердите ваш email",
+      "heading": "Подтвердите email",
+      "body": "Спасибо за регистрацию в {appName}. Нажмите кнопку ниже, чтобы подтвердить ваш email.",
+      "cta": "Подтвердить email",
+      "footer": "Если вы не создавали аккаунт, проигнорируйте это письмо."
+    }
+  },
+  "errors": {
+    "somethingWentWrong": "Что-то пошло не так.",
+    "notFound": {
+      "title": "Страница не найдена",
+      "description": "Запрашиваемая страница не существует или была перемещена.",
+      "goHome": "На главную",
+      "goBack": "Назад"
+    },
+    "unexpected": {
+      "title": "Что-то пошло не так",
+      "description": "Произошла непредвиденная ошибка. Попробуйте снова или вернитесь на главную.",
+      "errorId": "ID ошибки",
+      "tryAgain": "Попробовать снова",
+      "goHome": "На главную"
+    }
+  }
+}

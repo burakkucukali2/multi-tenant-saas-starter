@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "deny": [
+      "Bash(git push*)",
+      "Bash(git push --force*)",
+      "Bash(git commit*)",
+      "Bash(rm -rf /*)",
+      "Bash(npx supabase db push*)",
+      "Bash(npm run build*)"
+    ]
+  }
+}

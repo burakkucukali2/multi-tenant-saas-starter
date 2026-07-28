@@ -1,0 +1,302 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "../design-system/theme.css";
+
+@custom-variant dark (&:is(.dark *));
+@custom-variant motion-safe (@media (prefers-reduced-motion: no-preference));
+
+/* -------------------------------- */
+/* Tailwind token mapping */
+/* -------------------------------- */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* semantic */
+
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+
+  /* chart */
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* sidebar */
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-overlay: var(--surface-overlay);
+
+  --max-width-container: var(--container-width);
+
+  /*
+  NOTE:
+  Only a few custom values are defined here as examples.
+  You can extend these scales as needed, but keep them consistent
+  with the existing Tailwind design system to maintain visual harmony.
+*/
+
+  /* ---------------------------- */
+  /* SPACING (fills scale gaps) */
+  /* ---------------------------- */
+
+  --spacing-18: 4.5rem; /* 72px */
+  --spacing-22: 5.5rem; /* 88px */
+
+  /* ---------------------------- */
+  /* RADIUS (for softer UI) */
+  /* ---------------------------- */
+
+  --radius-xl: 1.25rem; /* 20px */
+  --radius-2xl: 1.5rem; /* 24px */
+
+  /* ---------------------------- */
+  /* MAX WIDTH (layout scale) */
+  /* ---------------------------- */
+
+  --max-width-8xl: 88rem; /* 1408px */
+
+  /* ---------------------------- */
+  /* FONT SIZE (typography fine tuning) */
+  /* ---------------------------- */
+
+  --text-xxs: 0.625rem; /* 10px */
+
+  /* ---------------------------- */
+  /* LINE HEIGHT */
+  /* ---------------------------- */
+
+  --leading-tightest: 1.1;
+
+  /* ---------------------------- */
+  /* SHADOW (design system) */
+  /* ---------------------------- */
+
+  --shadow-soft: 0 2px 8px oklch(0 0 0 / 0.05);
+
+  /* Named shadow scale mapped from theme tokens */
+  --shadow-elevation-xs: var(--shadow-xs);
+  --shadow-elevation-sm: var(--shadow-sm);
+  --shadow-elevation-md: var(--shadow-md);
+  --shadow-elevation-lg: var(--shadow-lg);
+  --shadow-elevation-xl: var(--shadow-xl);
+}
+
+/* Shimmer sweep used by <Skeleton> — kept in CSS to avoid JS overhead */
+@keyframes skeleton-shimmer {
+  0% {
+    transform: translateX(-115%) skewX(-14deg);
+  }
+  100% {
+    transform: translateX(215%) skewX(-14deg);
+  }
+}
+
+@layer utilities {
+  /* ---------------------------- */
+  /* AUTH BACKGROUND */
+  /* ---------------------------- */
+
+  .bg-grid {
+    opacity: 0.03;
+    background-image:
+      linear-gradient(oklch(0 0 0) 1px, transparent 1px),
+      linear-gradient(90deg, oklch(0 0 0) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  /* ---------------------------- */
+  /* LANDING PAGE */
+  /* ---------------------------- */
+
+  .bg-grid-invert {
+    background-image:
+      linear-gradient(oklch(1 0 0) 1px, transparent 1px),
+      linear-gradient(90deg, oklch(1 0 0) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .landing-glow {
+    width: 800px;
+    height: 400px;
+    background: radial-gradient(ellipse at center top, oklch(0.7 0 0 / 0.08) 0%, transparent 70%);
+    filter: blur(40px);
+  }
+
+  /* ---------------------------- */
+  /* LAYOUT */
+  /* ---------------------------- */
+
+  .w-sidebar {
+    width: var(--sidebar-width);
+  }
+
+  .max-w-container {
+    max-width: var(--container-width);
+  }
+
+  .text-display-xl {
+    font-size: var(--text-display-xl);
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+    font-weight: 600;
+  }
+
+  .text-display-lg {
+    font-size: var(--text-display-lg);
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    font-weight: 600;
+  }
+
+  .text-label {
+    font-size: var(--text-label);
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    font-weight: 500;
+  }
+
+  .h-header {
+    height: var(--header-height);
+  }
+
+  /* ---------------------------- */
+  /* SHADOWS */
+  /* ---------------------------- */
+
+  .shadow-xs {
+    box-shadow: var(--shadow-xs);
+  }
+
+  .shadow-sm {
+    box-shadow: var(--shadow-sm);
+  }
+
+  .shadow-md {
+    box-shadow: var(--shadow-md);
+  }
+
+  .shadow-lg {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .shadow-xl {
+    box-shadow: var(--shadow-xl);
+  }
+
+  /* ---------------------------- */
+  /* Z INDEX */
+  /* ---------------------------- */
+
+  .z-dropdown {
+    z-index: var(--z-dropdown);
+  }
+
+  .z-sticky {
+    z-index: var(--z-sticky);
+  }
+
+  .z-fixed {
+    z-index: var(--z-fixed);
+  }
+
+  .z-overlay {
+    z-index: var(--z-overlay);
+  }
+
+  .z-modal {
+    z-index: var(--z-modal);
+  }
+
+  .z-popover {
+    z-index: var(--z-popover);
+  }
+
+  .z-tooltip {
+    z-index: var(--z-tooltip);
+  }
+}
+
+/* -------------------------------- */
+/* Base styles */
+/* -------------------------------- */
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    @apply font-sans antialiased;
+  }
+
+  body {
+    @apply bg-background text-foreground text-sm;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  button,
+  [role="button"],
+  [role="menuitem"],
+  [role="option"],
+  [role="tab"],
+  [role="checkbox"],
+  [role="radio"],
+  [role="switch"],
+  [role="combobox"],
+  [role="listbox"],
+  select,
+  summary,
+  label[for],
+  a[href] {
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,70 @@
+import type { PlatformPermission, PlatformRole } from "@lib/rbac/platform/types";
+
+const SUPER_ADMIN_PERMISSIONS: PlatformPermission[] = [
+  "platformAdmin:invite",
+  "platformAdmin:remove",
+  "platformAdmin:updateRole",
+  "platformAdmin:disable",
+  "platformAdmin:enable",
+  "archived:delete",
+  "user:read",
+  "user:update",
+  "user:ban",
+  "user:delete",
+  "workspace:read",
+  "workspace:ban",
+  "workspace:manageMembers",
+  "workspace:delete",
+  "workspace:transferOwnership",
+  "billing:read",
+  "billing:update",
+  "plan:read",
+  "plan:update",
+  "plan:delete",
+  "enterprise:read",
+  "enterprise:manage",
+  "referral:read",
+  "referral:manage",
+  "promo:manage",
+  "audit:read",
+  "settings:manage",
+  "usage:read",
+  "usage:manage",
+];
+
+const PLATFORM_ADMIN_PERMISSIONS: PlatformPermission[] = [
+  "user:read",
+  "user:update",
+  "user:ban",
+  "user:delete",
+  "workspace:read",
+  "workspace:ban",
+  "workspace:manageMembers",
+  "billing:read",
+  "plan:read",
+  "enterprise:read",
+  "enterprise:manage",
+  "referral:read",
+  "referral:manage",
+  "promo:manage",
+  "audit:read",
+  "usage:read",
+  "usage:manage",
+];
+
+const PLATFORM_VIEWER_PERMISSIONS: PlatformPermission[] = [
+  "user:read",
+  "workspace:read",
+  "plan:read",
+  "enterprise:read",
+  "referral:read",
+  "billing:read",
+  "usage:read",
+  "audit:read",
+];
+
+export const PLATFORM_ROLE_PERMISSIONS: Record<PlatformRole, PlatformPermission[]> = {
+  super_admin: SUPER_ADMIN_PERMISSIONS,
+  platform_admin: PLATFORM_ADMIN_PERMISSIONS,
+  platform_viewer: PLATFORM_VIEWER_PERMISSIONS,
+};

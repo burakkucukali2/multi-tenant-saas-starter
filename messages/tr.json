@@ -1,0 +1,2122 @@
+{
+  "metadata": {
+    "defaultTitle": "Launchpad",
+    "titleTemplate": "%s | Launchpad",
+    "siteName": "Launchpad",
+    "description": "Üretime hazır SaaS altyapısı. Kimlik doğrulama, çalışma alanları, faturalandırma ve cilalı bir tasarım sistemi — günler içinde gönderin, aylar değil.",
+    "pages": {
+      "home": {
+        "title": "Launchpad",
+        "description": "Kimlik doğrulama, çalışma alanları, faturalandırma ve cilalı bir tasarım sistemiyle üretime hazır SaaS temeli. Ürününüzü günler içinde yayına alın."
+      },
+      "login": {
+        "title": "Launchpad - Giriş yap",
+        "description": "Çalışma alanlarınıza, faturalandırmaya ve takım ayarlarınıza erişmek için Launchpad hesabınıza giriş yapın."
+      },
+      "forgotPassword": {
+        "title": "Launchpad - Şifremi unuttum",
+        "description": "Launchpad hesap şifrenizi sıfırlamak için güvenli bir bağlantı isteyin."
+      },
+      "resetPassword": {
+        "title": "Launchpad - Şifre sıfırla",
+        "description": "Yeni bir şifre belirleyerek Launchpad hesabınıza yeniden erişin."
+      },
+      "verify2fa": {
+        "title": "Launchpad - İki adımlı doğrulama",
+        "description": "Launchpad'e girişi tamamlamak için ikinci faktörünüzü doğrulayın."
+      },
+      "onboarding": {
+        "title": "Launchpad - İlk kurulum",
+        "description": "Launchpad'i kullanmaya başlamak için profilinizi ve çalışma alanı kurulumunu tamamlayın."
+      },
+      "platformOnboarding": {
+        "title": "Launchpad - Platform yönetici kurulumu",
+        "description": "Yönetim paneline erişmek için platform yönetici profilinizi tamamlayın."
+      },
+      "banned": {
+        "title": "Launchpad - Hesap askıya alındı",
+        "description": "Bu hesap askıya alındı. Yanlış olduğunu düşünüyorsanız destek ile iletişime geçin."
+      },
+      "deleted": {
+        "title": "Launchpad - Hesap silindi",
+        "description": "Bu hesap silindi. Yeni bir hesap oluşturabilir veya destek ile iletişime geçebilirsiniz."
+      },
+      "inviteAccept": {
+        "title": "Launchpad - Daveti kabul et",
+        "description": "Launchpad üzerinde çalışma alanı davetinizi inceleyin ve kabul edin."
+      },
+      "themeCheckPage": {
+        "title": "Launchpad - Tema kontrolü",
+        "description": "Launchpad için dahili tema ve tasarım jetonu önizlemesi."
+      },
+      "privacy": {
+        "title": "Launchpad - Gizlilik politikası",
+        "description": "Launchpad kişisel verilerinizi nasıl toplar, kullanır ve korur."
+      },
+      "terms": {
+        "title": "Launchpad - Kullanım koşulları",
+        "description": "Launchpad platformunu ve hizmetlerini kullanma şartları ve koşulları."
+      },
+      "workspaces": {
+        "title": "Launchpad - Çalışma alanları",
+        "description": "Launchpad çalışma alanlarınızı, üyelerinizi ve etkinliğinizi görüntüleyin ve açın."
+      },
+      "workspaceDashboard": {
+        "title": "Launchpad - Çalışma alanı",
+        "description": "Launchpad içinde bu çalışma alanı için özet, istatistikler ve hızlı işlemler."
+      },
+      "workspaceProjects": {
+        "title": "Launchpad - Projeler",
+        "description": "Bu Launchpad çalışma alanında projeleri ve teslimatı yönetin."
+      },
+      "workspaceSettings": {
+        "title": "Launchpad - Çalışma alanı ayarları",
+        "description": "Çalışma alanı profili, üyeler, güvenlik ve tercihleri güncelleyin."
+      },
+      "workspaceBilling": {
+        "title": "Launchpad - Abonelikler",
+        "description": "Bu çalışma alanı için planları, faturaları ve abonelik değişikliklerini yönetin."
+      },
+      "workspacePaymentMethods": {
+        "title": "Launchpad - Ödeme yöntemleri",
+        "description": "Bu çalışma alanı için kayıtlı kartları ve ödeme kurtarmayı yönetin."
+      },
+      "workspaceInvoices": {
+        "title": "Launchpad - Faturalar",
+        "description": "Bu çalışma alanı için fatura geçmişini inceleyin ve Stripe faturalarını indirin."
+      },
+      "admin": {
+        "title": "Launchpad - Yönetici",
+        "description": "Platform yöneticisi özeti, metrikler ve operasyonel kısayollar."
+      },
+      "adminAuditLogs": {
+        "title": "Launchpad - Denetim kayıtları",
+        "description": "Platform genelinde güvenlikle ilgili olayları arayın ve inceleyin."
+      },
+      "adminBilling": {
+        "title": "Launchpad - Abonelikler",
+        "description": "Yöneticiler için abonelikler, faturalar ve Stripe faturalama işlemleri."
+      },
+      "adminPlans": {
+        "title": "Launchpad - Planlar",
+        "description": "Müşteriler için katalog planları, fiyatlandırma ve yetkileri yapılandırın."
+      },
+      "adminPromoCodes": {
+        "title": "Launchpad - Promosyon kodları",
+        "description": "Promosyon kodlarını ve indirimleri oluşturun ve yönetin."
+      },
+      "adminReferrals": {
+        "title": "Launchpad - Referanslar",
+        "description": "Platform genelinde referans performansını ve ödüllerini izleyin."
+      },
+      "adminUsage": {
+        "title": "Launchpad - Kullanım",
+        "description": "Ürün kullanımını, limitleri ve tüketim sinyallerini izleyin."
+      },
+      "adminUsers": {
+        "title": "Launchpad - Kullanıcılar",
+        "description": "Platform kullanıcıları için profilleri, rolleri ve hesap durumlarını arayın."
+      },
+      "adminWorkspaces": {
+        "title": "Launchpad - Çalışma alanları",
+        "description": "Yönetici olarak çalışma alanlarını, üyelikleri ve faturalama bağlantısını inceleyin."
+      },
+      "adminEnterprise": {
+        "title": "Launchpad - Kurumsal",
+        "description": "Kurumsal sözleşmeler, özellikler ve hesap yönetimi."
+      },
+      "adminLegal": {
+        "title": "Launchpad - Hukuki belgeler",
+        "description": "Müşterilere gösterilen yerelleştirilmiş hukuki belgeleri düzenleyin."
+      },
+      "adminPlatformAdmins": {
+        "title": "Launchpad - Platform yöneticileri",
+        "description": "Platform yöneticilerini, rollerini ve davetlerini yönetin."
+      },
+      "profile": {
+        "title": "Launchpad - Profil",
+        "description": "Profilinizi, şifrenizi ve iki faktörlü kimlik doğrulama ayarlarınızı yönetin."
+      }
+    }
+  },
+  "nav": {
+    "features": "Özellikler",
+    "pricing": "Fiyatlandırma",
+    "testimonials": "Referanslar",
+    "signIn": "Giriş yap",
+    "getStarted": "Başla",
+    "goToWorkspaces": "Çalışma alanlarına git",
+    "goToAdminPanel": "Yönetici paneli",
+    "brand": "Launchpad",
+    "profile": "Profil",
+    "menuNavigating": "Yönlendiriliyor…"
+  },
+  "hero": {
+    "badge": "Şimdi genel beta'da",
+    "headline": "SaaS'ınızı <accent>günler içinde, aylar değil</accent>",
+    "description": "Kimlik doğrulama, çalışma alanları, faturalandırma ve cilalı bir tasarım sistemiyle üretime hazır bir temel. Şablon kodlarını yeniden yazmayı bırakın. Ürününüzü inşa etmeye başlayın.",
+    "cta": "Başla",
+    "github": "GitHub'da görüntüle",
+    "stats": {
+      "teams": "Takım başlattı",
+      "uptime": "Çalışma süresi SLA",
+      "setup": "Kurulum süresi",
+      "compliant": "Uyumlu"
+    }
+  },
+  "features": {
+    "sectionTitle": "Göndermek için ihtiyacınız olan her şey",
+    "auth": {
+      "title": "Kullanıma hazır kimlik doğrulama",
+      "description": "Google ile OAuth, sihirli bağlantılar, oturum yönetimi ve kullanıcı katılım akışı — ilk günden itibaren üretime hazır."
+    },
+    "workspaces": {
+      "title": "Çoklu çalışma alanları",
+      "description": "Her kullanıcı, slug tabanlı yönlendirme, rol tabanlı erişim ve üye yönetimiyle kendi çalışma alanını alır."
+    },
+    "billing": {
+      "title": "Faturalandırma ve abonelikler",
+      "description": "Planlar, kullanım ölçümü, faturalar ve müşteri portalı ile önceden entegre Stripe entegrasyonu."
+    },
+    "designSystem": {
+      "title": "Tasarım sistemi dahil",
+      "description": "Karanlık mod, CSS tokenleri ve tutarlı aralıklarla Tailwind v4 üzerine kurulu cilalı bir bileşen kütüphanesi."
+    },
+    "database": {
+      "title": "Supabase veritabanı",
+      "description": "Satır düzeyi güvenlik, oluşturulan tipler aracılığıyla yazılı sorgular, gerçek zamanlı abonelikler ve S3 uyumlu depolama."
+    },
+    "deploy": {
+      "title": "Dakikalar içinde dağıtın",
+      "description": "Tek tıkla Vercel dağıtımı, ortam değişkeni şablonları ve adım adım kurulum kılavuzu dahildir."
+    }
+  },
+  "socialProof": {
+    "builtOn": "Zaten güvendiğiniz yığın üzerine inşa edildi",
+    "stackLogoAlts": {
+      "vercel": "Vercel",
+      "supabase": "Supabase",
+      "stripe": "Stripe",
+      "nextjs": "Next.js",
+      "tailwind": "Tailwind CSS"
+    },
+    "lovedBy": "Geliştiricilerin sevgilisi",
+    "testimonials": {
+      "sarah": {
+        "quote": "Sıfırdan çalışan bir çoklu çalışma alanı SaaS'ına bir haftadan kısa sürede geçtik. Yalnızca kimlik doğrulama ve çalışma alanı kurulumu bize bir aylık çalışma sürdü.",
+        "author": "Sarah Kim",
+        "role": "CTO, Formify"
+      },
+      "marcus": {
+        "quote": "Tasarım sistemi gerçekten iyi. Sadece bir Shadcn klonu değil — tokenler ve aralıklar arkasında gerçek bir düşünce var.",
+        "author": "Marcus Webb",
+        "role": "Kurucu, Loopdesk"
+      },
+      "priya": {
+        "quote": "Bu yıl dört şablon denedim. İlk iki günümü klasör yapısıyla savaşmadan geçirmediğim ilk şablon bu.",
+        "author": "Priya Nair",
+        "role": "Bağımsız geliştirici"
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Fiyatlandırma",
+    "sectionTitle": "Basit, şeffaf fiyatlandırma",
+    "sectionDescription": "Ekibinize uygun planı seçin. Hazır olduğunuzda yükseltin. Gizli ücret yok.",
+    "mostPopular": "En Popüler",
+    "currentPlan": "Mevcut Plan",
+    "yourPlan": "Senin planın",
+    "contactUs": "Bize Ulaşın",
+    "cta": {
+      "currentPlan": "Mevcut plan",
+      "contactSales": "Satışla iletişime geç",
+      "getStarted": "Başla",
+      "redirecting": "Yönlendiriliyor...",
+      "upgrade": "Yükselt",
+      "downgrade": "Düşür",
+      "downgradeScheduled": "Planlandı"
+    },
+    "plans": {
+      "starter": {
+        "name": "Başlangıç",
+        "price": "$0",
+        "description": "Bireysel geliştiriciler ve yan projeler için.",
+        "cta": "Başla"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "$29",
+        "period": "/ay",
+        "description": "Gerçek ürünler gönderen büyüyen takımlar için.",
+        "cta": "Başla"
+      },
+      "enterprise": {
+        "name": "Kurumsal",
+        "price": "Özel",
+        "description": "Uyumluluk ihtiyaçları olan büyük takımlar için.",
+        "cta": "Bize ulaşın"
+      }
+    },
+    "features": {
+      "oneWorkspace": "1 çalışma alanı",
+      "upTo3Members": "En fazla 3 ekip üyesi",
+      "coreAuth": "Temel kimlik doğrulama ve katılım",
+      "communitySupport": "Topluluk desteği",
+      "5gbStorage": "5GB depolama",
+      "unlimitedWorkspaces": "Sınırsız çalışma alanı",
+      "unlimitedMembers": "Sınırsız ekip üyesi",
+      "advancedRbac": "Gelişmiş RBAC",
+      "prioritySupport": "Öncelikli e-posta desteği",
+      "50gbStorage": "50GB depolama",
+      "customDomain": "Özel alan adı",
+      "auditLogs": "Denetim günlükleri",
+      "everythingInPro": "Pro'daki her şey",
+      "ssoSaml": "SSO / SAML",
+      "slaGuarantee": "SLA garantisi",
+      "dedicatedSupport": "Özel destek",
+      "unlimitedStorage": "Sınırsız depolama",
+      "customIntegrations": "Özel entegrasyonlar",
+      "soc2Report": "SOC 2 raporu"
+    },
+    "monthly": "Aylık",
+    "yearly": "Yıllık",
+    "toggleBilling": "Fatura sıklığını değiştir",
+    "savePercent": "%{pct} indirim",
+    "yearlyNote": "Yıllık {total}/yıl olarak faturalandırılır (%{discountPct} indirim)"
+  },
+  "cta": {
+    "title": "Bir sonraki ürününüz buradan başlar",
+    "description": "Kimlik doğrulama, faturalandırma ve altyapıyı bir araya getirmeyi bırakın. Eksiksiz bir temel alın ve ilk günden gönderin.",
+    "primaryAction": "Başla",
+    "secondaryAction": "Fiyatlandırmayı görüntüle"
+  },
+  "footer": {
+    "tagline": "Modern takımlar için üretime hazır SaaS altyapısı.",
+    "allRightsReserved": "Tüm hakları saklıdır.",
+    "groups": {
+      "Product": "Ürün",
+      "Developers": "Geliştiriciler",
+      "Company": "Şirket",
+      "Legal": "Hukuki"
+    },
+    "links": {
+      "features": "Özellikler",
+      "pricing": "Fiyatlandırma",
+      "changelog": "Değişiklik Günlüğü",
+      "roadmap": "Yol Haritası",
+      "documentation": "Dokümantasyon",
+      "github": "GitHub",
+      "apiReference": "API Referansı",
+      "status": "Durum",
+      "about": "Hakkımızda",
+      "blog": "Blog",
+      "careers": "Kariyer",
+      "contact": "İletişim",
+      "privacyPolicy": "Gizlilik Politikası",
+      "termsOfService": "Kullanım Şartları",
+      "cookiePolicy": "Çerez Politikası"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Tekrar hoş geldiniz",
+      "subtitle": "Devam etmek için hesabınıza giriş yapın",
+      "secureSignIn": "veya e-posta ile giriş yapın",
+      "agreeText": "Giriş yaparak kabul etmiş olursunuz",
+      "termsOfService": "Kullanım Şartları",
+      "and": "ve",
+      "privacyPolicy": "Gizlilik Politikası",
+      "continueWithGoogle": "Google ile devam et",
+      "signOut": "Çıkış yap",
+      "email": "E-posta",
+      "emailPlaceholder": "siz@ornek.com",
+      "password": "Şifre",
+      "passwordPlaceholder": "Şifreniz",
+      "signIn": "Giriş yap",
+      "signingIn": "Giriş yapılıyor…",
+      "redirecting": "Çalışma alanınıza yönlendiriliyorsunuz…",
+      "noAccount": "Hesabınız yok mu?",
+      "signUp": "Kayıt ol",
+      "orContinueWith": "veya şununla devam et",
+      "emailConfirmed": "E-postanız doğrulandı. Artık giriş yapabilirsiniz.",
+      "confirmationError": "E-posta doğrulaması başarısız oldu. Lütfen tekrar deneyin.",
+      "emailLinkInvalidOrExpired": "E-posta bağlantısı geçersiz veya süresi dolmuş",
+      "errors": {
+        "invalidCredentials": "Geçersiz e-posta veya şifre.",
+        "emailNotVerified": "Giriş yapmadan önce lütfen e-postanızı doğrulayın.",
+        "accountNotFound": "Bu e-posta ile kayıtlı hesap bulunamadı.",
+        "tooManyRequests": "Çok fazla deneme. Lütfen daha sonra tekrar deneyin.",
+        "unexpected": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+      },
+      "forgotPassword": "Şifremi unuttum?",
+      "validation": {
+        "emailRequired": "E-posta zorunludur.",
+        "emailInvalid": "Lütfen geçerli bir e-posta adresi girin.",
+        "passwordRequired": "Şifre zorunludur."
+      }
+    },
+    "signup": {
+      "title": "Hesap oluştur",
+      "subtitle": "Başlamak için kayıt olun",
+      "email": "E-posta",
+      "emailPlaceholder": "siz@ornek.com",
+      "password": "Şifre",
+      "passwordPlaceholder": "En az 8 karakter",
+      "confirmPassword": "Şifreyi onayla",
+      "confirmPasswordPlaceholder": "Şifrenizi tekrarlayın",
+      "passwordMatch": "Şifreler eşleşiyor",
+      "passwordMismatch": "Şifreler henüz eşleşmiyor",
+      "createAccount": "Hesap oluştur",
+      "creatingAccount": "Hesap oluşturuluyor…",
+      "continueWithGoogle": "Google ile devam et",
+      "orContinueWith": "veya şununla devam et",
+      "alreadyHaveAccount": "Zaten hesabınız var mı?",
+      "signIn": "Giriş yap",
+      "agreeText": "Hesap oluşturarak kabul etmiş olursunuz",
+      "termsOfService": "Kullanım Şartları",
+      "and": "ve",
+      "privacyPolicy": "Gizlilik Politikası",
+      "checkEmail": "E-postanızı kontrol edin",
+      "checkEmailDescription": "{email} adresine bir doğrulama bağlantısı gönderdik. Hesabınızı etkinleştirmek için bağlantıya tıklayın.",
+      "errors": {
+        "emailAlreadyExists": "Bu e-posta ile kayıtlı bir hesap zaten mevcut.",
+        "weakPassword": "Şifre çok zayıf. En az 8 karakter, büyük harf ve rakam kullanın.",
+        "unexpected": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+      },
+      "validation": {
+        "emailRequired": "E-posta zorunludur.",
+        "emailInvalid": "Lütfen geçerli bir e-posta adresi girin.",
+        "passwordRequired": "Şifre zorunludur.",
+        "passwordMin": "Şifre en az 8 karakter olmalıdır.",
+        "passwordUppercase": "Şifre en az bir büyük harf içermelidir.",
+        "passwordNumber": "Şifre en az bir rakam içermelidir.",
+        "confirmPasswordRequired": "Lütfen şifrenizi onaylayın.",
+        "confirmPasswordMatch": "Şifreler eşleşmiyor."
+      }
+    },
+    "mfa": {
+      "validation": {
+        "codeFormat": "Kod 6 haneli olmalıdır.",
+        "emailInvalid": "Lütfen geçerli bir e-posta adresi girin."
+      },
+      "verifyTitle": "İki faktörlü kimlik doğrulama",
+      "verifySubtitle": "E-posta adresinize 6 haneli bir kod gönderdik. Devam etmek için aşağıya girin.",
+      "code": "Doğrulama kodu",
+      "codePlaceholder": "000000",
+      "verify": "Doğrula",
+      "verifying": "Doğrulanıyor…",
+      "backToSignIn": "Giriş sayfasına dön",
+      "sendingCode": "Kod gönderiliyor…",
+      "resendCode": "Kodu yeniden gönder",
+      "resendIn": "{seconds}s sonra yeniden gönder",
+      "codeSent": "E-postanıza yeni bir kod gönderildi.",
+      "errors": {
+        "invalidCode": "Geçersiz kod. Lütfen tekrar deneyin.",
+        "expiredCode": "Bu kodun süresi doldu. Lütfen yeni bir tane isteyin.",
+        "tooManyAttempts": "Çok fazla başarısız deneme. Lütfen tekrar giriş yapın.",
+        "rateLimited": "Çok fazla istek. Lütfen yeni kod istemeden önce bekleyin.",
+        "sendFailed": "Doğrulama kodu gönderilemedi. Lütfen tekrar deneyin.",
+        "unexpected": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+      },
+      "enroll": {
+        "title": "İki faktörlü kimlik doğrulamayı etkinleştir",
+        "description": "Giriş yaptığınızda e-posta adresinize 6 haneli bir kod göndereceğiz.",
+        "codeLabel": "Doğrulama kodu",
+        "codePlaceholder": "000000",
+        "confirm": "2FA'yı Etkinleştir",
+        "confirming": "Onaylanıyor…",
+        "success": "İki faktörlü kimlik doğrulama etkinleştirildi.",
+        "checkEmail": "E-postanızı kontrol edin",
+        "checkEmailDescription": "E-postanıza 6 haneli bir kod gönderdik. 2FA'yı etkinleştirmek için aşağıya girin.",
+        "errors": {
+          "invalidCode": "Geçersiz kod. Lütfen tekrar deneyin.",
+          "expiredCode": "Bu kodun süresi doldu. Lütfen yeni bir tane isteyin.",
+          "tooManyAttempts": "Çok fazla başarısız deneme. Lütfen tekrar deneyin.",
+          "sendFailed": "Doğrulama kodu gönderilemedi. Lütfen tekrar deneyin.",
+          "unexpected": "2FA etkinleştirilemedi. Lütfen tekrar deneyin."
+        }
+      },
+      "disable": {
+        "title": "İki faktörlü kimlik doğrulamayı devre dışı bırak",
+        "description": "Onaylamak için e-posta adresinize 6 haneli bir kod göndereceğiz.",
+        "codeLabel": "Doğrulama kodu",
+        "codePlaceholder": "000000",
+        "confirm": "2FA'yı Devre Dışı Bırak",
+        "confirming": "Devre dışı bırakılıyor…",
+        "success": "İki faktörlü kimlik doğrulama devre dışı bırakıldı.",
+        "checkEmail": "E-postanızı kontrol edin",
+        "checkEmailDescription": "E-postanıza 6 haneli bir kod gönderdik. 2FA'yı devre dışı bırakmak için aşağıya girin.",
+        "errors": {
+          "invalidCode": "Geçersiz kod. Lütfen tekrar deneyin.",
+          "expiredCode": "Bu kodun süresi doldu. Lütfen yeni bir tane isteyin.",
+          "tooManyAttempts": "Çok fazla başarısız deneme. Lütfen tekrar deneyin.",
+          "sendFailed": "Doğrulama kodu gönderilemedi. Lütfen tekrar deneyin.",
+          "unexpected": "2FA devre dışı bırakılamadı. Lütfen tekrar deneyin."
+        }
+      },
+      "status": {
+        "enabled": "Etkin — her giriş yaptığınızda e-posta kodu istenecek.",
+        "disabled": "Etkin değil",
+        "enableButton": "2FA'yı Etkinleştir",
+        "disableButton": "2FA'yı Devre Dışı Bırak"
+      }
+    },
+    "forgotPassword": {
+      "title": "Şifrenizi mi unuttunuz?",
+      "subtitle": "E-postanızı girin, size bir sıfırlama bağlantısı gönderelim.",
+      "email": "E-posta",
+      "emailPlaceholder": "siz@ornek.com",
+      "submit": "Sıfırlama bağlantısı gönder",
+      "submitting": "Gönderiliyor…",
+      "successTitle": "E-postanızı kontrol edin",
+      "successDescription": "{email} için bir hesap mevcutsa, kısa süre içinde şifre sıfırlama bağlantısı alacaksınız.",
+      "backToLogin": "Giriş sayfasına dön",
+      "errors": {
+        "unexpected": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+      }
+    },
+    "resetPassword": {
+      "title": "Yeni şifre belirle",
+      "subtitle": "Hesabınız için yeni bir şifre girin.",
+      "verifying": "Bağlantınız doğrulanıyor…",
+      "newPassword": "Yeni şifre",
+      "newPasswordPlaceholder": "En az 12 karakter",
+      "confirmPassword": "Yeni şifreyi onayla",
+      "confirmPasswordPlaceholder": "Şifrenizi tekrar girin",
+      "updatePassword": "Şifreyi güncelle",
+      "updating": "Güncelleniyor…",
+      "updateFailed": "Şifre güncellenemedi. Lütfen yeni bir bağlantı isteyin.",
+      "successTitle": "Şifre güncellendi",
+      "successDescription": "Şifreniz değiştirildi. Giriş sayfasına yönlendiriliyorsunuz…",
+      "passwordMatch": "Şifreler eşleşiyor",
+      "passwordMismatch": "Şifreler henüz eşleşmiyor",
+      "linkErrorTitle": "Bu sıfırlama bağlantısı geçersiz",
+      "linkErrorDescription": "Bağlantının süresi dolmuş veya zaten kullanılmış olabilir. Devam etmek için yeni bir bağlantı isteyin.",
+      "linkExpiredDescription": "Bu sıfırlama bağlantısının süresi doldu. Devam etmek için yeni bir bağlantı isteyin.",
+      "linkUsedDescription": "Bu sıfırlama bağlantısı zaten kullanıldı. Devam etmek için yeni bir bağlantı isteyin.",
+      "requestNewLink": "Yeni bağlantı iste",
+      "backToLogin": "Girişe dön",
+      "strength": {
+        "label": "Şifre gücü",
+        "weak": "Zayıf",
+        "fair": "Orta",
+        "good": "İyi",
+        "strong": "Güçlü"
+      },
+      "validation": {
+        "passwordRequired": "Şifre gereklidir.",
+        "passwordMin": "Şifre en az 12 karakter olmalıdır.",
+        "passwordUppercase": "Şifre en az bir büyük harf içermelidir.",
+        "passwordNumber": "Şifre en az bir rakam içermelidir.",
+        "confirmPasswordRequired": "Lütfen şifrenizi onaylayın.",
+        "confirmPasswordMatch": "Şifreler eşleşmiyor.",
+        "passwordReused": "Son zamanlarda kullanmadığınız bir şifre seçin."
+      }
+    },
+    "platformOnboarding": {
+      "title": "Yönetici profilinizi kurun",
+      "subtitle": "Platform yönetim paneline erişmek için profilinizi tamamlayın",
+      "subtitleVerified": "E-postanız doğrulandı. Kurulumu tamamlamak için profilinizi doldurun.",
+      "emailVerifiedTitle": "E-posta başarıyla doğrulandı",
+      "emailVerifiedDescription": "Oturumunuz açıldı. Platform yönetici erişiminizi etkinleştirmek için aşağıdaki adımları tamamlayın.",
+      "fullName": "Ad Soyad",
+      "fullNamePlaceholder": "Ayşe Yılmaz",
+      "language": "Dil",
+      "theme": "Tema",
+      "themeLight": "Açık",
+      "themeDark": "Koyu",
+      "themeSystem": "Sistem",
+      "continue": "Yönetim paneline devam et",
+      "continuing": "Kaydediliyor...",
+      "languages": {
+        "en": "İngilizce",
+        "tr": "Türkçe",
+        "ru": "Rusça",
+        "de": "Almanca"
+      },
+      "validation": {
+        "fullNameMin": "Ad soyad en az 2 karakter olmalıdır.",
+        "fullNameMax": "Ad soyad en fazla 100 karakter olabilir."
+      }
+    },
+    "onboarding": {
+      "title": "Çalışma alanınızı kurun",
+      "subtitle": "Başlamak için kendiniz hakkında bilgi verin",
+      "fullName": "Ad Soyad",
+      "fullNamePlaceholder": "Ayşe Yılmaz",
+      "fullNameDescription": "Ekip üyelerinize bu şekilde görüneceksiniz.",
+      "workspaceName": "Çalışma Alanı Adı",
+      "workspaceNamePlaceholder": "Acme A.Ş.",
+      "workspaceNameDescription": "Şirketinizin veya ekibinizin adı.",
+      "createWorkspace": "Çalışma alanı oluştur",
+      "creatingWorkspace": "Çalışma alanı oluşturuluyor...",
+      "footerNote": "Bu ayarları daha sonra çalışma alanı ayarlarınızdan değiştirebilirsiniz.",
+      "validation": {
+        "fullNameMin": "Ad soyad en az 2 karakter olmalıdır.",
+        "fullNameMax": "Ad soyad en fazla 100 karakter olabilir.",
+        "workspaceNameMin": "Çalışma alanı adı en az 2 karakter olmalıdır.",
+        "workspaceNameMax": "Çalışma alanı adı en fazla 100 karakter olabilir."
+      }
+    },
+    "banned": {
+      "title": "Hesap askıya alındı",
+      "description": "Hesabınız bir yönetici tarafından askıya alınmıştır. Hesabınız askıya alındığı sürece hiçbir çalışma alanına erişemezsiniz.",
+      "contactSupport": "Bunun bir hata olduğunu düşünüyorsanız lütfen destek ile iletişime geçin.",
+      "backToSignIn": "Giriş sayfasına dön",
+      "pageTitle": "Hesap Askıya Alındı"
+    },
+    "deleted": {
+      "title": "Hesap silindi",
+      "description": "Hesabınız silinmek üzere zamanlandı. Artık çalışma alanlarınıza veya verilerinize erişemezsiniz.",
+      "contactSupport": "Bunun bir hata olduğunu düşünüyorsanız hesabınızı geri yüklemek için lütfen destek ile iletişime geçin.",
+      "backToSignIn": "Giriş sayfasına dön",
+      "pageTitle": "Hesap Silindi"
+    }
+  },
+  "invite": {
+    "notFound": {
+      "title": "Geçersiz davet",
+      "description": "Bu davet bağlantısı geçersiz veya mevcut değil. Silinmiş olabilir."
+    },
+    "revoked": {
+      "title": "Davet iptal edildi",
+      "description": "Bu davet bir çalışma alanı yöneticisi tarafından iptal edildi. Yeni bir tane göndermelerini isteyin."
+    },
+    "expired": {
+      "title": "Davet süresi doldu",
+      "description": "Bu davet bağlantısının süresi doldu. Çalışma alanı yöneticisinden yeniden göndermesini isteyin."
+    },
+    "used": {
+      "title": "Zaten kabul edildi",
+      "description": "Bu davet zaten kullanılmış.",
+      "goToWorkspaces": "Çalışma alanlarına git"
+    },
+    "wrongAccount": {
+      "title": "Yanlış hesap",
+      "description": "Bu davet farklı bir e-posta adresine gönderildi. Şu anda {userEmail} olarak giriş yapılmış.",
+      "hint": "Doğru hesapla giriş yapın ve bağlantıyı tekrar açın.",
+      "signInDifferent": "Farklı bir hesapla giriş yap"
+    },
+    "joining": {
+      "title": "Çalışma alanına katılıyor…",
+      "description": "Erişiminizi ayarlarken lütfen bekleyin."
+    },
+    "success": {
+      "title": "Aramıza hoş geldiniz!",
+      "description": "Çalışma alanına başarıyla katıldınız.",
+      "redirecting": "Çalışma alanınıza yönlendiriliyorsunuz…",
+      "goToWorkspaces": "Çalışma alanlarına git"
+    },
+    "error": {
+      "title": "Davet kabul edilemedi",
+      "fallback": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin.",
+      "goToWorkspaces": "Çalışma alanlarına git"
+    },
+    "platform": {
+      "goToSetup": "Kuruluma devam et",
+      "redirecting": "Profil kurulumuna yönlendiriliyor…",
+      "goToAdmin": "Yönetim paneline git"
+    },
+    "platformAuth": {
+      "title": "Platform yönetici hesabınızı oluşturun",
+      "description": "{email} için platform yöneticisi olarak davet edildiniz. Devam etmek için hesabınızı oluşturun.",
+      "orCreateWithPassword": "Veya şifre ile hesap oluşturun",
+      "verificationPending": {
+        "title": "E-postanızı kontrol edin",
+        "description": "{email} adresine bir doğrulama bağlantısı gönderdik. Platform yönetici hesabınızı kurmaya devam etmek için açın.",
+        "hint": "E-postayı almadınız mı?",
+        "resentHint": "Yeni bir doğrulama bağlantısı gönderildi.",
+        "resendVerification": "Doğrulama e-postasını yeniden gönder",
+        "resending": "Gönderiliyor…",
+        "resent": "Doğrulama e-postası gönderildi.",
+        "resendError": "Doğrulama e-postası gönderilemedi.",
+        "restartSignup": "Farklı bir şifre kullan"
+      },
+      "errors": {
+        "emailMismatch": "Davet edilen e-posta adresini kullanmalısınız.",
+        "inviteInvalid": "Bu davet artık geçerli değil."
+      }
+    },
+    "errors": {
+      "INVITE_ALREADY_PENDING": "Bu e-posta için zaten bekleyen bir davet var.",
+      "INVITE_NOT_FOUND": "Bu davet mevcut değil.",
+      "INVITE_ALREADY_ACCEPTED": "Bu davet zaten kabul edilmiş.",
+      "INVITE_REVOKED": "Bu davet iptal edilmiş.",
+      "INVITE_EXPIRED": "Bu davetin süresi dolmuş.",
+      "INVITE_NOT_PENDING": "Bu davet artık geçerli değil.",
+      "INVITE_NOT_ARCHIVED": "Yalnızca arşivlenmiş davetler kalıcı olarak kaldırılabilir.",
+      "EMAIL_MISMATCH": "Bu davet farklı bir e-posta adresine gönderilmiş.",
+      "INVITE_INVALID": "Bu davet artık geçerli değil.",
+      "ALREADY_MEMBER": "Bu kullanıcı zaten bu çalışma alanının üyesi.",
+      "PROFILE_NOT_FOUND": "Profiliniz bulunamadı.",
+      "FORBIDDEN": "Bu işlemi yapma izniniz yok.",
+      "PLATFORM_ADMIN_CANNOT_JOIN_WORKSPACE": "Platform yöneticileri çalışma alanlarına katılamaz.",
+      "PLATFORM_ADMIN_CANNOT_CREATE_WORKSPACE": "Platform yöneticileri çalışma alanı oluşturamaz.",
+      "UNKNOWN": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin."
+    }
+  },
+  "workspace": {
+    "leave": {
+      "success": "Çalışma alanından ayrıldınız."
+    }
+  },
+  "workspaces": {
+    "title": "Çalışma alanlarınız",
+    "subtitle": "Devam etmek için bir çalışma alanı seçin",
+    "openWorkspace": "{name} aç",
+    "switchingWorkspace": "Çalışma alanı değiştiriliyor…",
+    "empty": {
+      "title": "Henüz çalışma alanı yok",
+      "description": "Başlamak için ilk çalışma alanınızı oluşturun.",
+      "createWorkspace": "Çalışma alanı oluştur"
+    }
+  },
+  "sidebar": {
+    "general": "Genel",
+    "dashboard": "Gösterge Paneli",
+    "projects": "Projeler",
+    "settings": "Ayarlar",
+    "switchWorkspace": "Çalışma alanı değiştir",
+    "upgradePlan": "Planı yükselt",
+    "upgradePlanSub": "Tüm özelliklerin kilidini aç",
+    "collaboration": "İşbirliği",
+    "members": "Üyeler",
+    "operations": "İşlemler",
+    "billingOverview": "Faturalandırma",
+    "subscription": "Abonelik",
+    "paymentMethods": "Ödeme yöntemleri",
+    "invoices": "Faturalar",
+    "usage": "Kullanım",
+    "configuration": "Yapılandırma",
+    "profile": "Profil"
+  },
+  "workspaceProjects": {
+    "title": "Projeler",
+    "description": "Bu çalışma alanında projeleri oluşturun ve yönetin."
+  },
+  "dashboard": {
+    "title": "Gösterge Paneli",
+    "subtitle": "Çalışma alanınıza genel bakış",
+    "new": "Yeni",
+    "stats": {
+      "totalProjects": "Toplam Projeler",
+      "teamMembers": "Ekip Üyeleri",
+      "activity": "Aktivite",
+      "noProjects": "Henüz proje yok",
+      "justYou": "Şimdilik sadece siz",
+      "noActivity": "Henüz aktivite yok"
+    },
+    "emptyProjects": {
+      "title": "Henüz proje yok",
+      "description": "İşbirliği yapmaya başlamak için ilk projenizi oluşturun.",
+      "createProject": "Proje oluştur"
+    },
+    "analytics": {
+      "sections": {
+        "overview": "Yönetici özeti",
+        "performance": "Performans analitiği",
+        "insights": "Çalışma alanı içgörüleri",
+        "activity": "Aktivite akışı",
+        "resources": "Kaynak izleme"
+      },
+      "vsLastPeriod": "önceki döneme göre",
+      "kpis": {
+        "activeUsers": "Aktif kullanıcılar",
+        "totalProjects": "Toplam projeler",
+        "apiRequests": "API istekleri",
+        "storageUsage": "Depolama kullanımı"
+      },
+      "charts": {
+        "activityTrend": "Aktivite trendi",
+        "activityTrendDescription": "Son 12 ayda oturumlar ve çalışma alanı olayları",
+        "usageTrend": "Kullanım trendi",
+        "usageTrendDescription": "API ve yapay zeka tüketimi ay bazında",
+        "growth": "Ekip büyümesi",
+        "growthDescription": "Çalışma alanınızdaki aktif üyeler",
+        "heatmap": "Etkileşim ısı haritası",
+        "heatmapDescription": "Gün ve zaman dilimine göre aktivite yoğunluğu"
+      },
+      "insights": {
+        "topProjects": "En aktif projeler",
+        "topUsers": "En aktif kullanıcılar",
+        "featureAdoption": "Özellik benimseme",
+        "aiUsage": "Yapay zeka kullanımı",
+        "healthScore": "Çalışma alanı sağlığı",
+        "healthScoreDescription": "Aktivite, kullanım ve güvenilirlik bileşik skoru",
+        "activityScore": "Aktivite skoru",
+        "actions": "işlem",
+        "prompts": "İstemler",
+        "tokens": "Tokenlar",
+        "workflows": "İş akışları"
+      },
+      "timeline": {
+        "title": "Son aktiviteler",
+        "description": "Projeler, ekip ve altyapıdaki son olaylar"
+      },
+      "resources": {
+        "storage": "Depolama tüketimi",
+        "storageCenter": "Kullanılan",
+        "apiUsage": "API kullanımı (7g)",
+        "processing": "İşlem hacmi",
+        "requests": "İstek trendleri (24s)"
+      },
+      "empty": {
+        "noActivity": "Henüz aktivite yok",
+        "noAnalytics": "Analitik verisi yok",
+        "waitingForData": "Veri bekleniyor"
+      }
+    }
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "backToWorkspace": "Çalışma alanına dön",
+    "toggleNav": "Ayarlar navigasyonunu aç/kapat",
+    "toggleBillingNav": "Faturalandırma navigasyonunu aç/kapat",
+    "permission": {
+      "ownerOnlyTitle": "Sahip erişimi gerekli",
+      "ownerOnlyDescription": "Bu çalışma alanında ödeme yöntemlerini, faturaları ve abonelik faturalandırmasını yalnızca çalışma alanı sahibi görüntüleyebilir ve yönetebilir. Değişiklik gerekiyorsa çalışma alanı sahibiyle iletişime geçin."
+    },
+    "sidebar": {
+      "workspace": "Çalışma Alanı",
+      "account": "Hesap",
+      "general": "Genel",
+      "members": "Üyeler",
+      "billing": "Abonelikler",
+      "paymentMethods": "Ödeme yöntemleri",
+      "invoices": "Faturalar",
+      "usage": "Kullanım",
+      "dangerZone": "Tehlikeli Alan",
+      "profile": "Profil"
+    },
+    "profile": {
+      "title": "Profil",
+      "description": "Kişisel hesap ayarlarınızı yönetin.",
+      "personalInfo": "Kişisel bilgiler",
+      "personalInfoDescription": "Ekip arkadaşlarınıza gösterilen görünen adınızı güncelleyin.",
+      "fullName": "Ad Soyad",
+      "fullNamePlaceholder": "Ayşe Yılmaz",
+      "email": "E-posta",
+      "emailDescription": "E-posta adresiniz burada değiştirilemez.",
+      "saveChanges": "Değişiklikleri kaydet",
+      "saving": "Kaydediliyor…",
+      "saved": "Profil güncellendi.",
+      "saveFailed": "Profil güncellenemedi.",
+      "security": "Güvenlik",
+      "securityDescription": "Şifrenizi ve iki faktörlü kimlik doğrulamanızı yönetin.",
+      "twoFactor": "İki faktörlü kimlik doğrulama",
+      "twoFactorDescription": "Bir kimlik doğrulama uygulaması kullanarak hesabınıza ekstra güvenlik katmanı ekleyin.",
+      "changePassword": "Şifre değiştir",
+      "changePasswordDescription": "E-posta adresinize şifre sıfırlama bağlantısı gönderin.",
+      "sendResetEmail": "Sıfırlama e-postası gönder",
+      "sendingResetEmail": "Gönderiliyor…",
+      "passwordResetSent": "Şifre sıfırlama e-postası gönderildi. Gelen kutunuzu kontrol edin.",
+      "passwordResetFailed": "Şifre sıfırlama e-postası gönderilemedi.",
+      "validation": {
+        "fullNameMin": "Ad soyad en az 2 karakter olmalıdır."
+      }
+    },
+    "general": {
+      "title": "Genel",
+      "description": "Çalışma alanı adınızı ve tanımlayıcınızı yönetin.",
+      "workspaceDetails": "Çalışma alanı detayları",
+      "workspaceDetailsDescription": "Çalışma alanınızın görünen adını güncelleyin.",
+      "workspaceName": "Çalışma alanı adı",
+      "workspaceNamePlaceholder": "Çalışma Alanım",
+      "workspaceNameEmpty": "Çalışma alanı adı boş olamaz.",
+      "slug": "Slug",
+      "slugDescription": "Slug URL'lerde kullanılır ve değiştirilemez.",
+      "saveChanges": "Değişiklikleri kaydet",
+      "saving": "Kaydediliyor…",
+      "changesSaved": "Değişiklikler kaydedildi.",
+      "workspaceNameUpdated": "Çalışma alanı adı güncellendi.",
+      "workspaceNameUpdateFailed": "Çalışma alanı adı güncellenemedi.",
+      "workspaceDeleted": "Çalışma alanı silindi.",
+      "workspaceDeleteFailed": "Çalışma alanı silinemedi."
+    },
+    "members": {
+      "title": "Üyeler",
+      "description": "Bu çalışma alanına kimin erişimi olduğunu yönetin.",
+      "teamMembers": "Ekip üyeleri",
+      "noInvitationsSent": "Henüz davet gönderilmedi.",
+      "noInvitationsSentDescription": "Ekip üyelerini davet ederek bu çalışma alanına erişim verebilirsiniz.",
+      "membersCount": "{count} üye",
+      "membersCountPlural": "{count} üye",
+      "invitations": "Davetler",
+      "pendingInvitation": "{count} bekleyen davet",
+      "pendingInvitations": "{count} bekleyen davet",
+      "noPendingInvitations": "Bekleyen davet yok.",
+      "archivedCount": "{count, plural, one {# arşivlenmiş davet.} other {# arşivlenmiş davet.}}",
+      "showArchived": "Arşivi göster",
+      "showArchivedCount": "{count, plural, one {# arşivlenmiş daveti göster} other {# arşivlenmiş daveti göster}}",
+      "hideArchived": "Arşivi gizle",
+      "inviteMember": "Üye davet et",
+      "joined": "{date} tarihinde katıldı",
+      "you": "(siz)",
+      "inviteSent": "Davet gönderildi!"
+    },
+    "memberToasts": {
+      "removed": "Üye kaldırıldı.",
+      "removeFailed": "Üye kaldırılamadı.",
+      "roleUpdated": "Üye rolü güncellendi.",
+      "roleUpdateFailed": "Üye rolü güncellenemedi."
+    },
+    "inviteDialog": {
+      "title": "Üye davet et",
+      "description": "E-posta daveti gönderin. Bağlantı 48 saat içinde sona erer.",
+      "emailAddress": "E-posta adresi",
+      "emailPlaceholder": "is-arkadasi@sirket.com",
+      "role": "Rol",
+      "sendInvite": "Davet gönder",
+      "sending": "Gönderiliyor…",
+      "alreadyPending": "Bu e-posta için zaten bekleyen bir davet var.",
+      "sendError": "Davet gönderilemedi. Lütfen tekrar deneyin."
+    },
+    "inviteToasts": {
+      "cancelled": "Davet iptal edildi.",
+      "cancelFailed": "Davet iptal edilemedi.",
+      "resent": "Davet yeniden gönderildi.",
+      "resentFailed": "Davet yeniden gönderilemedi.",
+      "deleted": "Arşivlenmiş davet kaldırıldı.",
+      "deleteFailed": "Arşivlenmiş davet kaldırılamadı."
+    },
+    "deleteArchivedDialog": {
+      "title": "Arşivlenmiş daveti kaldır",
+      "description": "{email} için arşivlenmiş davet kalıcı olarak kaldırılsın mı? Bu işlem geri alınamaz.",
+      "confirm": "Kalıcı olarak kaldır",
+      "deleting": "Kaldırılıyor…"
+    },
+    "revokeDialog": {
+      "title": "Daveti iptal et",
+      "description": "{email} için daveti iptal et? Bu kişi artık bu bağlantıyı kullanamayacak.",
+      "confirm": "Daveti iptal et",
+      "cancelling": "İptal ediliyor…",
+      "resendTitle": "Daveti yeniden gönder",
+      "cancelTitle": "Daveti iptal et"
+    },
+    "inviteStatus": {
+      "pending": "Beklemede",
+      "accepted": "Kabul edildi",
+      "expired": "Süresi doldu",
+      "revoked": "İptal edildi"
+    },
+    "inviteRow": {
+      "invited": "{date} tarihinde davet edildi",
+      "invitedBy": "{date} tarihinde {name} tarafından davet edildi",
+      "expires": "· son kullanma: {date}"
+    },
+    "removeDialog": {
+      "leaveTitle": "Çalışma alanından ayrıl",
+      "removeTitle": "Üyeyi kaldır",
+      "leaveDescription": "Bu çalışma alanından ayrılmak istediğinizden emin misiniz? Erişiminizi hemen kaybedersiniz.",
+      "removeDescription": "{name} kişisini bu çalışma alanından kaldır? Erişimini hemen kaybedecek.",
+      "leaveConfirm": "Çalışma alanından ayrıl",
+      "removeConfirm": "Üyeyi kaldır",
+      "removing": "Kaldırılıyor…"
+    },
+    "billing": {
+      "title": "Abonelikler",
+      "yourPlan": "Senin planın",
+      "mostPopular": "En popüler",
+      "description": "Aboneliğinizi ve ödeme bilgilerinizi yönetin.",
+      "subscriptionActivated": "Abonelik etkinleştirildi",
+      "subscriptionActivatedDescription": "Planınız şu anda aktif. Abone olduğunuz için teşekkürler.",
+      "activating": "Aboneliğiniz etkinleştiriliyor…",
+      "activatingDescription": "Bu genellikle birkaç saniye sürer.",
+      "redirectingToCheckout": "Ödeme sayfasına yönlendiriliyorsunuz…",
+      "takingLonger": "Beklenenden uzun sürüyor",
+      "takingLongerDescription": "Aboneliğiniz hâlâ işleniyor olabilir. Kontrol etmek için bir süre sonra sayfayı yenileyin.",
+      "noPermission": "Yalnızca çalışma alanı sahipleri abonelikleri yönetebilir.",
+      "renewsOn": "{date} tarihinde yenilenir",
+      "accessUntil": "{date} tarihine kadar erişim",
+      "billedMonthly": "Aylık faturalandırılır",
+      "billedYearly": "Yıllık faturalandırılır",
+      "unknownPlan": "Mevcut plan",
+      "cancelSubscription": "İptal et",
+      "resumeSubscription": "Aboneliği sürdür",
+      "cancelScheduledDowngrade": "Mevcut planı koru",
+      "cancellationScheduled": "İptal planlandı",
+      "cancellationScheduledDescription": "Aboneliğiniz {date} tarihinde iptal edilecek. O tarihe kadar erişiminiz devam eder.",
+      "scheduledDowngrade": "{plan} planına geçiş planlandı",
+      "scheduledDowngradeDescription": "Planınız {date} tarihinde değişecek. O tarihe kadar tam erişiminiz devam eder.",
+      "paymentFailed": "Ödeme başarısız",
+      "paymentFailedDescription": "Kartınızdan ücret alınamadı. Erişimi kaybetmemek için {date} tarihinden önce ödeme yönteminizi güncelleyin.",
+      "upgradeSuccess": "{plan} planına yükseltildi. Değişiklikler hemen geçerli olur.",
+      "downgradeScheduled": "{plan} planına geçiş {date} tarihine planlandı.",
+      "cancelDialog": {
+        "title": "Aboneliği iptal et",
+        "description": "Aboneliğiniz {date} tarihine kadar aktif kalacak. Bir daha ücretlendirilmeyeceksiniz.",
+        "confirm": "Evet, iptal et",
+        "confirming": "İptal ediliyor…",
+        "back": "Aboneliği koru"
+      },
+      "resumeDialog": {
+        "title": "Aboneliği koru",
+        "description": "Bu işlem aboneliğinizi yeniden etkinleştirecek ve planlanmış değişiklikleri iptal edecek.",
+        "confirm": "Evet, koru",
+        "confirming": "Kaydediliyor…",
+        "back": "Geri dön"
+      },
+      "planChangeDialog": {
+        "upgradeTitle": "Planı yükselt",
+        "downgradeTitle": "Planı düşür",
+        "from": "Mevcut plan",
+        "to": "Yeni plan",
+        "noPlan": "Plan yok",
+        "upgradeEffectTitle": "Hemen geçerli olur",
+        "upgradeEffectDescription": "Yükseltme onaylandıktan sonra yeni plan özellikleri hemen kullanılabilir.",
+        "prorationTitle": "Orantılı ücret",
+        "prorationDescription": "Yalnızca mevcut fatura dönemindeki kalan süre için ücretlendirilirsiniz.",
+        "downgradeEffectTitle": "Dönem sonunda geçerli olur",
+        "downgradeEffectDescription": "{date} tarihine kadar mevcut planınızı kullanmaya devam edersiniz.",
+        "downgradeEffectDescriptionNoDate": "Fatura dönemi sonuna kadar mevcut planınızı kullanmaya devam edersiniz.",
+        "confirmUpgrade": "Yükseltmeyi onayla",
+        "confirmDowngrade": "Düşürmeyi planla",
+        "confirming": "İşleniyor…",
+        "cancel": "İptal",
+        "upgradePending": "{plan} için ödeme işleniyor. Plan onaylandıktan sonra aktif olacak.",
+        "prorationLoading": "Tutar hesaplanıyor…",
+        "prorationAmountDue": "Mevcut fatura döneminin kalan süresi için bugün {amount} ücretlendirileceksiniz.",
+        "freePrice": "Ücretsiz",
+        "paymentMethodTitle": "Ödeme yöntemi",
+        "noPaymentMethod": "Yükseltmeden önce bir ödeme yöntemi ekleyin.",
+        "useAnotherCard": "Başka kart kullan",
+        "useDefaultCard": "Varsayılan kartı kullan"
+      },
+      "paymentMethods": {
+        "title": "Ödeme yöntemleri",
+        "description": "Yenilemeler ve yükseltmeler için kayıtlı kartları yönetin.",
+        "defaultBadge": "Varsayılan",
+        "cardSummary": "{brand} ···· {last4}",
+        "expires": "Son kullanma {date}",
+        "makeDefault": "Varsayılan yap",
+        "remove": "Kaldır",
+        "onlyCardRemoveHint": "Bu kartı kaldırmak için önce başka bir kart ekleyin.",
+        "manageCard": "Kart işlemleri",
+        "addCard": "Kart ekle",
+        "addCardTitle": "Ödeme yöntemi ekle",
+        "saveCard": "Kartı kaydet",
+        "cancel": "İptal",
+        "loading": "Ödeme yöntemleri yükleniyor…",
+        "loadingForm": "Güvenli kart formu hazırlanıyor…",
+        "empty": "Henüz kayıtlı kart yok.",
+        "emptyDescription": "Yenilemeler ve plan yükseltmeleri için bir kart ekleyin.",
+        "addSuccess": "Ödeme yöntemi kaydedildi.",
+        "defaultUpdated": "Varsayılan ödeme yöntemi güncellendi.",
+        "removeSuccess": "Ödeme yöntemi kaldırıldı.",
+        "actionFailed": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin.",
+        "retrySuccess": "Ödeme başarıyla tamamlandı.",
+        "retryFailed": "Ödeme tamamlanamadı."
+      },
+      "paymentRecovery": {
+        "title": "Ödeme başarısız",
+        "description": "Varsayılan ödeme yönteminizden ücret alınamadı. Başka bir kart seçin veya yeni kart ekleyip tekrar deneyin.",
+        "loading": "Kayıtlı kartlar yükleniyor…",
+        "addNewCard": "Yeni kart ekle",
+        "retryPayment": "Ödemeyi yeniden dene"
+      },
+      "upcomingInvoice": {
+        "title": "Sonraki ödeme",
+        "summary": "{amount}",
+        "summaryWithDate": "{date} tarihinde {amount}"
+      },
+      "invoices": {
+        "view": "Görüntüle",
+        "download": "İndir",
+        "retry": "Yeniden dene",
+        "loadMore": "Daha fazla yükle",
+        "empty": "Henüz fatura yok",
+        "emptyDescription": "Faturalandırma başladığında çalışma alanı faturalarınız burada görünecek.",
+        "actionFailed": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin.",
+        "retrySuccess": "Ödeme başarıyla tamamlandı.",
+        "retryFailed": "Ödeme tamamlanamadı.",
+        "retryRequiresAction": "Bu ödemeyi tamamlamak için ek doğrulama gerekir.",
+        "period": "{start} – {end}",
+        "paymentMethod": "{method} ile ödendi",
+        "columns": {
+          "invoice": "Fatura",
+          "date": "Tarih",
+          "amount": "Tutar",
+          "status": "Durum",
+          "actions": "İşlemler"
+        },
+        "status": {
+          "paid": "Ödendi",
+          "open": "Açık",
+          "draft": "Taslak",
+          "void": "Geçersiz",
+          "uncollectible": "Tahsil edilemez",
+          "failed": "Başarısız",
+          "refunded": "İade edildi"
+        }
+      },
+      "cancelSuccess": "Abonelik fatura dönemi sonunda iptal edilecek.",
+      "resumeSuccess": "Planlanan değişiklik kaldırıldı. Aboneliğiniz normal şekilde devam ediyor.",
+      "actionFailed": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin.",
+      "downgradeAlreadyScheduled": "Bu fatura dönemi için zaten daha düşük bir plan planlandı. Farklı bir plan seçmek için önce planlanan değişikliği iptal edin.",
+      "downgradeActionsBlockedHint": "Bir düşürme zaten planlandı. Önce iptal etmek için yukarıdaki Mevcut planı koru seçeneğini kullanın.",
+      "scheduledDowngradePlansNotice": "Bu fatura döneminin sonuna planlanmış bir plan değişikliği varken ek düşürmeler devre dışıdır.",
+      "enterprise": {
+        "title": "Kurumsal Abonelik",
+        "badge": "Kurumsal",
+        "negotiatedPrice": "Müzakere edilen fiyat",
+        "renewalDate": "Yenileme tarihi",
+        "month": "ay",
+        "year": "yıl",
+        "customEntitlements": "Özel haklar",
+        "unlimited": "Sınırsız",
+        "seats": "koltuk",
+        "projects": "proje",
+        "auditLogs": "Denetim günlükleri",
+        "prioritySupport": "Öncelikli destek",
+        "analytics": "Analitik",
+        "contactSales": "Kurumsal sözleşmenizi değiştirmek için hesap yöneticinizle iletişime geçin."
+      },
+      "promoCode": "Promosyon kodunuz var mı?",
+      "promoCodePlaceholder": "örn. LAUNCH20",
+      "apply": "Uygula",
+      "remove": "Kaldır",
+      "upgradePending": "{plan} için ödeme işleniyor. Ödeme onaylandıktan sonra planınız aktif olacak."
+    },
+    "paymentMethods": {
+      "title": "Ödeme yöntemleri",
+      "description": "Yenilemeler, yükseltmeler ve ödeme kurtarma için kayıtlı kartları yönetin.",
+      "noSubscription": "Ödeme yöntemi eklemeden önce Abonelikler sayfasından abonelik başlatın."
+    },
+    "invoices": {
+      "title": "Faturalar",
+      "description": "Fatura geçmişini inceleyin, PDF indirin ve başarısız ödemeleri yeniden deneyin.",
+      "noSubscription": "Faturalar görünmeden önce Abonelikler sayfasından abonelik başlatın."
+    },
+    "usage": {
+      "title": "Kullanım",
+      "description": "Mevcut fatura dönemi için bu çalışma alanının plan limitlerindeki tüketimini takip edin.",
+      "currentPlan": "Plan: {planName}",
+      "noSubscription": "Aktif abonelik yok — kullanım bir takvim ayı penceresine göre takip edilir.",
+      "usageThisPeriod": "Bu dönemdeki kullanım"
+    },
+    "danger": {
+      "title": "Tehlikeli Alan",
+      "description": "Geri alınamaz ve yıkıcı eylemler. Dikkatli ilerleyin.",
+      "deleteWorkspace": "Çalışma alanını sil",
+      "deleteWorkspaceDescription": "{workspaceName} ve tüm verilerini kalıcı olarak silin. Bu işlem geri alınamaz. Tüm üyeler erişimlerini hemen kaybedecek.",
+      "onlyOwnerCanDelete": "Yalnızca çalışma alanı sahibi bu çalışma alanını silebilir.",
+      "deleteConfirmLabel": "Çalışma alanını sil",
+      "deleteConfirmPending": "Siliniyor…",
+      "deleteConfirmHint": "Onaylamak için aşağıya {workspaceName} yazın."
+    }
+  },
+  "admin": {
+    "confirmDialog": {
+      "cancel": "İptal",
+      "processing": "İşleniyor...",
+      "reasonPlaceholder": "Sebep (isteğe bağlı)...",
+      "reasonRequired": "Bir sebep belirtilmesi zorunludur."
+    },
+    "toasts": {
+      "userBanned": "Kullanıcı başarıyla engellendi.",
+      "userBanFailed": "Kullanıcı engellenemedi.",
+      "userUnbanned": "Kullanıcının engeli kaldırıldı.",
+      "userUnbanFailed": "Kullanıcının engeli kaldırılamadı.",
+      "userDeleted": "Kullanıcı silindi.",
+      "userDeleteFailed": "Kullanıcı silinemedi.",
+      "userSoftDeleted": "Kullanıcı geçici olarak silindi.",
+      "userSoftDeleteFailed": "Kullanıcı geçici olarak silinemedi.",
+      "userRestored": "Kullanıcı geri yüklendi.",
+      "userRestoreFailed": "Kullanıcı geri yüklenemedi.",
+      "userHardDeleted": "Kullanıcı kalıcı olarak silindi.",
+      "userHardDeleteFailed": "Kullanıcı kalıcı olarak silinemedi.",
+      "workspaceBanned": "Çalışma alanı engellendi.",
+      "workspaceBanFailed": "Çalışma alanı engellenemedi.",
+      "workspaceUnbanned": "Çalışma alanının engeli kaldırıldı.",
+      "workspaceUnbanFailed": "Çalışma alanının engeli kaldırılamadı.",
+      "workspaceDeleted": "Çalışma alanı silindi.",
+      "workspaceDeleteFailed": "Çalışma alanı silinemedi.",
+      "memberAdded": "Üye eklendi.",
+      "memberAddFailed": "Üye eklenemedi.",
+      "memberRemoved": "Üye kaldırıldı.",
+      "memberRemoveFailed": "Üye kaldırılamadı.",
+      "memberRoleChanged": "Üye rolü değiştirildi.",
+      "memberRoleChangeFailed": "Üye rolü değiştirilemedi.",
+      "billingSettingsSaved": "Yıllık indirim kaydedildi.",
+      "billingSettingsFailed": "İndirim kaydedilemedi.",
+      "planCreated": "Plan oluşturuldu.",
+      "planCreateFailed": "Plan oluşturulamadı.",
+      "planUpdated": "Plan güncellendi.",
+      "planUpdateFailed": "Plan güncellenemedi.",
+      "planDeleted": "Plan silindi.",
+      "planDeleteFailed": "Plan silinemedi.",
+      "promoCreated": "Promosyon kodu oluşturuldu.",
+      "promoCreateFailed": "Promosyon kodu oluşturulamadı.",
+      "promoDeactivateFailed": "Promosyon kodu devre dışı bırakılamadı.",
+      "promoReactivateFailed": "Promosyon kodu yeniden etkinleştirilemedi.",
+      "promoDeleted": "Promosyon kodu silindi.",
+      "promoDeleteFailed": "Promosyon kodu silinemedi.",
+      "promoUpdated": "Promosyon kodu güncellendi.",
+      "promoUpdateFailed": "Promosyon kodu güncellenemedi."
+    },
+    "overview": {
+      "title": "Genel Bakış",
+      "description": "Canlı platform sağlığı, kullanım ve faturalandırma özeti."
+    },
+    "overviewAnalytics": {
+      "sections": {
+        "platformOverview": "Platform özeti",
+        "platformOverviewDescription": "Kullanıcılar, çalışma alanları, üyelikler ve aboneliklerdeki güncel toplamlar.",
+        "platformActivity": "Platform aktivitesi",
+        "platformActivityDescription": "Seçilen penceredeki kullanım hacmi ve en aktif çalışma alanları.",
+        "billingDistribution": "Faturalandırma dağılımı",
+        "billingDistributionDescription": "Son abonelik kayıtlarından durum ve plan karışımı.",
+        "workspaceActivity": "Çalışma alanı aktivitesi",
+        "workspaceActivityDescription": "En geniş üye tabanına sahip çalışma alanları."
+      },
+      "usageWindows": {
+        "24h": "24s",
+        "1h": "1s",
+        "7d": "7g",
+        "30d": "30g",
+        "all": "Tüm zamanlar"
+      },
+      "usageByMetric": "Metriğe göre kullanım",
+      "usageByMetricDescription": "Son {window} içindeki olay hacmi.",
+      "topUsageWorkspaces": "En aktif çalışma alanları",
+      "topUsageWorkspacesDescription": "Bu pencerede en çok kullanım olayı üreten çalışma alanları.",
+      "subscriptionsByStatus": "Duruma göre abonelikler",
+      "subscriptionsByStatusDescription": "Son abonelik kayıtlarından dağılım.",
+      "subscriptionsByPlan": "Plana göre abonelikler",
+      "subscriptionsByPlanDescription": "Faturalı çalışma alanlarındaki plan dağılımı.",
+      "largestWorkspaces": "En büyük çalışma alanları",
+      "largestWorkspacesDescription": "Üye sayısına göre sıralanmış çalışma alanları.",
+      "statusActive": "Aktif",
+      "statusTrialing": "Deneme",
+      "statusPastDue": "Gecikmiş",
+      "statusCanceled": "İptal",
+      "statusIncomplete": "Eksik",
+      "pastDueClear": "Tüm abonelikler iyi durumda",
+      "pastDueCount": "Gecikmiş: {count}",
+      "unknownPlan": "Bilinmeyen plan",
+      "metricLabel": "{name}",
+      "avgMembersDescription": "Çalışma alanı başına ortalama {value} üye",
+      "usageEventsKpi": "Kullanım olayları ({window})",
+      "usageEventsDescription": "Pencerede {workspaces} aktif çalışma alanı",
+      "usageUnavailable": "Rolünüz için kullanım verisi yok",
+      "usageRowMeta": "{events} olay · {metrics} metrik",
+      "noPlan": "Plan yok",
+      "memberCount": "{count} üye",
+      "noWorkspaces": "Çalışma alanı bulunamadı.",
+      "noUsageActivity": "Bu pencerede kullanım aktivitesi yok.",
+      "noData": "Gösterilecek veri yok",
+      "noUsageMetrics": "Kayıtlı kullanım metriği yok",
+      "noSubscriptions": "Abonelik kaydı yok",
+      "invites": {
+        "title": "Davetler",
+        "description": "Platform genelinde çalışma alanı davet aktivitesi. Davetleri çalışma alanı ayarlarından yönetin.",
+        "manageWorkspaces": "Çalışma alanlarını görüntüle",
+        "pending": "Bekleyen davetler",
+        "pendingHint": "Kabul bekleniyor",
+        "sent": "Gönderilen davetler",
+        "sentHint": "Toplam gönderilen davet",
+        "completed": "Kabul edilen",
+        "completedHint": "Gönderilen eksi bekleyen"
+      }
+    },
+    "recentSubscriptions": "Son Abonelikler",
+    "noSubscriptions": "Henüz abonelik yok.",
+    "sidebar": {
+      "brand": "Yönetim Paneli",
+      "brandSub": "Platform",
+      "backToApp": "Uygulamaya Dön",
+      "nav": {
+        "overview": "Genel Bakış",
+        "users": "Kullanıcılar",
+        "workspaces": "Çalışma Alanları",
+        "billing": "Abonelikler",
+        "plans": "Planlar",
+        "promoCodes": "Promosyon Kodları",
+        "referrals": "Referanslar",
+        "usage": "Kullanım",
+        "auditLog": "Denetim Günlüğü",
+        "legal": "Hukuki",
+        "enterprise": "Kurumsal",
+        "platformAdmins": "Platform Yöneticileri"
+      }
+    },
+    "platformAdmins": {
+      "title": "Platform Yöneticileri",
+      "description": "Platform yöneticilerini davet edin ve yönetin.",
+      "searchPlaceholder": "Yönetici ara...",
+      "empty": "Platform yöneticisi bulunamadı.",
+      "roleFilter": {
+        "all": "Tüm roller",
+        "super_admin": "Süper Yönetici",
+        "platform_admin": "Platform Yöneticisi",
+        "platform_viewer": "İzleyici"
+      },
+      "columns": {
+        "user": "Kullanıcı",
+        "email": "E-posta",
+        "role": "Rol",
+        "createdBy": "Oluşturan",
+        "status": "Durum",
+        "createdAt": "Oluşturulma",
+        "actions": "İşlemler"
+      },
+      "roles": {
+        "super_admin": "Süper Yönetici",
+        "platform_admin": "Platform Yöneticisi",
+        "platform_viewer": "İzleyici"
+      },
+      "status": {
+        "active": "Aktif",
+        "disabled": "Devre dışı"
+      },
+      "actions": {
+        "disable": "Devre dışı bırak",
+        "enable": "Etkinleştir",
+        "remove": "Kaldır"
+      },
+      "invite": {
+        "trigger": "Yönetici davet et",
+        "title": "Platform yöneticisi davet et",
+        "description": "Platform yönetici erişimi vermek için davet gönderin.",
+        "email": "E-posta adresi",
+        "emailPlaceholder": "admin@sirket.com",
+        "role": "Rol",
+        "send": "Davet gönder",
+        "sending": "Gönderiliyor...",
+        "sent": "Davet gönderildi.",
+        "sendError": "Davet gönderilemedi.",
+        "roles": {
+          "platform_admin": "Platform Yöneticisi",
+          "platform_viewer": "İzleyici"
+        }
+      },
+      "sections": {
+        "admins": "Aktif Yöneticiler",
+        "pendingInvites": "Bekleyen Davetler"
+      },
+      "inviteStatus": {
+        "pending": "Beklemede",
+        "accepted": "Kabul edildi",
+        "expired": "Süresi doldu",
+        "revoked": "İptal edildi"
+      },
+      "inviteRow": {
+        "invited": "{date} tarihinde davet edildi",
+        "invitedBy": "{date} tarihinde {name} tarafından davet edildi",
+        "expires": "· {date} tarihinde sona eriyor"
+      },
+      "revokeDialog": {
+        "title": "Daveti iptal et",
+        "description": "{email} için davet iptal edilsin mi?",
+        "confirm": "Daveti iptal et",
+        "cancelling": "İptal ediliyor…",
+        "resendTitle": "Daveti yeniden gönder"
+      },
+      "deleteArchivedDialog": {
+        "title": "Arşivlenmiş daveti kaldır",
+        "description": "{email} için arşivlenmiş davet kalıcı olarak kaldırılsın mı? Bu işlem geri alınamaz.",
+        "confirm": "Kalıcı olarak kaldır",
+        "deleting": "Kaldırılıyor…"
+      },
+      "pending": {
+        "empty": "Henüz davet gönderilmedi.",
+        "emptyDescription": "Başlamak için yeni bir platform yöneticisi davet edin.",
+        "noPending": "Bekleyen davet yok",
+        "showArchived": "Arşivi göster",
+        "showArchivedCount": "Arşivi göster ({count})",
+        "hideArchived": "Arşivi gizle",
+        "deleteExpired": "Süresi dolanları sil",
+        "deleteSuccess": "Arşivlenmiş davet kaldırıldı.",
+        "deleteFailed": "Arşivlenmiş davet kaldırılamadı.",
+        "resendSuccess": "Davet yeniden gönderildi.",
+        "revokeSuccess": "Davet iptal edildi.",
+        "deleteExpiredSuccess": "{count} süresi dolmuş davet silindi."
+      },
+      "removeDialog": {
+        "title": "Platform yöneticisini kaldır",
+        "description": "Bu işlem platform yönetici erişimini kalıcı olarak kaldırır ve hesabı siler. Geri alınamaz.",
+        "confirm": "Yöneticiyi kaldır",
+        "removing": "Kaldırılıyor…"
+      },
+      "toasts": {
+        "roleUpdated": "Yönetici rolü güncellendi.",
+        "roleUpdateFailed": "Yönetici rolü güncellenemedi.",
+        "disabled": "Yönetici devre dışı bırakıldı.",
+        "disableFailed": "Yönetici devre dışı bırakılamadı.",
+        "enabled": "Yönetici yeniden etkinleştirildi.",
+        "enableFailed": "Yönetici etkinleştirilemedi.",
+        "removed": "Yönetici kaldırıldı.",
+        "removeFailed": "Yönetici kaldırılamadı."
+      },
+      "errors": {
+        "INVITE_ALREADY_PENDING": "Bu e-posta için bekleyen bir davet zaten var.",
+        "ALREADY_PLATFORM_ADMIN": "Bu kullanıcı zaten platform yöneticisi.",
+        "USER_ALREADY_EXISTS": "Mevcut kullanıcılar platform yöneticisi olamaz. Yalnızca yeni hesaplar uygundur.",
+        "MAGIC_LINK_FAILED": "Giriş bağlantısı gönderilemedi. Tekrar deneyin.",
+        "TENANT_USER_CANNOT_BECOME_PLATFORM_ADMIN": "Mevcut çalışma alanı üyeleri platform yöneticisi olamaz.",
+        "SUPER_ADMIN_EMAIL_RESERVED": "Bu e-posta platform süper yöneticisi için ayrılmıştır.",
+        "LAST_SUPER_ADMIN": "Son süper yönetici değiştirilemez.",
+        "CANNOT_REMOVE_SUPER_ADMIN": "Süper yöneticiler kaldırılamaz.",
+        "CANNOT_DISABLE_SUPER_ADMIN": "Süper yöneticiler devre dışı bırakılamaz.",
+        "AUTH_USER_DELETE_FAILED": "Yönetici platformdan kaldırıldı ancak kimlik hesabı silinemedi. Destek ile iletişime geçin.",
+        "ADMIN_REMOVE_FAILED": "Platform yöneticisi kaldırılamadı.",
+        "FORBIDDEN": "Bu işlem için yetkiniz yok.",
+        "ONBOARDING_REQUIRED": "Yönetici erişiminiz etkinleştirilmeden önce platform kurulumunu tamamlayın."
+      }
+    },
+    "pagination": {
+      "prev": "Önceki",
+      "next": "Sonraki",
+      "showing": "{start}–{end} / {total} gösteriliyor"
+    },
+    "search": {
+      "placeholder": "Ara..."
+    },
+    "listRefresh": {
+      "ariaLabel": "Listeyi yenile",
+      "label": "Yenile",
+      "refreshing": "Yenileniyor…",
+      "toolbarAriaLabel": "Liste işlemleri"
+    },
+    "users": {
+      "title": "Kullanıcılar",
+      "empty": "Kullanıcı bulunamadı.",
+      "platformAdmins": "Platform Yöneticileri",
+      "platformAdminsDesc": "Yalnızca yönetici erişimi olan kullanıcıları göster",
+      "showDeleted": "Silinen Kullanıcılar",
+      "showDeletedDesc": "Silinmiş hesapları dahil et",
+      "searchPlaceholder": "Kullanıcı ara...",
+      "totalCount": "Toplam {count} kullanıcı",
+      "totalCountPlural": "Toplam {count} kullanıcı",
+      "view": "Görüntüle",
+      "status": {
+        "deleted": "Silindi",
+        "banned": "Engellendi",
+        "admin": "Yönetici",
+        "noProfile": "Profil yok",
+        "noWorkspace": "Çalışma alanı yok"
+      },
+      "columns": {
+        "userId": "Kullanıcı ID",
+        "user": "Kullanıcı",
+        "email": "E-posta",
+        "workspaces": "Çalışma Alanları",
+        "authProvider": "Giriş Yöntemi",
+        "joined": "Katılım"
+      }
+    },
+    "workspaces": {
+      "title": "Çalışma Alanları",
+      "empty": "Çalışma alanı bulunamadı.",
+      "searchPlaceholder": "Çalışma alanı ara...",
+      "totalCount": "Toplam {count} çalışma alanı",
+      "totalCountPlural": "Toplam {count} çalışma alanı",
+      "view": "Görüntüle",
+      "columns": {
+        "workspaceId": "Çalışma Alanı ID",
+        "workspace": "Çalışma Alanı",
+        "plan": "Plan",
+        "status": "Durum",
+        "members": "Üyeler",
+        "created": "Oluşturuldu"
+      },
+      "copyId": "Çalışma alanı ID'sini kopyala"
+    },
+    "plans": {
+      "title": "Planlar",
+      "addPlan": "Plan Ekle",
+      "empty": "Plan bulunamadı. İlk planınızı oluşturun.",
+      "totalCount": "{count} plan",
+      "totalCountPlural": "{count} plan",
+      "active": "Aktif",
+      "inactive": "Pasif",
+      "customPrice": "Özel",
+      "columns": {
+        "plan": "Plan",
+        "description": "Açıklama",
+        "billingModel": "Faturalandırma Modeli",
+        "price": "Fiyat",
+        "status": "Durum"
+      },
+      "yearlyDiscount": {
+        "title": "Yıllık indirim",
+        "description": "Tüm planlar için tek bir yıllık faturalandırma indirimi belirleyin. Aylık/yıllık anahtarı gizlemek için boş bırakın.",
+        "placeholder": "20",
+        "save": "Kaydet",
+        "saving": "Kaydediliyor...",
+        "hint": "Landing fiyatlandırma, çalışma alanı faturalandırması ve checkout için tüm ücretli planlara uygulanır.",
+        "validation": "1 ile 99 arasında bir tam sayı girin veya boş bırakın."
+      },
+      "billingModels": {
+        "seat_based": "Koltuk bazlı",
+        "usage_based": "Kullanım bazlı",
+        "credit_based": "Kredi bazlı",
+        "tier_based": "Kademe bazlı"
+      },
+      "intervals": {
+        "month": "Aylık",
+        "year": "Yıllık"
+      },
+      "deletePlan": {
+        "title": "Planı Sil",
+        "description": "\"{name}\" planı kalıcı olarak silinsin mi? Bu plana bağlı mevcut abonelikler etkilenecektir.",
+        "confirm": "Planı Sil"
+      },
+      "formDialog": {
+        "titleAdd": "Plan Ekle",
+        "titleEdit": "Planı Düzenle",
+        "cancel": "İptal",
+        "saving": "Kaydediliyor...",
+        "createPlan": "Plan Oluştur",
+        "saveChanges": "Değişiklikleri Kaydet",
+        "validation": {
+          "nameRequired": "Ad gereklidir.",
+          "currencyRequired": "Para birimi gereklidir.",
+          "priceAmountInvalid": "Geçerli bir fiyat tutarı girin.",
+          "featuresRequired": "Özellikler geçerli JSON olmalıdır.",
+          "limitsRequired": "Limitler geçerli JSON olmalıdır."
+        }
+      }
+    },
+    "billing": {
+      "title": "Abonelikler",
+      "empty": "Abonelik bulunamadı.",
+      "totalCount": "{count} abonelik",
+      "totalCountPlural": "{count} abonelik",
+      "actions": {
+        "cancel": "İptal Et",
+        "manage": "Yönet",
+        "reactivate": "Yeniden Etkinleştir"
+      },
+      "statusLabels": {
+        "noPlan": "Plan yok",
+        "active": "Aktif",
+        "trialing": "Deneme",
+        "past_due": "Vadesi Geçmiş",
+        "canceled": "İptal Edildi",
+        "incomplete": "Tamamlanmadı",
+        "canceling": "İptal Ediliyor"
+      },
+      "columns": {
+        "subscriptionId": "Abonelik ID",
+        "workspace": "Çalışma Alanı",
+        "plan": "Plan",
+        "status": "Durum",
+        "periodEnd": "Dönem Sonu",
+        "stripeCustomer": "Stripe Müşteri",
+        "defaultPaymentMethod": "Varsayılan Ödeme Yöntemi",
+        "lastFailedInvoice": "Son Başarısız Fatura",
+        "lastPaymentFailedAt": "Son Ödeme Hatası",
+        "created": "Oluşturuldu"
+      },
+      "copyId": "Abonelik ID'sini kopyala",
+      "statusOptions": {
+        "all": "Tümü",
+        "active": "Aktif",
+        "trialing": "Deneme",
+        "pastDue": "Vadesi Geçmiş",
+        "canceled": "İptal Edildi"
+      },
+      "cancelDialog": {
+        "title": "Aboneliği İptal Et",
+        "description": "{workspaceName} çalışma alanının aboneliği iptal edilecek. Stripe hemen güncellenecek.",
+        "cancelImmediatelyLabel": "Hemen iptal et",
+        "cancelImmediatelyHintImmediate": "Erişim şimdi sona erer. Otomatik iade yapılmaz.",
+        "cancelImmediatelyHintPeriodEnd": "Erişim mevcut fatura dönemi sonuna kadar devam eder.",
+        "reasonPlaceholder": "Neden (isteğe bağlı)...",
+        "back": "Geri",
+        "cancelling": "İptal ediliyor...",
+        "cancelImmediately": "Hemen iptal et",
+        "cancelAtPeriodEnd": "Dönem sonunda iptal et",
+        "successImmediate": "Abonelik hemen iptal edildi.",
+        "successPeriodEnd": "Abonelik dönem sonunda iptal edilmek üzere planlandı.",
+        "error": "Bir şeyler ters gitti."
+      },
+      "reactivateDialog": {
+        "title": "Aboneliği Yeniden Etkinleştir",
+        "description": "{workspaceName} için planlanmış iptali kaldır. Abonelik, mevcut fatura dönemi sonunda normal şekilde yenilenmeye devam edecek.",
+        "reasonPlaceholder": "Neden (isteğe bağlı)...",
+        "back": "Geri",
+        "reactivating": "Yeniden etkinleştiriliyor...",
+        "reactivate": "Aboneliği yeniden etkinleştir"
+      },
+      "manageDialog": {
+        "title": "Aboneliği yönet",
+        "intro": "{workspaceName} için bu abonelik mevcut dönem sonunda sona ermek üzere planlandı. Faturalandırmanın açık kalıp kalmayacağını veya erişimin hemen kesileceğini seçin. Stripe ve veritabanınız birlikte güncellenir; değişiklikler yalnızca işlem başarıyla tamamlandıktan sonra geçerli olur.",
+        "close": "Kapat",
+        "backToOptions": "Seçeneklere dön",
+        "reactivateHeading": "Aboneliği yeniden etkinleştir",
+        "reactivateExplanation": "Stripe’daki planlı iptali kaldırır ve normal yenilemeyi geri yükler. Çalışma alanı mevcut dönem boyunca ve sonraki faturalama döngüsüne kadar ücretli erişimi korur; planı tekrar değiştirmediğiniz sürece.",
+        "reactivateOpen": "Devam",
+        "cancelImmediateHeading": "Hemen iptal et",
+        "cancelImmediateExplanation": "Aboneliği Stripe’da derhal sonlandırır ve dönem sonunu beklemeden ücretli erişimi kaldırır. Bu işlem otomatik iade oluşturmaz; gerekirse kredi için Stripe veya mali süreçlerinizi kullanın.",
+        "cancelImmediateOpen": "Devam",
+        "cancelConfirmTitle": "Aboneliği hemen iptal et",
+        "cancelConfirmDescription": "{workspaceName} için aboneliği hemen iptal etmek üzeresiniz. Müşterinin ücretli erişimini şimdi kaybetmesi gerekiyorsa onaylayın.",
+        "reactivateSuccess": "Abonelik yeniden etkinleştirildi. Planlanan iptal kaldırıldı."
+      }
+    },
+    "promoCodes": {
+      "title": "Promosyon Kodları",
+      "createCode": "Kod Oluştur",
+      "empty": "Henüz promosyon kodu yok. Başlamak için bir tane oluşturun.",
+      "totalCount": "{count} kod",
+      "totalCountPlural": "{count} kod",
+      "status": {
+        "active": "Aktif",
+        "inactive": "Pasif",
+        "never": "Hiçbir zaman"
+      },
+      "actions": {
+        "edit": "Düzenle",
+        "deactivate": "Devre Dışı Bırak",
+        "reactivate": "Yeniden Etkinleştir",
+        "delete": "Sil"
+      },
+      "formDialog": {
+        "titleCreate": "Promosyon Kodu Oluştur",
+        "titleEdit": "Promosyon Kodunu Düzenle",
+        "editDescription": "Oluşturulduktan sonra kod ve indirim sabittir. Limitleri, son kullanma tarihini ve referans sahibini güncelleyebilirsiniz.",
+        "cancel": "İptal",
+        "saving": "Kaydediliyor...",
+        "creating": "Oluşturuluyor...",
+        "saveChanges": "Değişiklikleri Kaydet",
+        "createCode": "Kod Oluştur",
+        "validation": {
+          "codeRequired": "Kod gereklidir.",
+          "codeFormat": "3–32 karakter: harf, rakam, tire ve alt çizgi.",
+          "discountValueInvalid": "İndirim değeri 0'dan büyük olmalıdır.",
+          "discountValueGt0": "İndirim değeri 0'dan büyük olmalıdır.",
+          "maxRedemptionsGt0": "Maksimum kullanım 0'dan büyük olmalıdır.",
+          "percentageMax100": "Yüzde indirimi 100'ü aşamaz."
+        }
+      },
+      "columns": {
+        "code": "Kod",
+        "discount": "İndirim",
+        "redemptions": "Kullanımlar",
+        "expires": "Son Kullanma",
+        "status": "Durum",
+        "referralOwner": "Referans Sahibi",
+        "stripeCoupon": "Stripe Kuponu",
+        "actions": "İşlemler"
+      },
+      "deleteDialog": {
+        "title": "Promosyon Kodunu Sil",
+        "description": "Bu işlem promosyon kodunu ve tüm kullanım kayıtlarını kalıcı olarak siler. Bu işlem geri alınamaz.",
+        "confirm": "Sil"
+      }
+    },
+    "referrals": {
+      "title": "Referanslar",
+      "empty": "Henüz referans yok. Referanslar, bir çalışma alanı referans sahibi olan bir promosyon kodu kullanarak abone olduğunda oluşturulur.",
+      "totalCount": "{count} referans",
+      "totalCountPlural": "{count} referans",
+      "promoStats": {
+        "title": "Promosyon Koduna Göre Performans",
+        "noData": "Henüz veri yok.",
+        "columns": {
+          "code": "Kod",
+          "referrals": "Referanslar",
+          "converted": "Dönüştürüldü",
+          "rate": "Oran",
+          "revenue": "Gelir"
+        }
+      },
+      "influencerStats": {
+        "title": "Influencer Performansı",
+        "noData": "Henüz veri yok.",
+        "columns": {
+          "referrer": "Referans Veren",
+          "workspace": "Çalışma Alanı",
+          "referrals": "Referanslar",
+          "converted": "Dönüştürüldü",
+          "revenue": "Gelir"
+        }
+      },
+      "subscriptionStatus": {
+        "active": "Aktif",
+        "trialing": "Deneme",
+        "past_due": "Vadesi Geçmiş",
+        "canceled": "İptal Edildi",
+        "incomplete": "Tamamlanmadı"
+      },
+      "columns": {
+        "promoCode": "Promosyon Kodu",
+        "referrer": "Referans Veren",
+        "referredWorkspace": "Referans Alınan Çalışma Alanı",
+        "status": "Durum",
+        "subscription": "Abonelik",
+        "created": "Oluşturuldu"
+      },
+      "statusOptions": {
+        "all": "Tümü",
+        "pending": "Beklemede",
+        "converted": "Dönüştürüldü",
+        "rewarded": "Ödüllendirildi"
+      }
+    },
+    "auditLog": {
+      "title": "Denetim Günlüğü",
+      "empty": "Denetim günlüğü girişi bulunamadı.",
+      "manage": "Yönet",
+      "totalCount": "{count} giriş",
+      "totalCountPlural": "{count} giriş",
+      "columns": {
+        "action": "Eylem",
+        "target": "Hedef",
+        "admin": "Yönetici",
+        "reason": "Neden",
+        "date": "Tarih"
+      },
+      "filterOptions": {
+        "all": "Tümü",
+        "ban_user": "Kullanıcıyı Yasakla",
+        "unban_user": "Yasağı Kaldır",
+        "soft_delete_user": "Geçici Sil",
+        "restore_user": "Kullanıcıyı Geri Yükle",
+        "hard_delete_user": "Kalıcı Sil",
+        "ban_workspace": "Çalışma Alanını Yasakla",
+        "unban_workspace": "Çalışma Alanı Yasağını Kaldır",
+        "delete_workspace": "Çalışma Alanını Sil",
+        "add_workspace_member": "Üye Ekle",
+        "remove_workspace_member": "Üye Çıkar",
+        "change_workspace_member_role": "Üye Rolünü Değiştir",
+        "subscription_cancel_immediately": "Aboneliği İptal Et",
+        "subscription_cancel_at_period_end": "Dönem Sonunda İptal Et",
+        "subscription_reactivated": "Aboneliği Yeniden Etkinleştir",
+        "enterprise_assign": "Kurumsal Ata",
+        "enterprise_remove": "Kurumsalı Kaldır"
+      },
+      "actionLabels": {
+        "ban_user": "Kullanıcıyı Yasakla",
+        "unban_user": "Yasağı Kaldır",
+        "soft_delete_user": "Geçici Sil",
+        "restore_user": "Geri Yükle",
+        "hard_delete_user": "Kalıcı Sil",
+        "delete_user": "Kullanıcıyı Sil",
+        "ban_workspace": "Çalışma Alanını Yasakla",
+        "unban_workspace": "Çalışma Alanı Yasağını Kaldır",
+        "delete_workspace": "Çalışma Alanını Sil",
+        "add_workspace_member": "Üye Ekle",
+        "remove_workspace_member": "Üye Çıkar",
+        "change_workspace_member_role": "Üye Rolünü Değiştir",
+        "subscription_cancel_immediately": "Aboneliği İptal Et",
+        "subscription_cancel_at_period_end": "Dönem Sonunda İptal Et",
+        "subscription_reactivated": "Aboneliği Yeniden Etkinleştir",
+        "enterprise_assign": "Kurumsal Ata",
+        "enterprise_remove": "Kurumsalı Kaldır",
+        "platform_admin_invite_created": "Platform Yöneticisi Daveti Oluşturuldu",
+        "platform_admin_invite_accepted": "Platform Yöneticisi Daveti Kabul Edildi",
+        "platform_admin_invite_revoked": "Platform Yöneticisi Daveti İptal Edildi",
+        "platform_admin_invite_resent": "Platform Yöneticisi Daveti Yeniden Gönderildi",
+        "platform_admin_invite_deleted": "Platform Yöneticisi Daveti Silindi",
+        "platform_admin_role_updated": "Platform Yöneticisi Rolü Güncellendi",
+        "platform_admin_disabled": "Platform Yöneticisi Devre Dışı Bırakıldı",
+        "platform_admin_enabled": "Platform Yöneticisi Etkinleştirildi",
+        "platform_admin_removed": "Platform Yöneticisi Kaldırıldı",
+        "platform_admin_deleted": "Platform Yöneticisi Silindi"
+      }
+    },
+    "usage": {
+      "title": "Platform Kullanımı",
+      "description": "Çalışma alanlarındaki tüm izlenen olayları gözlemleyin. Kötüye kullanım, kontrolden çıkmış yapay zeka kullanımı veya beklenmedik artışları araştırmak için filtreleri kullanın.",
+      "empty": "Mevcut filtrelere uyan kullanım olayı bulunamadı.",
+      "system": "sistem",
+      "filter": {
+        "window": "Pencere",
+        "metric": "Metrik",
+        "all": "Tümü",
+        "windowOptions": {
+          "1h": "1s",
+          "24h": "24s",
+          "7d": "7g",
+          "30d": "30g",
+          "All": "Tümü"
+        }
+      },
+      "summaryCards": {
+        "events": "Olaylar ({window})",
+        "eventsDescription": "Tüm çalışma alanlarındaki ham olaylar",
+        "activeWorkspaces": "Aktif çalışma alanları",
+        "activeWorkspacesDescription": "{window} penceresindeki farklı çalışma alanları",
+        "metricsTracked": "Takip edilen metrikler",
+        "metricsTrackedDescription": "Görülen benzersiz metrik isimleri",
+        "abuseThreshold": "Kötüye kullanım eşiği",
+        "abuseThresholdDescription": "Bu değerin üzerindekiler aşağıda vurgulanır",
+        "volumeByMetric": "Metriğe göre hacim",
+        "noUsage": "Bu pencerede kullanım yok.",
+        "topWorkspaces": "En çok kullanan çalışma alanları (olası kötüye kullanım)",
+        "noActivity": "Çalışma alanı aktivitesi yok."
+      },
+      "columns": {
+        "when": "Ne Zaman",
+        "workspace": "Çalışma Alanı",
+        "user": "Kullanıcı",
+        "event": "Olay",
+        "metric": "Metrik",
+        "value": "Değer",
+        "eventId": "Olay ID"
+      }
+    },
+    "stats": {
+      "totalUsers": "Toplam Kullanıcı",
+      "totalWorkspaces": "Toplam Çalışma Alanı",
+      "activeSubscriptions": "Aktif Abonelikler",
+      "pastDue": "Vadesi Geçmiş",
+      "pendingInvites": "Bekleyen Davetler",
+      "invitesSent": "Gönderilen Davetler",
+      "totalMemberships": "Toplam Üyelik",
+      "avgMemberships": "Ortalama Üyelik / Çalışma Alanı"
+    },
+    "userDetailDialog": {
+      "title": "Kullanıcı Detayları",
+      "notFound": "Kullanıcı artık mevcut değil. Kalıcı olarak silinmiş olabilir.",
+      "adminActionsTitle": "Yönetici İşlemleri",
+      "platformAdminNote": "Platform yöneticileri yasaklanamaz, silinemez veya kaldırılamaz.",
+      "readOnlyNote": "Salt okunur erişiminiz var. Rolünüz için kullanıcı yönetimi işlemleri kullanılamaz.",
+      "workspaces": "Çalışma Alanları ({count})",
+      "noWorkspaces": "Çalışma alanı yok.",
+      "banReason": "Yasaklama nedeni: {reason}",
+      "softDeletedOn": "{date} tarihinde geçici olarak silindi",
+      "badges": {
+        "softDeleted": "Geçici Silindi",
+        "admin": "Yönetici"
+      },
+      "profile": {
+        "joined": "Katılım: {date}",
+        "deleted": "Silindi: {date}"
+      },
+      "actions": {
+        "ban": {
+          "label": "Kullanıcıyı Yasakla",
+          "loading": "Yasaklanıyor...",
+          "confirmTitle": "Kullanıcıyı Yasakla",
+          "confirmDescription": "{email} yasaklanacak. Platforma erişimini kaybedecek.",
+          "confirmLabel": "Kullanıcıyı Yasakla",
+          "reasonPlaceholder": "Yasaklama nedeni (isteğe bağlı)..."
+        },
+        "unban": {
+          "label": "Yasağı Kaldır",
+          "loading": "Yasak kaldırılıyor...",
+          "confirmTitle": "Yasağı Kaldır",
+          "confirmDescription": "{email} için erişim yeniden sağlanacak.",
+          "confirmLabel": "Yasağı Kaldır"
+        },
+        "softDelete": {
+          "label": "Geçici Sil",
+          "loading": "Siliniyor...",
+          "confirmTitle": "Kullanıcıyı Geçici Sil",
+          "confirmDescription": "{email} tüm sorgulardan gizlenecek ve giriş yapması engellenecek. Veriler korunur ve hesap her zaman geri yüklenebilir.",
+          "confirmLabel": "Geçici Sil",
+          "reasonPlaceholder": "Geçici silme nedeni (zorunlu)..."
+        },
+        "restore": {
+          "label": "Kullanıcıyı Geri Yükle",
+          "loading": "Geri yükleniyor...",
+          "confirmTitle": "Kullanıcıyı Geri Yükle",
+          "confirmDescription": "{email} tam aktif durumuna geri yüklenecek. Tüm üyelikler ve veriler yerli yerinde.",
+          "confirmLabel": "Kullanıcıyı Geri Yükle",
+          "reasonPlaceholder": "Geri yükleme nedeni (isteğe bağlı)..."
+        },
+        "hardDelete": {
+          "label": "Kalıcı Sil",
+          "loading": "Siliniyor...",
+          "confirmTitle": "Kullanıcıyı Kalıcı Sil",
+          "confirmDescription": "{email}, tüm üyelikleri, davetleri kalıcı olarak silinecek ve kimlik doğrulama bilgileri kaldırılacak. Bu işlem geri alınamaz.",
+          "confirmLabel": "Kalıcı Olarak Sil",
+          "reasonPlaceholder": "Kalıcı silme nedeni (zorunlu)..."
+        }
+      }
+    },
+    "workspaceDetailDialog": {
+      "title": "Çalışma Alanı Detayları",
+      "subscription": "Abonelik",
+      "noActiveSubscription": "Aktif abonelik yok.",
+      "pendingInvites": "Bekleyen Davetler ({count})",
+      "membersCount": "Üyeler ({count})",
+      "noMembers": "Henüz üye yok.",
+      "created": "Oluşturuldu: {date}",
+      "banReason": "Yasaklama nedeni: {reason}",
+      "adminActionsTitle": "Yönetici İşlemleri",
+      "readOnlyNote": "Salt okunur erişiminiz var. Rolünüz için çalışma alanı yönetimi işlemleri kullanılamaz.",
+      "removeMember": "Üyeyi kaldır",
+      "actions": {
+        "banWorkspace": "Çalışma Alanını Yasakla",
+        "unbanning": "Yasak kaldırılıyor...",
+        "unbanWorkspace": "Çalışma Alanı Yasağını Kaldır",
+        "deleteWorkspace": "Çalışma Alanını Sil",
+        "banConfirmTitle": "Çalışma Alanını Yasakla",
+        "banConfirmDescription": "\"{name}\" çalışma alanı yasaklanacak. Tüm üyeler erişimini kaybedecek.",
+        "banConfirmLabel": "Çalışma Alanını Yasakla",
+        "banReasonPlaceholder": "Yasaklama nedeni (isteğe bağlı)...",
+        "deleteConfirmTitle": "Çalışma Alanını Sil",
+        "deleteConfirmDescription": "\"{name}\" çalışma alanı, tüm üyeleri, abonelikleri ve verileriyle birlikte kalıcı olarak silinecek. Bu işlem geri alınamaz.",
+        "deleteConfirmLabel": "Kalıcı Olarak Sil",
+        "deleteReasonPlaceholder": "Silme nedeni (zorunlu)..."
+      },
+      "addMember": {
+        "dialogTitle": "Çalışma Alanına Üye Ekle",
+        "cancel": "İptal",
+        "adding": "Ekleniyor...",
+        "addMember": "Üye Ekle",
+        "removalReasonPlaceholder": "Kaldırma nedeni (isteğe bağlı)...",
+        "removeConfirmTitle": "Üyeyi Kaldır",
+        "removeConfirmDescription": "{name} adlı kullanıcıyı çalışma alanından kaldırmak istiyor musunuz? Tüm erişimlerini kaybedecekler.",
+        "removeConfirmLabel": "Üyeyi Kaldır",
+        "roleChangeConfirmTitle": "Üye Rolünü Değiştir",
+        "roleChangeConfirmDescription": "{name} adlı kullanıcının rolünü \"{role}\" olarak değiştir.",
+        "roleChangeConfirmLabel": "Rolü Değiştir",
+        "roleChangeReasonPlaceholder": "Rol değişikliği nedeni (isteğe bağlı)...",
+        "fields": {
+          "userId": "Kullanıcı ID",
+          "userIdHint": "Kullanıcılar tablosundaki kullanıcının UUID'si.",
+          "userIdPlaceholder": "Kullanıcı UUID'sini yapıştırın...",
+          "role": "Rol",
+          "reason": "Neden",
+          "reasonPlaceholder": "Bu üye neden ekleniyor...",
+          "optional": "(isteğe bağlı)"
+        },
+        "roles": {
+          "member": "Üye",
+          "admin": "Yönetici"
+        }
+      }
+    },
+    "promoCodeForm": {
+      "code": "Kod",
+      "codePlaceholder": "ör. LAUNCH20",
+      "discountType": "İndirim Tipi",
+      "percentOff": "İndirim Yüzdesi",
+      "amountOff": "İndirim Tutarı (kuruş)",
+      "maxRedemptions": "Maksimum Kullanım",
+      "maxRedemptionsOptional": "Maksimum Kullanım (isteğe bağlı)",
+      "maxRedemptionsPlaceholder": "Sınırsız",
+      "expiryDate": "Son Kullanma Tarihi (isteğe bağlı)",
+      "referralOwner": "Referans Sahibi Kullanıcı ID (isteğe bağlı)",
+      "referralOwnerPlaceholder": "Referans verenin UUID'si (influencer/affiliate)",
+      "discountTypes": {
+        "percentage": "Yüzde (%)",
+        "fixed": "Sabit Tutar"
+      }
+    },
+    "planForm": {
+      "name": "Ad",
+      "slug": "Slug",
+      "description": "Açıklama",
+      "descriptionOptional": "(isteğe bağlı)",
+      "billingModel": "Faturalandırma Modeli",
+      "interval": "Aralık",
+      "price": "Fiyat",
+      "priceSuffix": "(boş = özel fiyat)",
+      "currency": "Para Birimi",
+      "globalYearlyDiscountHint": "Yıllık indirim yukarıdan genel olarak yönetilir ve her plana uygulanır.",
+      "stripeProductId": "Stripe Ürün ID",
+      "stripePriceId": "Stripe Fiyat ID",
+      "optional": "(isteğe bağlı)",
+      "featuresJson": "Özellikler (JSON)",
+      "featuresLabel": "Özellikler",
+      "limitsJson": "Limitler (JSON)",
+      "limitsLabel": "Limitler",
+      "jsonI18nTitle": "{field} — Çeviriler",
+      "jsonI18nHint": "Bu dil için varsayılan JSON'u geçersiz kıl. Boş bırakırsan varsayılan kullanılır.",
+      "active": "Aktif",
+      "activeHint": "(fatura sayfasında kullanıcılara görünür)",
+      "i18nTitle": "Çeviriler",
+      "i18nActive": "Aktif",
+      "i18nName": "Ad ({locale})",
+      "i18nDescription": "Açıklama ({locale})",
+      "i18nFeaturesJson": "Özellikler JSON ({locale})",
+      "i18nLimitsJson": "Limitler JSON ({locale})",
+      "i18nNamePlaceholder": "Bu dildeki plan adı",
+      "i18nDescriptionPlaceholder": "Bu dildeki plan açıklaması",
+      "i18nHint": "Çeviriler, bu dili kullanan kullanıcılar için varsayılan değerlerin yerine geçer."
+    },
+    "enterprise": {
+      "title": "Kurumsal Abonelikler",
+      "description": "Özel fiyatlandırma ve hak geçersiz kılmalarıyla çalışma alanı kapsamlı kurumsal abonelikler atayın.",
+      "assign": "Kurumsal Ata",
+      "edit": "Düzenle",
+      "remove": "Kaldır",
+      "removeConfirm": "Kurumsal Aboneliği Kaldır",
+      "removeConfirmDesc": "Bu işlem, çalışma alanını standart plan haklarına döndürecektir.",
+      "emptyState": "Henüz kurumsal abonelik atanmadı.",
+      "totalCount": "{count} kurumsal abonelik",
+      "totalCountPlural": "{count} kurumsal abonelik",
+      "columns": {
+        "workspace": "Çalışma Alanı",
+        "plan": "Plan",
+        "pricing": "Özel Fiyat",
+        "pricingSuffixMo": "/ay",
+        "pricingSuffixYr": "/yıl",
+        "status": "Durum",
+        "renewalDate": "Yenileme",
+        "assignedBy": "Atayan",
+        "assignedAt": "Atanma Tarihi"
+      },
+      "status": {
+        "active": "Aktif",
+        "trialing": "Deneme",
+        "past_due": "Gecikmiş",
+        "canceled": "İptal Edildi",
+        "incomplete": "Tamamlanmamış",
+        "upgrade_pending": "Yükseltme Bekliyor"
+      },
+      "form": {
+        "workspaceId": "Çalışma Alanı ID",
+        "subscriptionId": "Abonelik ID",
+        "customPriceMonthly": "Aylık Fiyat (kuruş)",
+        "customPriceYearly": "Yıllık Fiyat (kuruş)",
+        "currency": "Para Birimi",
+        "contractNotes": "Sözleşme Notları",
+        "entitlementOverrides": "Hak Geçersiz Kılmaları (JSON)",
+        "enterprisePlanProductId": "Kurumsal Stripe Ürün ID",
+        "reason": "Neden",
+        "save": "Kaydet",
+        "cancel": "İptal",
+        "invalidJson": "Hak geçersiz kılmalarında geçersiz JSON.",
+        "validation": {
+          "currencyRequired": "Para birimi gereklidir."
+        }
+      },
+      "toasts": {
+        "assigned": "Kurumsal abonelik atandı.",
+        "updated": "Kurumsal abonelik güncellendi.",
+        "removed": "Kurumsal abonelik kaldırıldı.",
+        "error": "Bir şeyler yanlış gitti."
+      }
+    },
+    "legal": {
+      "pageTitle": "Hukuki Belgeler",
+      "title": "Hukuki Belgeler",
+      "description": "Kullanım Koşulları ve Gizlilik Politikasını dile göre düzenleyin.",
+      "save": "Kaydet",
+      "saving": "Kaydediliyor…",
+      "contentPlaceholder": "Belge içeriğini girin…",
+      "lastUpdated": "Son güncelleme {date}",
+      "documentTypes": {
+        "terms": "Kullanım Koşulları",
+        "privacy": "Gizlilik Politikası"
+      },
+      "locales": {
+        "en": "İngilizce",
+        "tr": "Türkçe",
+        "ru": "Rusça",
+        "de": "Almanca"
+      },
+      "toasts": {
+        "saved": "Belge kaydedildi.",
+        "saveFailed": "Belge kaydedilemedi."
+      }
+    }
+  },
+  "legal": {
+    "terms": {
+      "pageTitle": "Kullanım Koşulları",
+      "title": "Kullanım Koşulları",
+      "fallback": "Kullanım Koşulları içeriği henüz mevcut değil."
+    },
+    "privacy": {
+      "pageTitle": "Gizlilik Politikası",
+      "title": "Gizlilik Politikası",
+      "fallback": "Gizlilik Politikası içeriği henüz mevcut değil."
+    }
+  },
+  "common": {
+    "close": "Kapat",
+    "cancel": "İptal",
+    "loading": "Kaydediliyor…",
+    "validation": {
+      "emailRequired": "E-posta gereklidir.",
+      "emailInvalid": "Lütfen geçerli bir e-posta adresi girin.",
+      "uuidInvalid": "Geçerli bir UUID olmalıdır.",
+      "slugRequired": "Slug gereklidir.",
+      "slugInvalid": "Slug yalnızca küçük harf, rakam ve tire içerebilir.",
+      "jsonInvalid": "Geçerli JSON olmalıdır."
+    },
+    "roles": {
+      "owner": "Sahip",
+      "admin": "Yönetici",
+      "member": "Üye"
+    },
+    "theme": {
+      "light": "Açık",
+      "dark": "Koyu",
+      "system": "Sistem"
+    }
+  },
+  "language": {
+    "select": "Dil",
+    "en": "English",
+    "tr": "Türkçe",
+    "ru": "Русский",
+    "de": "Deutsch"
+  },
+  "email": {
+    "platformAdminInvite": {
+      "subject": "{appName} platform yöneticisi olarak davet edildiniz",
+      "heading": "Platform yönetici daveti",
+      "body": "{inviterName}, sizi {appName} platform yöneticisi olarak davet etti.",
+      "cta": "Daveti kabul et",
+      "footer": "Bu bağlantı 48 saat içinde sona erer. Bu daveti beklemiyorsanız bu e-postayı yok sayabilirsiniz."
+    },
+    "invite": {
+      "subject": "{workspaceName} çalışma alanına davet edildiniz",
+      "heading": "Davet edildiniz",
+      "body": "{inviterName}, sizi {workspaceName} çalışma alanına katılmaya davet etti.",
+      "cta": "Daveti kabul et",
+      "footer": "Bu bağlantı 48 saat içinde sona erer. Bu daveti beklemiyorsanız bu e-postayı yok sayabilirsiniz."
+    },
+    "passwordReset": {
+      "subject": "Şifrenizi sıfırlayın",
+      "heading": "Şifrenizi sıfırlayın",
+      "body": "{appName} hesabınızın şifresini sıfırlamak için bir istek aldık. Yeni bir şifre seçmek için aşağıdaki düğmeye tıklayın.",
+      "cta": "Şifreyi sıfırla",
+      "footer": "Bu bağlantı 30 dakika içinde sona erer. Şifre sıfırlama isteğinde bulunmadıysanız bu e-postayı güvenle yok sayabilirsiniz."
+    },
+    "passwordResetOAuthOnly": {
+      "subject": "Bunun yerine {providers} ile giriş yapın",
+      "heading": "Bağlı hesabınızla giriş yapın",
+      "body": "{appName} hesabınız için bir şifre sıfırlama isteği aldık, ancak hesabınız şifre yerine {providers} ile giriş kullanıyor.",
+      "cta": "Giriş yap",
+      "footer": "Bu isteği siz yapmadıysanız bu e-postayı güvenle yok sayabilirsiniz."
+    },
+    "passwordChanged": {
+      "subject": "{appName} şifreniz değiştirildi",
+      "heading": "Şifre değiştirildi",
+      "body": "{appName} hesabınızın şifresi {changedAt} tarihinde değiştirildi. Bu siz değilseniz derhal bizimle iletişime geçin.",
+      "cta": "Destekle iletişime geç",
+      "footer": "Şifrenizi değiştirmediyseniz derhal bizimle iletişime geçin."
+    },
+    "otp": {
+      "subject": "{appName} doğrulama kodunuz",
+      "heading": "Doğrulama kodunuz",
+      "body": "Kimliğinizi doğrulamak için aşağıdaki kodu kullanın. Kod {expiration} içinde sona erer.",
+      "expiration": "60 saniye",
+      "footer": "Bu kodu siz istemediyseniz bu e-postayı güvenle yok sayabilirsiniz. Bu kodu kimseyle paylaşmayın."
+    },
+    "verification": {
+      "subject": "E-posta adresinizi doğrulayın",
+      "heading": "E-postanızı doğrulayın",
+      "body": "{appName} hesabına kaydolduğunuz için teşekkürler. E-posta adresinizi doğrulamak için aşağıdaki düğmeye tıklayın.",
+      "cta": "E-postayı doğrula",
+      "footer": "Bir hesap oluşturmadıysanız bu e-postayı güvenle yok sayabilirsiniz."
+    }
+  },
+  "errors": {
+    "somethingWentWrong": "Bir şeyler ters gitti.",
+    "notFound": {
+      "title": "Sayfa bulunamadı",
+      "description": "Aradığınız sayfa mevcut değil veya taşınmış olabilir.",
+      "goHome": "Ana sayfaya git",
+      "goBack": "Geri dön"
+    },
+    "unexpected": {
+      "title": "Bir şeyler ters gitti",
+      "description": "Beklenmeyen bir hata oluştu. Tekrar deneyebilir veya ana sayfaya dönebilirsiniz.",
+      "errorId": "Hata Kodu",
+      "tryAgain": "Tekrar dene",
+      "goHome": "Ana sayfaya git"
+    }
+  }
+}
